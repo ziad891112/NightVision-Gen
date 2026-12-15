@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "criterion": "max PSNR moyen validation 104; SSIM puis clé en cas égalité",
+  "candidates": [
+    {
+      "key": "A",
+      "label": "A — DDPM",
+      "run": "A_v2_psnr",
+      "checkpoint_sha256": "ee9fbe643a5440159d8eacd714eaf774495627f7d4097c77da0d01abb3028060",
+      "best_step": 96000,
+      "PSNR": 11.79645449718486,
+      "SSIM": 0.3904140554447985,
+      "MSE": 0.06938788830191872,
+      "MAE": 0.20960939804340542
+    },
+    {
+      "key": "B",
+      "label": "B — DDPM + Retinex",
+      "run": "B_v3_psnr",
+      "checkpoint_sha256": "10c4cc9f4d65416c2c80fe3d8d8598ac94789277e2643599f1013188c35b6f68",
+      "best_step": 16000,
+      "PSNR": 13.178664045213253,
+      "SSIM": 0.6429672099818748,
+      "MSE": 0.05165902381624261,
+      "MAE": 0.18129321397896764
+    },
+    {
+      "key": "C",
+      "label": "C — Retinex + Edge Loss",
+      "run": "C_v2_psnr",
+      "checkpoint_sha256": "1744e6ed6b574d41c0044a1a1dbefca411837a33759fc2b801f6305b4fd4fbda",
+      "best_step": 26000,
+      "PSNR": 11.592386583875461,
+      "SSIM": 0.578359629829246,
+      "MSE": 0.07299052192758702,
+      "MAE": 0.21700705720001676
+    },
+    {
+      "key": "D",
+      "label": "D — Color Loss",
+      "run": "D_color_s42_v2_psnr",
+      "checkpoint_sha256": "71095fea337777bf0a3b0e0c6dfc515f3b116dce6914686ec4ab3a60301f650c",
+      "best_step": 16000,
+      "PSNR": 11.570998865580796,
+      "SSIM": 0.5702383526377193,
+      "MSE": 0.07276119021139962,
+      "MAE": 0.21629244118694485
+    }
+  ],
+  "excluded": [],
+  "winner": {
+    "key": "B",
+    "label": "B — DDPM + Retinex",
+    "run": "B_v3_psnr",
+    "checkpoint_sha256": "10c4cc9f4d65416c2c80fe3d8d8598ac94789277e2643599f1013188c35b6f68",
+    "best_step": 16000,
+    "PSNR": 13.178664045213253,
+    "SSIM": 0.6429672099818748,
+    "MSE": 0.05165902381624261,
+    "MAE": 0.18129321397896764
+  },
+  "hashes": {
+    "train": "1c7c5cfb6ab6cc453e6a9051f6669c3ad89ebd9ae345d77cbee4f909539f9916",
+    "val": "9d7be77c4ee2ee958382166c2bdc8d2177c27467764a4ab24cec34d3c0df1cd3",
+    "test": "9661c5cac71f8e88f03f6ff89eff3a0e3d5ae8db2cdb32fac0ea66a2b14145db",
+    "patches": "a112401b1a34999e44f18de37b3af75fc4cd8769d2d6dff6f3f3f370a9500db7",
+    "duplicates": "6eb89bae296c2de79b1e07ed8b729ad7d9f1150c1198785eaa3866c7a54faa64"
+  },
+  "cfg": {
+    "seed": 42,
+    "size": 128,
+    "base": 32,
+    "time_dim": 128,
+    "T": 1000,
+    "beta_start": 0.0001,
+    "beta_end": 0.02,
+    "batch": 8,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "max_steps": 100000,
+    "val_every": 1000,
+    "val_patches": 128,
+    "ddim_steps": 50,
+    "tile_stride": 64,
+    "tile_batch": 8,
+    "grad_clip": 1.0,
+    "checkpoint_seconds": 1800,
+    "checkpoint_steps": 500,
+    "bootstrap": 5000
+  },
+  "amp_dtype": "torch.bfloat16",
+  "test_methods": [
+    "Low",
+    "Gamma",
+    "CLAHE",
+    "Gamma+CLAHE",
+    "Best"
+  ],
+  "test_seed_base": 1900042,
+  "bootstrap_seed": 42,
+  "bootstrap_reps": 5000,
+  "lpips": "alex v0.1",
+  "torch": "2.8.0+cu128",
+  "opencv": "5.1.0"
+}

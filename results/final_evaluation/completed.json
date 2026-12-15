@@ -1,0 +1,8 @@
+{
+  "protocol_sha256": "0736f2252895b2e9cd8af3869e0376d5660a6d4a40cef6b2ddb4e22523a518b7",
+  "n_pairs": 100,
+  "n_groups": 43,
+  "model": "B — DDPM + Retinex",
+  "torch": "2.8.0+cu128",
+  "note": "Bootstrap groupes. PSNR inf exclu."
+}

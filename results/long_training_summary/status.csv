@@ -1,0 +1,5 @@
+run,status,best_step
+A_v2_psnr,évalué,96000
+B_v3_psnr,évalué,16000
+C_v2_psnr,évalué,26000
+D_color_s42_v2_psnr,évalué,16000

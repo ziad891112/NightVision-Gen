@@ -1,0 +1,47 @@
+model,cell,line,code
+A,7,2,with Image.open(p) as im: return np.array(im.convert('RGB'))
+A,7,3,"def to_tensor(a): return torch.from_numpy(np.ascontiguousarray(a.transpose(2,0,1))).float()/127.5-1"
+A,7,17,"ax.imshow(((t.detach().cpu().permute(1,2,0)+1)/2).clamp(0,1)); ax.set_title(title); ax.axis('off')"
+A,11,34,"te=self.time(t); h=self.stem(torch.cat([xt,low],dim=1))"
+A,13,7,"xt=D.q_sample(gt,t,eps)"
+A,22,21,"img=(total/weight)[:,:h,:w].permute(1,2,0).numpy()"
+A,22,24,"def metrics(pred,gt):"
+A,24,17,"filename=r.id.replace('/','_')+'.png'; Image.fromarray(pred).save(target_dir/filename)"
+A,24,18,"records.append(dict(id=r.id,group=r.group,method='DDPM A',seed=seed,seconds=duration,output='restored/'+filename,**metrics(pred,gt)))"
+A,24,48,"lab=cv2.cvtColor(g,cv2.COLOR_RGB2LAB); lab[:,:,0]=cv2.createCLAHE(clipLimit=2.0,tileGridSize=(8,8)).apply(lab[:,:,0]); return cv2.cvtColor(lab,cv2.COLOR_LAB2RGB)"
+B,7,2,with Image.open(p) as im: return np.array(im.convert('RGB'))
+B,7,6,with Image.open(p) as im:
+B,7,10,"def to_tensor(a): return torch.from_numpy(np.ascontiguousarray(a.transpose(2,0,1))).float()/127.5-1"
+B,7,37,"ax.imshow(((t.detach().cpu().permute(1,2,0)+1)/2).clamp(0,1)); ax.set_title(title); ax.axis('off')"
+B,11,34,"te=self.time(t); h=self.stem(torch.cat([xt,low],dim=1))"
+B,13,7,"xt=D.q_sample(gt,t,eps)"
+B,22,21,"img=(total/weight)[:,:h,:w].permute(1,2,0).numpy()"
+B,22,24,"def metrics(pred,gt):"
+B,24,17,"filename=r.id.replace('/','_')+'.png'; Image.fromarray(pred).save(target_dir/filename)"
+B,24,18,"records.append(dict(id=r.id,group=r.group,method='DDPM B',seed=seed,seconds=duration,output='restored/'+filename,**metrics(pred,gt)))"
+B,24,50,"lab=cv2.cvtColor(g,cv2.COLOR_RGB2LAB); lab[:,:,0]=cv2.createCLAHE(clipLimit=2.0,tileGridSize=(8,8)).apply(lab[:,:,0]); return cv2.cvtColor(lab,cv2.COLOR_LAB2RGB)"
+C,7,2,with Image.open(p) as im: return np.array(im.convert('RGB'))
+C,7,6,with Image.open(p) as im:
+C,7,10,"def to_tensor(a): return torch.from_numpy(np.ascontiguousarray(a.transpose(2,0,1))).float()/127.5-1"
+C,7,37,"ax.imshow(((t.detach().cpu().permute(1,2,0)+1)/2).clamp(0,1)); ax.set_title(title); ax.axis('off')"
+C,11,34,"te=self.time(t); h=self.stem(torch.cat([xt,low],dim=1))"
+C,13,17,"xt=D.q_sample(gt,t,eps)"
+C,13,25,"ab0=D.ab[t0].view(-1,1,1,1); xt0=D.q_sample(gt0,t0,e0)"
+C,22,21,"img=(total/weight)[:,:h,:w].permute(1,2,0).numpy()"
+C,22,24,"def metrics(pred,gt):"
+C,24,18,"filename=r.id.replace('/','_')+'.png'; Image.fromarray(pred).save(target_dir/filename)"
+C,24,19,"records.append(dict(id=r.id,group=r.group,method='DDPM C',seed=seed,seconds=duration,output='restored/'+filename,**metrics(pred,gt)))"
+C,24,50,"lab=cv2.cvtColor(g,cv2.COLOR_RGB2LAB); lab[:,:,0]=cv2.createCLAHE(clipLimit=2.0,tileGridSize=(8,8)).apply(lab[:,:,0]); return cv2.cvtColor(lab,cv2.COLOR_LAB2RGB)"
+D,7,2,with Image.open(p) as im: return np.array(im.convert('RGB'))
+D,7,6,with Image.open(p) as im:
+D,7,10,"def to_tensor(a): return torch.from_numpy(np.ascontiguousarray(a.transpose(2,0,1))).float()/127.5-1"
+D,7,37,"ax.imshow(((t.detach().cpu().permute(1,2,0)+1)/2).clamp(0,1)); ax.set_title(title); ax.axis('off')"
+D,11,34,"te=self.time(t); h=self.stem(torch.cat([xt,low],dim=1))"
+D,13,22,"xt=D.q_sample(gt,t,eps)"
+D,13,30,"ab0=D.ab[t0].view(-1,1,1,1); xt0=D.q_sample(gt0,t0,e0)"
+D,22,21,"img=(total/weight)[:,:h,:w].permute(1,2,0).numpy()"
+D,22,24,"def metrics(pred,gt):"
+D,24,1,"def extra_metrics(pred,gt):"
+D,24,10,"lab=cv2.cvtColor(g,cv2.COLOR_RGB2LAB); lab[:,:,0]=cv2.createCLAHE(clipLimit=2.,tileGridSize=(8,8)).apply(lab[:,:,0]); return cv2.cvtColor(lab,cv2.COLOR_LAB2RGB)"
+D,24,25,Image.fromarray(pred).save(target/fname)
+D,24,26,"records.append(dict(id=r.id,group=r.group,method=VARIANT,seed=seed,seconds=elapsed,output='restored/'+fname,**metrics(pred,gt),**extra_metrics(pred,gt)))"

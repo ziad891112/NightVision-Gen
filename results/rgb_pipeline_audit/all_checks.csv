@@ -1,0 +1,3287 @@
+section,item,ok,detail
+manifestes,train,True,couverture des paires
+manifestes,val,True,couverture des paires
+originaux,train/Train/00001/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00001/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00002/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00002/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00003/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00003/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00004/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00004/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00005/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00005/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00006/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00006/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00007/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00007/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00008/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00008/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00009/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00009/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00010/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00010/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00013/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00013/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00014/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00014/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00015/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00015/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00016/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00016/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00017/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00017/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00018/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00018/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00019/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00019/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00020/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00020/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00021/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00021/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00022/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00022/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00023/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00023/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00024/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00024/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00025/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00025/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00026/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00026/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00027/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00027/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00028/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00028/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00029/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00029/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00030/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00030/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00031/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00031/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00032/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00032/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00035/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00035/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00036/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00036/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00037/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00037/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00038/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00038/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00039/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00039/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00040/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00040/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00041/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00041/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00042/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00042/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00043/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00043/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00044/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00044/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00045/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00045/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00046/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00046/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00047/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00047/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00048/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00048/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00049/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00049/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00050/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00050/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00051/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00051/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00052/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00052/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00057/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00057/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00058/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00058/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00059/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00059/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00060/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00060/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00061/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00061/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00062/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00062/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00063/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00063/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00064/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00064/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00065/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00065/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00066/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00066/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00067/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00067/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00068/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00068/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00069/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00069/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00070/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00070/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00071/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00071/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00072/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00072/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00073/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00073/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00074/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00074/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00077/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00077/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00078/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00078/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00079/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00079/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00080/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00080/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00081/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00081/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00082/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00082/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00083/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00083/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00084/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00084/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00085/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00085/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00086/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00086/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00087/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00087/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00088/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00088/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00089/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00089/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00090/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00090/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00091/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00091/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00092/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00092/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00093/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00093/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00094/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00094/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00095/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00095/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00096/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00096/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00097/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00097/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00098/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00098/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00101/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00101/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00102/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00102/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00103/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00103/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00104/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00104/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00105/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00105/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00106/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00106/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00107/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00107/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00108/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00108/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00109/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00109/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00110/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00110/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00111/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00111/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00112/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00112/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00113/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00113/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00114/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00114/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00115/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00115/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00116/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00116/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00117/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00117/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00118/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00118/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00119/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00119/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00120/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00120/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00121/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00121/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00122/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00122/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00123/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00123/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00124/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00124/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00125/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00125/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00126/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00126/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00127/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00127/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00128/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00128/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00129/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00129/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00130/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00130/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00131/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00131/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00132/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00132/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00133/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00133/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00134/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00134/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00135/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00135/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00136/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00136/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00137/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00137/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00138/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00138/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00139/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00139/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00140/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00140/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00141/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00141/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00142/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00142/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00143/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00143/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00144/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00144/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00145/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00145/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00146/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00146/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00153/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00153/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00154/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00154/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00155/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00155/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00156/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00156/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00157/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00157/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00158/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00158/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00159/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00159/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00160/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00160/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00161/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00161/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00162/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00162/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00165/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00165/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00166/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00166/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00167/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00167/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00168/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00168/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00169/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00169/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00170/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00170/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00171/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00171/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00172/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00172/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00173/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00173/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00174/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00174/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00175/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00175/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00176/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00176/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00177/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00177/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00178/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00178/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00179/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00179/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00180/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00180/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00181/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00181/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00182/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00182/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00183/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00183/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00184/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00184/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00185/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00185/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00186/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00186/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00187/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00187/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00188/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00188/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00189/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00189/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00196/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00196/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00197/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00197/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00198/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00198/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00199/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00199/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00200/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00200/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00201/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00201/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00202/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00202/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00203/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00203/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00207/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00207/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00208/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00208/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00209/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00209/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00210/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00210/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00211/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00211/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00212/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00212/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00213/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00213/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00214/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00214/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00215/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00215/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00216/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00216/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00217/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00217/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00218/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00218/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00219/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00219/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00220/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00220/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00221/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00221/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00227/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00227/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00228/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00228/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00229/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00229/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00230/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00230/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00231/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00231/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00232/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00232/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00233/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00233/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00234/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00234/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00235/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00235/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00236/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00236/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00237/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00237/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00238/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00238/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00239/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00239/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00240/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00240/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00241/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00241/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00242/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00242/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00243/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00243/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00244/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00244/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00245/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00245/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00246/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00246/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00247/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00247/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00248/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00248/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00249/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00249/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00250/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00250/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00251/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00251/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00252/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00252/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00253/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00253/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00254/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00254/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00255/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00255/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00256/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00256/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00257/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00257/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00258/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00258/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00259/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00259/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00260/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00260/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00261/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00261/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00262/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00262/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00263/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00263/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00264/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00264/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00265/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00265/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00266/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00266/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00267/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00267/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00268/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00268/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00269/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00269/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00270/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00270/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00271/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00271/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00272/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00272/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00273/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00273/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00274/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00274/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00275/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00275/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00276/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00276/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00277/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00277/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00278/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00278/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00279/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00279/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00280/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00280/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00281/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00281/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00282/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00282/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00283/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00283/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00284/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00284/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00285/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00285/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00286/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00286/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00287/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00287/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00288/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00288/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00289/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00289/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00290/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00290/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00291/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00291/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00292/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00292/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00293/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00293/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00294/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00294/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00295/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00295/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00296/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00296/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00297/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00297/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00298/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00298/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00299/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00299/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00300/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00300/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00301/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00301/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00302/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00302/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00303/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00303/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00304/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00304/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00305/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00305/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00306/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00306/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00307/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00307/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00308/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00308/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00309/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00309/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00310/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00310/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00311/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00311/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00312/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00312/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00313/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00313/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00314/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00314/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00315/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00315/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00316/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00316/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00317/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00317/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00318/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00318/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00319/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00319/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00320/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00320/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00321/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00321/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00322/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00322/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00323/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00323/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00331/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00331/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00332/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00332/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00333/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00333/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00334/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00334/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00335/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00335/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00336/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00336/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00337/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00337/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00338/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00338/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00339/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00339/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00340/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00340/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00341/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00341/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00342/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00342/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00343/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00343/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00344/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00344/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00345/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00345/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00346/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00346/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00347/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00347/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00348/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00348/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00349/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00349/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00350/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00350/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00351/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00351/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00352/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00352/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00353/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00353/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00354/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00354/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00355/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00355/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00356/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00356/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00365/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00365/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00366/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00366/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00367/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00367/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00368/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00368/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00369/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00369/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00370/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00370/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00371/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00371/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00372/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00372/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00373/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00373/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00374/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00374/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00375/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00375/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00376/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00376/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00377/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00377/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00378/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00378/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00379/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00379/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00384/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00384/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00385/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00385/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00386/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00386/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00387/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00387/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00388/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00388/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00389/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00389/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00390/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00390/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00391/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00391/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00392/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00392/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00393/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00393/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00394/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00394/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00395/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00395/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00396/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00396/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00397/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00397/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00398/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00398/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00399/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00399/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00400/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00400/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00401/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00401/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00402/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00402/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00403/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00403/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00404/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00404/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00405/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00405/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00406/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00406/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00407/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00407/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00408/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00408/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00409/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00409/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00410/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00410/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00411/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00411/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00412/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00412/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00413/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00413/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00414/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00414/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00415/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00415/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00416/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00416/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00417/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00417/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00418/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00418/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00419/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00419/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00420/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00420/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00421/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00421/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00422/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00422/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00423/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00423/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00424/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00424/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00425/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00425/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00426/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00426/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00427/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00427/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00428/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00428/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00429/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00429/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00435/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00435/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00436/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00436/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00437/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00437/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00438/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00438/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00439/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00439/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00440/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00440/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00441/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00441/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00442/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00442/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00443/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00443/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00444/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00444/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00445/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00445/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00446/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00446/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00447/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00447/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00448/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00448/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00449/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00449/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00450/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00450/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00451/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00451/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00452/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00452/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00453/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00453/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00457/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00457/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00458/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00458/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00459/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00459/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00460/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00460/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00461/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00461/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00462/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00462/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00463/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00463/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00464/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00464/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00465/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00465/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00466/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00466/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00467/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00467/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00468/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00468/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00469/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00469/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00470/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00470/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00471/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00471/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00472/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00472/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00473/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00473/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00475/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00475/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00476/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00476/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00477/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00477/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00478/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00478/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00479/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00479/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00480/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00480/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00481/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00481/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00482/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00482/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00483/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00483/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00484/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00484/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00485/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00485/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00486/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00486/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00487/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00487/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00488/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00488/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00489/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00489/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00490/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00490/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00491/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00491/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00492/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00492/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00493/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00493/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00494/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00494/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00495/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00495/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00496/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00496/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00497/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00497/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00498/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00498/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00499/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00499/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00500/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00500/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00501/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00501/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00503/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00503/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00504/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00504/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00505/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00505/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00507/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00507/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00508/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00508/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00509/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00509/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00511/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00511/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00512/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00512/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00513/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00513/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00514/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00514/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00516/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00516/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00517/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00517/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00518/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00518/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00519/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00519/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00521/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00521/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00522/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00522/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00523/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00523/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00524/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00524/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00525/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00525/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00526/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00526/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00527/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00527/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00532/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00532/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00533/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00533/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00534/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00534/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00535/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00535/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00536/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00536/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00537/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00537/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00538/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00538/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00539/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00539/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00542/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00542/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00543/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00543/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00544/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00544/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00545/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00545/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00546/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00546/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00547/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00547/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00548/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00548/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00549/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00549/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00550/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00550/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00551/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00551/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00552/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00552/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00553/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00553/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00560/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00560/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00561/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00561/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00562/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00562/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00563/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00563/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00566/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00566/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00567/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00567/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00568/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00568/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00569/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00569/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00570/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00570/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00571/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00571/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00572/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00572/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00573/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00573/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00574/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00574/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00575/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00575/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00576/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00576/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00577/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00577/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00578/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00578/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00594/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00594/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00595/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00595/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00596/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00596/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00597/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00597/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00598/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00598/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00599/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00599/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00600/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00600/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00601/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00601/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00602/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00602/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00603/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00603/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00604/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00604/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00605/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00605/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00606/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00606/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00607/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00607/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00608/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00608/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00609/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00609/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00610/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00610/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00611/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00611/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00614/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00614/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00615/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00615/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00616/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00616/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00617/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00617/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00620/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00620/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00621/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00621/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00624/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00624/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00625/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00625/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00626/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00626/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00627/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00627/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00628/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00628/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00629/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00629/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00630/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00630/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00631/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00631/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00632/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00632/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00633/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00633/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00634/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00634/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00635/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00635/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00636/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00636/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00637/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00637/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00638/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00638/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00639/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00639/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00640/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00640/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00641/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00641/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00642/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00642/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00643/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00643/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00644/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00644/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00645/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00645/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00646/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00646/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00647/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00647/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00648/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00648/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00649/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00649/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00650/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00650/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00651/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00651/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00652/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00652/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00653/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00653/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00654/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00654/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00655/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00655/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00656/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00656/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00657/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00657/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00658/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00658/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00659/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00659/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00660/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00660/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00661/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00661/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00662/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00662/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00663/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00663/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00664/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00664/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00665/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00665/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00666/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00666/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00667/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00667/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00668/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00668/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00669/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00669/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00670/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00670/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00671/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00671/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00672/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00672/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00673/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00673/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00674/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00674/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00675/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00675/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00678/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00678/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00679/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00679/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00680/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00680/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00681/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00681/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00682/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00682/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00683/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00683/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00684/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00684/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00685/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00685/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00686/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00686/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00687/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00687/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00688/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00688/gt,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00689/low,True,MAE PIL/OpenCV=0.0
+originaux,train/Train/00689/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00011/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00011/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00012/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00012/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00033/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00033/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00034/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00034/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00053/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00053/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00054/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00054/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00055/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00055/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00056/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00056/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00075/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00075/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00076/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00076/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00099/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00099/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00100/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00100/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00147/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00147/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00148/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00148/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00149/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00149/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00150/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00150/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00151/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00151/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00152/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00152/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00163/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00163/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00164/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00164/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00190/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00190/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00191/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00191/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00192/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00192/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00193/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00193/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00194/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00194/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00195/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00195/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00204/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00204/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00205/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00205/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00206/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00206/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00222/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00222/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00223/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00223/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00224/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00224/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00225/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00225/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00226/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00226/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00324/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00324/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00325/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00325/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00326/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00326/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00327/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00327/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00328/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00328/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00329/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00329/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00330/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00330/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00357/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00357/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00358/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00358/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00359/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00359/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00360/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00360/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00361/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00361/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00362/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00362/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00363/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00363/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00364/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00364/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00380/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00380/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00381/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00381/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00382/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00382/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00383/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00383/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00430/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00430/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00431/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00431/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00432/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00432/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00433/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00433/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00434/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00434/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00454/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00454/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00455/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00455/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00456/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00456/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00474/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00474/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00502/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00502/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00506/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00506/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00510/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00510/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00515/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00515/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00520/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00520/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00528/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00528/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00529/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00529/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00530/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00530/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00531/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00531/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00540/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00540/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00541/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00541/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00554/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00554/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00555/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00555/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00556/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00556/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00557/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00557/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00558/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00558/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00559/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00559/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00564/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00564/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00565/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00565/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00579/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00579/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00580/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00580/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00581/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00581/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00582/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00582/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00583/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00583/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00584/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00584/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00585/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00585/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00586/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00586/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00587/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00587/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00588/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00588/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00589/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00589/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00590/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00590/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00591/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00591/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00592/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00592/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00593/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00593/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00612/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00612/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00613/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00613/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00618/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00618/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00619/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00619/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00622/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00622/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00623/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00623/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00676/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00676/gt,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00677/low,True,MAE PIL/OpenCV=0.0
+originaux,val/Train/00677/gt,True,MAE PIL/OpenCV=0.0
+couverture,train,True,35100/35100 vérifications patchs
+couverture,val,True,6240/6240 vérifications patchs
+code,A/lecture PNG,True,
+code,A/sauvegarde OpenCV,True,
+code,A/tenseur RGB,True,
+code,A/Dataset,True,689/689
+code,A/condition U-Net,True,
+code,A/DDIM oracle,True,
+code,A/assemblage identité,True,
+code,A/métriques,True,
+code,B/lecture PNG,True,
+code,B/sauvegarde OpenCV,True,
+code,B/tenseur RGB,True,
+code,B/Dataset,True,689/689
+code,B/condition U-Net,True,
+code,B/DDIM oracle,True,
+code,B/assemblage identité,True,
+code,B/métriques,True,
+code,C/lecture PNG,True,
+code,C/sauvegarde OpenCV,True,
+code,C/tenseur RGB,True,
+code,C/Dataset,True,689/689
+code,C/condition U-Net,True,
+code,C/DDIM oracle,True,
+code,C/assemblage identité,True,
+code,C/métriques,True,
+code,D/lecture PNG,True,
+code,D/sauvegarde OpenCV,True,
+code,D/tenseur RGB,True,
+code,D/Dataset,True,689/689
+code,D/condition U-Net,True,
+code,D/DDIM oracle,True,
+code,D/assemblage identité,True,
+code,D/métriques,True,
+métriques_sauvegardées,A_v1/Train/00011,True,
+sorties,A_v1/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00012,True,
+sorties,A_v1/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00033,True,
+sorties,A_v1/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00034,True,
+sorties,A_v1/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00053,True,
+sorties,A_v1/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00054,True,
+sorties,A_v1/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00055,True,
+sorties,A_v1/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00056,True,
+sorties,A_v1/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00075,True,
+sorties,A_v1/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00076,True,
+sorties,A_v1/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00099,True,
+sorties,A_v1/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00100,True,
+sorties,A_v1/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00147,True,
+sorties,A_v1/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00148,True,
+sorties,A_v1/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00149,True,
+sorties,A_v1/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00150,True,
+sorties,A_v1/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00151,True,
+sorties,A_v1/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00152,True,
+sorties,A_v1/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00163,True,
+sorties,A_v1/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00164,True,
+sorties,A_v1/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00190,True,
+sorties,A_v1/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00191,True,
+sorties,A_v1/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00192,True,
+sorties,A_v1/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00193,True,
+sorties,A_v1/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00194,True,
+sorties,A_v1/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00195,True,
+sorties,A_v1/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00204,True,
+sorties,A_v1/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00205,True,
+sorties,A_v1/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00206,True,
+sorties,A_v1/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00222,True,
+sorties,A_v1/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00223,True,
+sorties,A_v1/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00224,True,
+sorties,A_v1/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00225,True,
+sorties,A_v1/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00226,True,
+sorties,A_v1/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00324,True,
+sorties,A_v1/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00325,True,
+sorties,A_v1/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00326,True,
+sorties,A_v1/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00327,True,
+sorties,A_v1/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00328,True,
+sorties,A_v1/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00329,True,
+sorties,A_v1/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00330,True,
+sorties,A_v1/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00357,True,
+sorties,A_v1/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00358,True,
+sorties,A_v1/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00359,True,
+sorties,A_v1/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00360,True,
+sorties,A_v1/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00361,True,
+sorties,A_v1/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00362,True,
+sorties,A_v1/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00363,True,
+sorties,A_v1/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00364,True,
+sorties,A_v1/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00380,True,
+sorties,A_v1/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00381,True,
+sorties,A_v1/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00382,True,
+sorties,A_v1/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00383,True,
+sorties,A_v1/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00430,True,
+sorties,A_v1/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00431,True,
+sorties,A_v1/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00432,True,
+sorties,A_v1/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00433,True,
+sorties,A_v1/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00434,True,
+sorties,A_v1/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00454,True,
+sorties,A_v1/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00455,True,
+sorties,A_v1/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00456,True,
+sorties,A_v1/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00474,True,
+sorties,A_v1/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00502,True,
+sorties,A_v1/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00506,True,
+sorties,A_v1/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00510,True,
+sorties,A_v1/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00515,True,
+sorties,A_v1/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00520,True,
+sorties,A_v1/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00528,True,
+sorties,A_v1/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00529,True,
+sorties,A_v1/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00530,True,
+sorties,A_v1/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00531,True,
+sorties,A_v1/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00540,True,
+sorties,A_v1/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00541,True,
+sorties,A_v1/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00554,True,
+sorties,A_v1/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00555,True,
+sorties,A_v1/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00556,True,
+sorties,A_v1/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00557,True,
+sorties,A_v1/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00558,True,
+sorties,A_v1/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00559,True,
+sorties,A_v1/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00564,True,
+sorties,A_v1/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00565,True,
+sorties,A_v1/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00579,True,
+sorties,A_v1/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00580,True,
+sorties,A_v1/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00581,True,
+sorties,A_v1/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00582,True,
+sorties,A_v1/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00583,True,
+sorties,A_v1/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00584,True,
+sorties,A_v1/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00585,True,
+sorties,A_v1/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00586,True,
+sorties,A_v1/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00587,True,
+sorties,A_v1/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00588,True,
+sorties,A_v1/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00589,True,
+sorties,A_v1/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00590,True,
+sorties,A_v1/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00591,True,
+sorties,A_v1/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00592,True,
+sorties,A_v1/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00593,True,
+sorties,A_v1/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00612,True,
+sorties,A_v1/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00613,True,
+sorties,A_v1/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00618,True,
+sorties,A_v1/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00619,True,
+sorties,A_v1/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00622,True,
+sorties,A_v1/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00623,True,
+sorties,A_v1/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00676,True,
+sorties,A_v1/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,A_v1/Train/00677,True,
+sorties,A_v1/Train/00677,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00011,True,
+sorties,B_v1/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00012,True,
+sorties,B_v1/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00033,True,
+sorties,B_v1/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00034,True,
+sorties,B_v1/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00053,True,
+sorties,B_v1/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00054,True,
+sorties,B_v1/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00055,True,
+sorties,B_v1/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00056,True,
+sorties,B_v1/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00075,True,
+sorties,B_v1/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00076,True,
+sorties,B_v1/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00099,True,
+sorties,B_v1/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00100,True,
+sorties,B_v1/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00147,True,
+sorties,B_v1/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00148,True,
+sorties,B_v1/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00149,True,
+sorties,B_v1/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00150,True,
+sorties,B_v1/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00151,True,
+sorties,B_v1/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00152,True,
+sorties,B_v1/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00163,True,
+sorties,B_v1/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00164,True,
+sorties,B_v1/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00190,True,
+sorties,B_v1/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00191,True,
+sorties,B_v1/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00192,True,
+sorties,B_v1/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00193,True,
+sorties,B_v1/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00194,True,
+sorties,B_v1/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00195,True,
+sorties,B_v1/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00204,True,
+sorties,B_v1/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00205,True,
+sorties,B_v1/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00206,True,
+sorties,B_v1/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00222,True,
+sorties,B_v1/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00223,True,
+sorties,B_v1/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00224,True,
+sorties,B_v1/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00225,True,
+sorties,B_v1/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00226,True,
+sorties,B_v1/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00324,True,
+sorties,B_v1/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00325,True,
+sorties,B_v1/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00326,True,
+sorties,B_v1/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00327,True,
+sorties,B_v1/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00328,True,
+sorties,B_v1/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00329,True,
+sorties,B_v1/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00330,True,
+sorties,B_v1/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00357,True,
+sorties,B_v1/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00358,True,
+sorties,B_v1/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00359,True,
+sorties,B_v1/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00360,True,
+sorties,B_v1/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00361,True,
+sorties,B_v1/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00362,True,
+sorties,B_v1/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00363,True,
+sorties,B_v1/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00364,True,
+sorties,B_v1/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00380,True,
+sorties,B_v1/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00381,True,
+sorties,B_v1/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00382,True,
+sorties,B_v1/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00383,True,
+sorties,B_v1/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00430,True,
+sorties,B_v1/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00431,True,
+sorties,B_v1/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00432,True,
+sorties,B_v1/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00433,True,
+sorties,B_v1/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00434,True,
+sorties,B_v1/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00454,True,
+sorties,B_v1/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00455,True,
+sorties,B_v1/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00456,True,
+sorties,B_v1/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00474,True,
+sorties,B_v1/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00502,True,
+sorties,B_v1/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00506,True,
+sorties,B_v1/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00510,True,
+sorties,B_v1/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00515,True,
+sorties,B_v1/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00520,True,
+sorties,B_v1/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00528,True,
+sorties,B_v1/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00529,True,
+sorties,B_v1/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00530,True,
+sorties,B_v1/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00531,True,
+sorties,B_v1/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00540,True,
+sorties,B_v1/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00541,True,
+sorties,B_v1/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00554,True,
+sorties,B_v1/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00555,True,
+sorties,B_v1/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00556,True,
+sorties,B_v1/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00557,True,
+sorties,B_v1/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00558,True,
+sorties,B_v1/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00559,True,
+sorties,B_v1/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00564,True,
+sorties,B_v1/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00565,True,
+sorties,B_v1/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00579,True,
+sorties,B_v1/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00580,True,
+sorties,B_v1/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00581,True,
+sorties,B_v1/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00582,True,
+sorties,B_v1/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00583,True,
+sorties,B_v1/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00584,True,
+sorties,B_v1/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00585,True,
+sorties,B_v1/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00586,True,
+sorties,B_v1/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00587,True,
+sorties,B_v1/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00588,True,
+sorties,B_v1/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00589,True,
+sorties,B_v1/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00590,True,
+sorties,B_v1/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00591,True,
+sorties,B_v1/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00592,True,
+sorties,B_v1/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00593,True,
+sorties,B_v1/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00612,True,
+sorties,B_v1/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00613,True,
+sorties,B_v1/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00618,True,
+sorties,B_v1/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00619,True,
+sorties,B_v1/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00622,True,
+sorties,B_v1/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00623,True,
+sorties,B_v1/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00676,True,
+sorties,B_v1/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v1/Train/00677,True,
+sorties,B_v1/Train/00677,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00011,True,
+sorties,C_v1/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00012,True,
+sorties,C_v1/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00033,True,
+sorties,C_v1/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00034,True,
+sorties,C_v1/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00053,True,
+sorties,C_v1/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00054,True,
+sorties,C_v1/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00055,True,
+sorties,C_v1/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00056,True,
+sorties,C_v1/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00075,True,
+sorties,C_v1/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00076,True,
+sorties,C_v1/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00099,True,
+sorties,C_v1/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00100,True,
+sorties,C_v1/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00147,True,
+sorties,C_v1/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00148,True,
+sorties,C_v1/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00149,True,
+sorties,C_v1/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00150,True,
+sorties,C_v1/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00151,True,
+sorties,C_v1/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00152,True,
+sorties,C_v1/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00163,True,
+sorties,C_v1/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00164,True,
+sorties,C_v1/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00190,True,
+sorties,C_v1/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00191,True,
+sorties,C_v1/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00192,True,
+sorties,C_v1/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00193,True,
+sorties,C_v1/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00194,True,
+sorties,C_v1/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00195,True,
+sorties,C_v1/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00204,True,
+sorties,C_v1/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00205,True,
+sorties,C_v1/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00206,True,
+sorties,C_v1/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00222,True,
+sorties,C_v1/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00223,True,
+sorties,C_v1/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00224,True,
+sorties,C_v1/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00225,True,
+sorties,C_v1/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00226,True,
+sorties,C_v1/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00324,True,
+sorties,C_v1/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00325,True,
+sorties,C_v1/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00326,True,
+sorties,C_v1/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00327,True,
+sorties,C_v1/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00328,True,
+sorties,C_v1/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00329,True,
+sorties,C_v1/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00330,True,
+sorties,C_v1/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00357,True,
+sorties,C_v1/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00358,True,
+sorties,C_v1/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00359,True,
+sorties,C_v1/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00360,True,
+sorties,C_v1/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00361,True,
+sorties,C_v1/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00362,True,
+sorties,C_v1/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00363,True,
+sorties,C_v1/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00364,True,
+sorties,C_v1/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00380,True,
+sorties,C_v1/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00381,True,
+sorties,C_v1/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00382,True,
+sorties,C_v1/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00383,True,
+sorties,C_v1/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00430,True,
+sorties,C_v1/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00431,True,
+sorties,C_v1/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00432,True,
+sorties,C_v1/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00433,True,
+sorties,C_v1/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00434,True,
+sorties,C_v1/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00454,True,
+sorties,C_v1/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00455,True,
+sorties,C_v1/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00456,True,
+sorties,C_v1/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00474,True,
+sorties,C_v1/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00502,True,
+sorties,C_v1/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00506,True,
+sorties,C_v1/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00510,True,
+sorties,C_v1/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00515,True,
+sorties,C_v1/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00520,True,
+sorties,C_v1/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00528,True,
+sorties,C_v1/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00529,True,
+sorties,C_v1/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00530,True,
+sorties,C_v1/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00531,True,
+sorties,C_v1/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00540,True,
+sorties,C_v1/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00541,True,
+sorties,C_v1/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00554,True,
+sorties,C_v1/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00555,True,
+sorties,C_v1/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00556,True,
+sorties,C_v1/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00557,True,
+sorties,C_v1/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00558,True,
+sorties,C_v1/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00559,True,
+sorties,C_v1/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00564,True,
+sorties,C_v1/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00565,True,
+sorties,C_v1/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00579,True,
+sorties,C_v1/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00580,True,
+sorties,C_v1/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00581,True,
+sorties,C_v1/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00582,True,
+sorties,C_v1/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00583,True,
+sorties,C_v1/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00584,True,
+sorties,C_v1/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00585,True,
+sorties,C_v1/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00586,True,
+sorties,C_v1/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00587,True,
+sorties,C_v1/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00588,True,
+sorties,C_v1/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00589,True,
+sorties,C_v1/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00590,True,
+sorties,C_v1/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00591,True,
+sorties,C_v1/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00592,True,
+sorties,C_v1/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00593,True,
+sorties,C_v1/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00612,True,
+sorties,C_v1/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00613,True,
+sorties,C_v1/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00618,True,
+sorties,C_v1/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00619,True,
+sorties,C_v1/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00622,True,
+sorties,C_v1/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00623,True,
+sorties,C_v1/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00676,True,
+sorties,C_v1/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,C_v1/Train/00677,True,
+sorties,C_v1/Train/00677,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00011,True,
+sorties,B_v2_epoch_020/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00012,True,
+sorties,B_v2_epoch_020/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00033,True,
+sorties,B_v2_epoch_020/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00034,True,
+sorties,B_v2_epoch_020/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00053,True,
+sorties,B_v2_epoch_020/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00054,True,
+sorties,B_v2_epoch_020/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00055,True,
+sorties,B_v2_epoch_020/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00056,True,
+sorties,B_v2_epoch_020/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00075,True,
+sorties,B_v2_epoch_020/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00076,True,
+sorties,B_v2_epoch_020/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00099,True,
+sorties,B_v2_epoch_020/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00100,True,
+sorties,B_v2_epoch_020/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00147,True,
+sorties,B_v2_epoch_020/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00148,True,
+sorties,B_v2_epoch_020/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00149,True,
+sorties,B_v2_epoch_020/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00150,True,
+sorties,B_v2_epoch_020/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00151,True,
+sorties,B_v2_epoch_020/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00152,True,
+sorties,B_v2_epoch_020/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00163,True,
+sorties,B_v2_epoch_020/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00164,True,
+sorties,B_v2_epoch_020/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00190,True,
+sorties,B_v2_epoch_020/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00191,True,
+sorties,B_v2_epoch_020/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00192,True,
+sorties,B_v2_epoch_020/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00193,True,
+sorties,B_v2_epoch_020/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00194,True,
+sorties,B_v2_epoch_020/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00195,True,
+sorties,B_v2_epoch_020/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00204,True,
+sorties,B_v2_epoch_020/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00205,True,
+sorties,B_v2_epoch_020/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00206,True,
+sorties,B_v2_epoch_020/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00222,True,
+sorties,B_v2_epoch_020/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00223,True,
+sorties,B_v2_epoch_020/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00224,True,
+sorties,B_v2_epoch_020/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00225,True,
+sorties,B_v2_epoch_020/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00226,True,
+sorties,B_v2_epoch_020/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00324,True,
+sorties,B_v2_epoch_020/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00325,True,
+sorties,B_v2_epoch_020/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00326,True,
+sorties,B_v2_epoch_020/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00327,True,
+sorties,B_v2_epoch_020/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00328,True,
+sorties,B_v2_epoch_020/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00329,True,
+sorties,B_v2_epoch_020/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00330,True,
+sorties,B_v2_epoch_020/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00357,True,
+sorties,B_v2_epoch_020/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00358,True,
+sorties,B_v2_epoch_020/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00359,True,
+sorties,B_v2_epoch_020/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00360,True,
+sorties,B_v2_epoch_020/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00361,True,
+sorties,B_v2_epoch_020/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00362,True,
+sorties,B_v2_epoch_020/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00363,True,
+sorties,B_v2_epoch_020/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00364,True,
+sorties,B_v2_epoch_020/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00380,True,
+sorties,B_v2_epoch_020/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00381,True,
+sorties,B_v2_epoch_020/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00382,True,
+sorties,B_v2_epoch_020/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00383,True,
+sorties,B_v2_epoch_020/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00430,True,
+sorties,B_v2_epoch_020/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00431,True,
+sorties,B_v2_epoch_020/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00432,True,
+sorties,B_v2_epoch_020/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00433,True,
+sorties,B_v2_epoch_020/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00434,True,
+sorties,B_v2_epoch_020/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00454,True,
+sorties,B_v2_epoch_020/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00455,True,
+sorties,B_v2_epoch_020/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00456,True,
+sorties,B_v2_epoch_020/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00474,True,
+sorties,B_v2_epoch_020/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00502,True,
+sorties,B_v2_epoch_020/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00506,True,
+sorties,B_v2_epoch_020/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00510,True,
+sorties,B_v2_epoch_020/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00515,True,
+sorties,B_v2_epoch_020/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00520,True,
+sorties,B_v2_epoch_020/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00528,True,
+sorties,B_v2_epoch_020/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00529,True,
+sorties,B_v2_epoch_020/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00530,True,
+sorties,B_v2_epoch_020/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00531,True,
+sorties,B_v2_epoch_020/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00540,True,
+sorties,B_v2_epoch_020/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00541,True,
+sorties,B_v2_epoch_020/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00554,True,
+sorties,B_v2_epoch_020/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00555,True,
+sorties,B_v2_epoch_020/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00556,True,
+sorties,B_v2_epoch_020/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00557,True,
+sorties,B_v2_epoch_020/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00558,True,
+sorties,B_v2_epoch_020/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00559,True,
+sorties,B_v2_epoch_020/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00564,True,
+sorties,B_v2_epoch_020/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00565,True,
+sorties,B_v2_epoch_020/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00579,True,
+sorties,B_v2_epoch_020/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00580,True,
+sorties,B_v2_epoch_020/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00581,True,
+sorties,B_v2_epoch_020/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00582,True,
+sorties,B_v2_epoch_020/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00583,True,
+sorties,B_v2_epoch_020/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00584,True,
+sorties,B_v2_epoch_020/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00585,True,
+sorties,B_v2_epoch_020/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00586,True,
+sorties,B_v2_epoch_020/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00587,True,
+sorties,B_v2_epoch_020/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00588,True,
+sorties,B_v2_epoch_020/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00589,True,
+sorties,B_v2_epoch_020/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00590,True,
+sorties,B_v2_epoch_020/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00591,True,
+sorties,B_v2_epoch_020/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00592,True,
+sorties,B_v2_epoch_020/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00593,True,
+sorties,B_v2_epoch_020/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00612,True,
+sorties,B_v2_epoch_020/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00613,True,
+sorties,B_v2_epoch_020/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00618,True,
+sorties,B_v2_epoch_020/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00619,True,
+sorties,B_v2_epoch_020/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00622,True,
+sorties,B_v2_epoch_020/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00623,True,
+sorties,B_v2_epoch_020/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00676,True,
+sorties,B_v2_epoch_020/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_020/Train/00677,True,
+sorties,B_v2_epoch_020/Train/00677,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00011,True,
+sorties,B_v2_epoch_035/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00012,True,
+sorties,B_v2_epoch_035/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00033,True,
+sorties,B_v2_epoch_035/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00034,True,
+sorties,B_v2_epoch_035/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00053,True,
+sorties,B_v2_epoch_035/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00054,True,
+sorties,B_v2_epoch_035/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00055,True,
+sorties,B_v2_epoch_035/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00056,True,
+sorties,B_v2_epoch_035/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00075,True,
+sorties,B_v2_epoch_035/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00076,True,
+sorties,B_v2_epoch_035/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00099,True,
+sorties,B_v2_epoch_035/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00100,True,
+sorties,B_v2_epoch_035/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00147,True,
+sorties,B_v2_epoch_035/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00148,True,
+sorties,B_v2_epoch_035/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00149,True,
+sorties,B_v2_epoch_035/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00150,True,
+sorties,B_v2_epoch_035/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00151,True,
+sorties,B_v2_epoch_035/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00152,True,
+sorties,B_v2_epoch_035/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00163,True,
+sorties,B_v2_epoch_035/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00164,True,
+sorties,B_v2_epoch_035/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00190,True,
+sorties,B_v2_epoch_035/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00191,True,
+sorties,B_v2_epoch_035/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00192,True,
+sorties,B_v2_epoch_035/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00193,True,
+sorties,B_v2_epoch_035/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00194,True,
+sorties,B_v2_epoch_035/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00195,True,
+sorties,B_v2_epoch_035/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00204,True,
+sorties,B_v2_epoch_035/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00205,True,
+sorties,B_v2_epoch_035/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00206,True,
+sorties,B_v2_epoch_035/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00222,True,
+sorties,B_v2_epoch_035/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00223,True,
+sorties,B_v2_epoch_035/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00224,True,
+sorties,B_v2_epoch_035/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00225,True,
+sorties,B_v2_epoch_035/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00226,True,
+sorties,B_v2_epoch_035/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00324,True,
+sorties,B_v2_epoch_035/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00325,True,
+sorties,B_v2_epoch_035/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00326,True,
+sorties,B_v2_epoch_035/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00327,True,
+sorties,B_v2_epoch_035/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00328,True,
+sorties,B_v2_epoch_035/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00329,True,
+sorties,B_v2_epoch_035/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00330,True,
+sorties,B_v2_epoch_035/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00357,True,
+sorties,B_v2_epoch_035/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00358,True,
+sorties,B_v2_epoch_035/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00359,True,
+sorties,B_v2_epoch_035/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00360,True,
+sorties,B_v2_epoch_035/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00361,True,
+sorties,B_v2_epoch_035/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00362,True,
+sorties,B_v2_epoch_035/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00363,True,
+sorties,B_v2_epoch_035/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00364,True,
+sorties,B_v2_epoch_035/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00380,True,
+sorties,B_v2_epoch_035/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00381,True,
+sorties,B_v2_epoch_035/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00382,True,
+sorties,B_v2_epoch_035/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00383,True,
+sorties,B_v2_epoch_035/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00430,True,
+sorties,B_v2_epoch_035/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00431,True,
+sorties,B_v2_epoch_035/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00432,True,
+sorties,B_v2_epoch_035/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00433,True,
+sorties,B_v2_epoch_035/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00434,True,
+sorties,B_v2_epoch_035/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00454,True,
+sorties,B_v2_epoch_035/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00455,True,
+sorties,B_v2_epoch_035/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00456,True,
+sorties,B_v2_epoch_035/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00474,True,
+sorties,B_v2_epoch_035/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00502,True,
+sorties,B_v2_epoch_035/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00506,True,
+sorties,B_v2_epoch_035/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00510,True,
+sorties,B_v2_epoch_035/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00515,True,
+sorties,B_v2_epoch_035/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00520,True,
+sorties,B_v2_epoch_035/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00528,True,
+sorties,B_v2_epoch_035/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00529,True,
+sorties,B_v2_epoch_035/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00530,True,
+sorties,B_v2_epoch_035/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00531,True,
+sorties,B_v2_epoch_035/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00540,True,
+sorties,B_v2_epoch_035/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00541,True,
+sorties,B_v2_epoch_035/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00554,True,
+sorties,B_v2_epoch_035/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00555,True,
+sorties,B_v2_epoch_035/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00556,True,
+sorties,B_v2_epoch_035/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00557,True,
+sorties,B_v2_epoch_035/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00558,True,
+sorties,B_v2_epoch_035/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00559,True,
+sorties,B_v2_epoch_035/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00564,True,
+sorties,B_v2_epoch_035/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00565,True,
+sorties,B_v2_epoch_035/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00579,True,
+sorties,B_v2_epoch_035/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00580,True,
+sorties,B_v2_epoch_035/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00581,True,
+sorties,B_v2_epoch_035/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00582,True,
+sorties,B_v2_epoch_035/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00583,True,
+sorties,B_v2_epoch_035/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00584,True,
+sorties,B_v2_epoch_035/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00585,True,
+sorties,B_v2_epoch_035/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00586,True,
+sorties,B_v2_epoch_035/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00587,True,
+sorties,B_v2_epoch_035/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00588,True,
+sorties,B_v2_epoch_035/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00589,True,
+sorties,B_v2_epoch_035/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00590,True,
+sorties,B_v2_epoch_035/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00591,True,
+sorties,B_v2_epoch_035/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00592,True,
+sorties,B_v2_epoch_035/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00593,True,
+sorties,B_v2_epoch_035/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00612,True,
+sorties,B_v2_epoch_035/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00613,True,
+sorties,B_v2_epoch_035/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00618,True,
+sorties,B_v2_epoch_035/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00619,True,
+sorties,B_v2_epoch_035/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00622,True,
+sorties,B_v2_epoch_035/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00623,True,
+sorties,B_v2_epoch_035/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00676,True,
+sorties,B_v2_epoch_035/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_035/Train/00677,True,
+sorties,B_v2_epoch_035/Train/00677,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00011,True,
+sorties,B_v2_epoch_050/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00012,True,
+sorties,B_v2_epoch_050/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00033,True,
+sorties,B_v2_epoch_050/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00034,True,
+sorties,B_v2_epoch_050/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00053,True,
+sorties,B_v2_epoch_050/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00054,True,
+sorties,B_v2_epoch_050/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00055,True,
+sorties,B_v2_epoch_050/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00056,True,
+sorties,B_v2_epoch_050/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00075,True,
+sorties,B_v2_epoch_050/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00076,True,
+sorties,B_v2_epoch_050/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00099,True,
+sorties,B_v2_epoch_050/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00100,True,
+sorties,B_v2_epoch_050/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00147,True,
+sorties,B_v2_epoch_050/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00148,True,
+sorties,B_v2_epoch_050/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00149,True,
+sorties,B_v2_epoch_050/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00150,True,
+sorties,B_v2_epoch_050/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00151,True,
+sorties,B_v2_epoch_050/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00152,True,
+sorties,B_v2_epoch_050/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00163,True,
+sorties,B_v2_epoch_050/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00164,True,
+sorties,B_v2_epoch_050/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00190,True,
+sorties,B_v2_epoch_050/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00191,True,
+sorties,B_v2_epoch_050/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00192,True,
+sorties,B_v2_epoch_050/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00193,True,
+sorties,B_v2_epoch_050/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00194,True,
+sorties,B_v2_epoch_050/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00195,True,
+sorties,B_v2_epoch_050/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00204,True,
+sorties,B_v2_epoch_050/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00205,True,
+sorties,B_v2_epoch_050/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00206,True,
+sorties,B_v2_epoch_050/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00222,True,
+sorties,B_v2_epoch_050/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00223,True,
+sorties,B_v2_epoch_050/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00224,True,
+sorties,B_v2_epoch_050/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00225,True,
+sorties,B_v2_epoch_050/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00226,True,
+sorties,B_v2_epoch_050/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00324,True,
+sorties,B_v2_epoch_050/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00325,True,
+sorties,B_v2_epoch_050/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00326,True,
+sorties,B_v2_epoch_050/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00327,True,
+sorties,B_v2_epoch_050/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00328,True,
+sorties,B_v2_epoch_050/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00329,True,
+sorties,B_v2_epoch_050/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00330,True,
+sorties,B_v2_epoch_050/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00357,True,
+sorties,B_v2_epoch_050/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00358,True,
+sorties,B_v2_epoch_050/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00359,True,
+sorties,B_v2_epoch_050/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00360,True,
+sorties,B_v2_epoch_050/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00361,True,
+sorties,B_v2_epoch_050/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00362,True,
+sorties,B_v2_epoch_050/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00363,True,
+sorties,B_v2_epoch_050/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00364,True,
+sorties,B_v2_epoch_050/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00380,True,
+sorties,B_v2_epoch_050/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00381,True,
+sorties,B_v2_epoch_050/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00382,True,
+sorties,B_v2_epoch_050/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00383,True,
+sorties,B_v2_epoch_050/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00430,True,
+sorties,B_v2_epoch_050/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00431,True,
+sorties,B_v2_epoch_050/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00432,True,
+sorties,B_v2_epoch_050/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00433,True,
+sorties,B_v2_epoch_050/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00434,True,
+sorties,B_v2_epoch_050/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00454,True,
+sorties,B_v2_epoch_050/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00455,True,
+sorties,B_v2_epoch_050/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00456,True,
+sorties,B_v2_epoch_050/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00474,True,
+sorties,B_v2_epoch_050/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00502,True,
+sorties,B_v2_epoch_050/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00506,True,
+sorties,B_v2_epoch_050/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00510,True,
+sorties,B_v2_epoch_050/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00515,True,
+sorties,B_v2_epoch_050/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00520,True,
+sorties,B_v2_epoch_050/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00528,True,
+sorties,B_v2_epoch_050/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00529,True,
+sorties,B_v2_epoch_050/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00530,True,
+sorties,B_v2_epoch_050/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00531,True,
+sorties,B_v2_epoch_050/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00540,True,
+sorties,B_v2_epoch_050/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00541,True,
+sorties,B_v2_epoch_050/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00554,True,
+sorties,B_v2_epoch_050/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00555,True,
+sorties,B_v2_epoch_050/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00556,True,
+sorties,B_v2_epoch_050/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00557,True,
+sorties,B_v2_epoch_050/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00558,True,
+sorties,B_v2_epoch_050/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00559,True,
+sorties,B_v2_epoch_050/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00564,True,
+sorties,B_v2_epoch_050/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00565,True,
+sorties,B_v2_epoch_050/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00579,True,
+sorties,B_v2_epoch_050/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00580,True,
+sorties,B_v2_epoch_050/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00581,True,
+sorties,B_v2_epoch_050/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00582,True,
+sorties,B_v2_epoch_050/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00583,True,
+sorties,B_v2_epoch_050/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00584,True,
+sorties,B_v2_epoch_050/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00585,True,
+sorties,B_v2_epoch_050/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00586,True,
+sorties,B_v2_epoch_050/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00587,True,
+sorties,B_v2_epoch_050/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00588,True,
+sorties,B_v2_epoch_050/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00589,True,
+sorties,B_v2_epoch_050/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00590,True,
+sorties,B_v2_epoch_050/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00591,True,
+sorties,B_v2_epoch_050/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00592,True,
+sorties,B_v2_epoch_050/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00593,True,
+sorties,B_v2_epoch_050/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00612,True,
+sorties,B_v2_epoch_050/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00613,True,
+sorties,B_v2_epoch_050/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00618,True,
+sorties,B_v2_epoch_050/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00619,True,
+sorties,B_v2_epoch_050/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00622,True,
+sorties,B_v2_epoch_050/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00623,True,
+sorties,B_v2_epoch_050/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00676,True,
+sorties,B_v2_epoch_050/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,B_v2_epoch_050/Train/00677,True,
+sorties,B_v2_epoch_050/Train/00677,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00011,True,
+sorties,D_color/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00012,True,
+sorties,D_color/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00033,True,
+sorties,D_color/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00034,True,
+sorties,D_color/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00053,True,
+sorties,D_color/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00054,True,
+sorties,D_color/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00055,True,
+sorties,D_color/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00056,True,
+sorties,D_color/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00075,True,
+sorties,D_color/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00076,True,
+sorties,D_color/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00099,True,
+sorties,D_color/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00100,True,
+sorties,D_color/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00147,True,
+sorties,D_color/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00148,True,
+sorties,D_color/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00149,True,
+sorties,D_color/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00150,True,
+sorties,D_color/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00151,True,
+sorties,D_color/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00152,True,
+sorties,D_color/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00163,True,
+sorties,D_color/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00164,True,
+sorties,D_color/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00190,True,
+sorties,D_color/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00191,True,
+sorties,D_color/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00192,True,
+sorties,D_color/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00193,True,
+sorties,D_color/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00194,True,
+sorties,D_color/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00195,True,
+sorties,D_color/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00204,True,
+sorties,D_color/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00205,True,
+sorties,D_color/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00206,True,
+sorties,D_color/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00222,True,
+sorties,D_color/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00223,True,
+sorties,D_color/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00224,True,
+sorties,D_color/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00225,True,
+sorties,D_color/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00226,True,
+sorties,D_color/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00324,True,
+sorties,D_color/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00325,True,
+sorties,D_color/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00326,True,
+sorties,D_color/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00327,True,
+sorties,D_color/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00328,True,
+sorties,D_color/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00329,True,
+sorties,D_color/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00330,True,
+sorties,D_color/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00357,True,
+sorties,D_color/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00358,True,
+sorties,D_color/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00359,True,
+sorties,D_color/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00360,True,
+sorties,D_color/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00361,True,
+sorties,D_color/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00362,True,
+sorties,D_color/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00363,True,
+sorties,D_color/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00364,True,
+sorties,D_color/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00380,True,
+sorties,D_color/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00381,True,
+sorties,D_color/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00382,True,
+sorties,D_color/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00383,True,
+sorties,D_color/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00430,True,
+sorties,D_color/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00431,True,
+sorties,D_color/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00432,True,
+sorties,D_color/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00433,True,
+sorties,D_color/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00434,True,
+sorties,D_color/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00454,True,
+sorties,D_color/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00455,True,
+sorties,D_color/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00456,True,
+sorties,D_color/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00474,True,
+sorties,D_color/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00502,True,
+sorties,D_color/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00506,True,
+sorties,D_color/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00510,True,
+sorties,D_color/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00515,True,
+sorties,D_color/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00520,True,
+sorties,D_color/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00528,True,
+sorties,D_color/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00529,True,
+sorties,D_color/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00530,True,
+sorties,D_color/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00531,True,
+sorties,D_color/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00540,True,
+sorties,D_color/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00541,True,
+sorties,D_color/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00554,True,
+sorties,D_color/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00555,True,
+sorties,D_color/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00556,True,
+sorties,D_color/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00557,True,
+sorties,D_color/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00558,True,
+sorties,D_color/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00559,True,
+sorties,D_color/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00564,True,
+sorties,D_color/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00565,True,
+sorties,D_color/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00579,True,
+sorties,D_color/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00580,True,
+sorties,D_color/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00581,True,
+sorties,D_color/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00582,True,
+sorties,D_color/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00583,True,
+sorties,D_color/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00584,True,
+sorties,D_color/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00585,True,
+sorties,D_color/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00586,True,
+sorties,D_color/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00587,True,
+sorties,D_color/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00588,True,
+sorties,D_color/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00589,True,
+sorties,D_color/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00590,True,
+sorties,D_color/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00591,True,
+sorties,D_color/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00592,True,
+sorties,D_color/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00593,True,
+sorties,D_color/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00612,True,
+sorties,D_color/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00613,True,
+sorties,D_color/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00618,True,
+sorties,D_color/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00619,True,
+sorties,D_color/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00622,True,
+sorties,D_color/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00623,True,
+sorties,D_color/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00676,True,
+sorties,D_color/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_color/Train/00677,True,
+sorties,D_color/Train/00677,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00011,True,
+sorties,D_reconstruction/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00012,True,
+sorties,D_reconstruction/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00033,True,
+sorties,D_reconstruction/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00034,True,
+sorties,D_reconstruction/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00053,True,
+sorties,D_reconstruction/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00054,True,
+sorties,D_reconstruction/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00055,True,
+sorties,D_reconstruction/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00056,True,
+sorties,D_reconstruction/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00075,True,
+sorties,D_reconstruction/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00076,True,
+sorties,D_reconstruction/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00099,True,
+sorties,D_reconstruction/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00100,True,
+sorties,D_reconstruction/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00147,True,
+sorties,D_reconstruction/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00148,True,
+sorties,D_reconstruction/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00149,True,
+sorties,D_reconstruction/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00150,True,
+sorties,D_reconstruction/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00151,True,
+sorties,D_reconstruction/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00152,True,
+sorties,D_reconstruction/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00163,True,
+sorties,D_reconstruction/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00164,True,
+sorties,D_reconstruction/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00190,True,
+sorties,D_reconstruction/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00191,True,
+sorties,D_reconstruction/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00192,True,
+sorties,D_reconstruction/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00193,True,
+sorties,D_reconstruction/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00194,True,
+sorties,D_reconstruction/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00195,True,
+sorties,D_reconstruction/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00204,True,
+sorties,D_reconstruction/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00205,True,
+sorties,D_reconstruction/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00206,True,
+sorties,D_reconstruction/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00222,True,
+sorties,D_reconstruction/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00223,True,
+sorties,D_reconstruction/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00224,True,
+sorties,D_reconstruction/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00225,True,
+sorties,D_reconstruction/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00226,True,
+sorties,D_reconstruction/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00324,True,
+sorties,D_reconstruction/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00325,True,
+sorties,D_reconstruction/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00326,True,
+sorties,D_reconstruction/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00327,True,
+sorties,D_reconstruction/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00328,True,
+sorties,D_reconstruction/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00329,True,
+sorties,D_reconstruction/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00330,True,
+sorties,D_reconstruction/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00357,True,
+sorties,D_reconstruction/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00358,True,
+sorties,D_reconstruction/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00359,True,
+sorties,D_reconstruction/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00360,True,
+sorties,D_reconstruction/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00361,True,
+sorties,D_reconstruction/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00362,True,
+sorties,D_reconstruction/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00363,True,
+sorties,D_reconstruction/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00364,True,
+sorties,D_reconstruction/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00380,True,
+sorties,D_reconstruction/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00381,True,
+sorties,D_reconstruction/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00382,True,
+sorties,D_reconstruction/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00383,True,
+sorties,D_reconstruction/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00430,True,
+sorties,D_reconstruction/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00431,True,
+sorties,D_reconstruction/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00432,True,
+sorties,D_reconstruction/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00433,True,
+sorties,D_reconstruction/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00434,True,
+sorties,D_reconstruction/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00454,True,
+sorties,D_reconstruction/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00455,True,
+sorties,D_reconstruction/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00456,True,
+sorties,D_reconstruction/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00474,True,
+sorties,D_reconstruction/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00502,True,
+sorties,D_reconstruction/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00506,True,
+sorties,D_reconstruction/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00510,True,
+sorties,D_reconstruction/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00515,True,
+sorties,D_reconstruction/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00520,True,
+sorties,D_reconstruction/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00528,True,
+sorties,D_reconstruction/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00529,True,
+sorties,D_reconstruction/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00530,True,
+sorties,D_reconstruction/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00531,True,
+sorties,D_reconstruction/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00540,True,
+sorties,D_reconstruction/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00541,True,
+sorties,D_reconstruction/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00554,True,
+sorties,D_reconstruction/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00555,True,
+sorties,D_reconstruction/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00556,True,
+sorties,D_reconstruction/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00557,True,
+sorties,D_reconstruction/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00558,True,
+sorties,D_reconstruction/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00559,True,
+sorties,D_reconstruction/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00564,True,
+sorties,D_reconstruction/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00565,True,
+sorties,D_reconstruction/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00579,True,
+sorties,D_reconstruction/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00580,True,
+sorties,D_reconstruction/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00581,True,
+sorties,D_reconstruction/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00582,True,
+sorties,D_reconstruction/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00583,True,
+sorties,D_reconstruction/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00584,True,
+sorties,D_reconstruction/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00585,True,
+sorties,D_reconstruction/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00586,True,
+sorties,D_reconstruction/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00587,True,
+sorties,D_reconstruction/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00588,True,
+sorties,D_reconstruction/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00589,True,
+sorties,D_reconstruction/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00590,True,
+sorties,D_reconstruction/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00591,True,
+sorties,D_reconstruction/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00592,True,
+sorties,D_reconstruction/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00593,True,
+sorties,D_reconstruction/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00612,True,
+sorties,D_reconstruction/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00613,True,
+sorties,D_reconstruction/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00618,True,
+sorties,D_reconstruction/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00619,True,
+sorties,D_reconstruction/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00622,True,
+sorties,D_reconstruction/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00623,True,
+sorties,D_reconstruction/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00676,True,
+sorties,D_reconstruction/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_reconstruction/Train/00677,True,
+sorties,D_reconstruction/Train/00677,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00011,True,
+sorties,D_combined/Train/00011,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00012,True,
+sorties,D_combined/Train/00012,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00033,True,
+sorties,D_combined/Train/00033,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00034,True,
+sorties,D_combined/Train/00034,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00053,True,
+sorties,D_combined/Train/00053,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00054,True,
+sorties,D_combined/Train/00054,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00055,True,
+sorties,D_combined/Train/00055,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00056,True,
+sorties,D_combined/Train/00056,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00075,True,
+sorties,D_combined/Train/00075,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00076,True,
+sorties,D_combined/Train/00076,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00099,True,
+sorties,D_combined/Train/00099,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00100,True,
+sorties,D_combined/Train/00100,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00147,True,
+sorties,D_combined/Train/00147,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00148,True,
+sorties,D_combined/Train/00148,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00149,True,
+sorties,D_combined/Train/00149,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00150,True,
+sorties,D_combined/Train/00150,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00151,True,
+sorties,D_combined/Train/00151,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00152,True,
+sorties,D_combined/Train/00152,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00163,True,
+sorties,D_combined/Train/00163,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00164,True,
+sorties,D_combined/Train/00164,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00190,True,
+sorties,D_combined/Train/00190,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00191,True,
+sorties,D_combined/Train/00191,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00192,True,
+sorties,D_combined/Train/00192,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00193,True,
+sorties,D_combined/Train/00193,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00194,True,
+sorties,D_combined/Train/00194,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00195,True,
+sorties,D_combined/Train/00195,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00204,True,
+sorties,D_combined/Train/00204,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00205,True,
+sorties,D_combined/Train/00205,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00206,True,
+sorties,D_combined/Train/00206,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00222,True,
+sorties,D_combined/Train/00222,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00223,True,
+sorties,D_combined/Train/00223,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00224,True,
+sorties,D_combined/Train/00224,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00225,True,
+sorties,D_combined/Train/00225,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00226,True,
+sorties,D_combined/Train/00226,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00324,True,
+sorties,D_combined/Train/00324,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00325,True,
+sorties,D_combined/Train/00325,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00326,True,
+sorties,D_combined/Train/00326,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00327,True,
+sorties,D_combined/Train/00327,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00328,True,
+sorties,D_combined/Train/00328,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00329,True,
+sorties,D_combined/Train/00329,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00330,True,
+sorties,D_combined/Train/00330,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00357,True,
+sorties,D_combined/Train/00357,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00358,True,
+sorties,D_combined/Train/00358,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00359,True,
+sorties,D_combined/Train/00359,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00360,True,
+sorties,D_combined/Train/00360,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00361,True,
+sorties,D_combined/Train/00361,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00362,True,
+sorties,D_combined/Train/00362,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00363,True,
+sorties,D_combined/Train/00363,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00364,True,
+sorties,D_combined/Train/00364,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00380,True,
+sorties,D_combined/Train/00380,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00381,True,
+sorties,D_combined/Train/00381,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00382,True,
+sorties,D_combined/Train/00382,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00383,True,
+sorties,D_combined/Train/00383,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00430,True,
+sorties,D_combined/Train/00430,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00431,True,
+sorties,D_combined/Train/00431,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00432,True,
+sorties,D_combined/Train/00432,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00433,True,
+sorties,D_combined/Train/00433,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00434,True,
+sorties,D_combined/Train/00434,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00454,True,
+sorties,D_combined/Train/00454,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00455,True,
+sorties,D_combined/Train/00455,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00456,True,
+sorties,D_combined/Train/00456,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00474,True,
+sorties,D_combined/Train/00474,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00502,True,
+sorties,D_combined/Train/00502,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00506,True,
+sorties,D_combined/Train/00506,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00510,True,
+sorties,D_combined/Train/00510,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00515,True,
+sorties,D_combined/Train/00515,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00520,True,
+sorties,D_combined/Train/00520,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00528,True,
+sorties,D_combined/Train/00528,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00529,True,
+sorties,D_combined/Train/00529,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00530,True,
+sorties,D_combined/Train/00530,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00531,True,
+sorties,D_combined/Train/00531,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00540,True,
+sorties,D_combined/Train/00540,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00541,True,
+sorties,D_combined/Train/00541,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00554,True,
+sorties,D_combined/Train/00554,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00555,True,
+sorties,D_combined/Train/00555,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00556,True,
+sorties,D_combined/Train/00556,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00557,True,
+sorties,D_combined/Train/00557,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00558,True,
+sorties,D_combined/Train/00558,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00559,True,
+sorties,D_combined/Train/00559,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00564,True,
+sorties,D_combined/Train/00564,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00565,True,
+sorties,D_combined/Train/00565,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00579,True,
+sorties,D_combined/Train/00579,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00580,True,
+sorties,D_combined/Train/00580,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00581,True,
+sorties,D_combined/Train/00581,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00582,True,
+sorties,D_combined/Train/00582,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00583,True,
+sorties,D_combined/Train/00583,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00584,True,
+sorties,D_combined/Train/00584,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00585,True,
+sorties,D_combined/Train/00585,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00586,True,
+sorties,D_combined/Train/00586,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00587,True,
+sorties,D_combined/Train/00587,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00588,True,
+sorties,D_combined/Train/00588,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00589,True,
+sorties,D_combined/Train/00589,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00590,True,
+sorties,D_combined/Train/00590,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00591,True,
+sorties,D_combined/Train/00591,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00592,True,
+sorties,D_combined/Train/00592,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00593,True,
+sorties,D_combined/Train/00593,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00612,True,
+sorties,D_combined/Train/00612,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00613,True,
+sorties,D_combined/Train/00613,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00618,True,
+sorties,D_combined/Train/00618,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00619,True,
+sorties,D_combined/Train/00619,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00622,True,
+sorties,D_combined/Train/00622,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00623,True,
+sorties,D_combined/Train/00623,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00676,True,
+sorties,D_combined/Train/00676,True,MAE decodeurs 0.0
+métriques_sauvegardées,D_combined/Train/00677,True,
+sorties,D_combined/Train/00677,True,MAE decodeurs 0.0

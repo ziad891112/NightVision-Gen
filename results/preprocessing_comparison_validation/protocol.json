@@ -1,0 +1,76 @@
+{
+  "split": "val",
+  "resolution": "original",
+  "n_pairs": 104,
+  "n_groups": 37,
+  "methods": [
+    "Low",
+    "Gamma",
+    "CLAHE",
+    "HE",
+    "Bilateral",
+    "NLM",
+    "Gamma+CLAHE",
+    "Gamma+NLM",
+    "CLAHE+NLM",
+    "Gamma+Bilateral",
+    "CLAHE+Bilateral",
+    "SSR",
+    "MSR",
+    "MSRCR",
+    "LIME simpl."
+  ],
+  "seed": 42,
+  "bootstrap_replicates": 5000,
+  "bootstrap_unit": "candidate_scene_group",
+  "gamma": 0.5,
+  "clahe_clip_limit": 2,
+  "clahe_grid": [
+    8,
+    8
+  ],
+  "he": "LAB L",
+  "nlm": {
+    "h": 7,
+    "hColor": 7,
+    "template": 7,
+    "search": 21
+  },
+  "bilateral": {
+    "d": 7,
+    "sigmaColor": 25,
+    "sigmaSpace": 25
+  },
+  "ssr_sigma": 50,
+  "msr_sigmas": [
+    15,
+    50,
+    100
+  ],
+  "retinex_render_percentiles": [
+    1,
+    99
+  ],
+  "msrcr": {
+    "alpha": 125,
+    "beta": 46
+  },
+  "lime_variant": {
+    "official": false,
+    "lambda": 0.15,
+    "weight_epsilon": 0.02,
+    "iterations": 40,
+    "min_illum": 0.05,
+    "gamma": 0.8
+  },
+  "manifest_sha256": {
+    "train": "1c7c5cfb6ab6cc453e6a9051f6669c3ad89ebd9ae345d77cbee4f909539f9916",
+    "val": "9d7be77c4ee2ee958382166c2bdc8d2177c27467764a4ab24cec34d3c0df1cd3",
+    "test": "9661c5cac71f8e88f03f6ff89eff3a0e3d5ae8db2cdb32fac0ea66a2b14145db"
+  },
+  "duplicate_candidates_sha256": "6eb89bae296c2de79b1e07ed8b729ad7d9f1150c1198785eaa3866c7a54faa64",
+  "test_pixels_used": false,
+  "model_trained": false,
+  "parameters_optimized": false,
+  "ai_assistance": "ChatGPT: assistance à la rédaction et au code, à déclarer dans le README"
+}

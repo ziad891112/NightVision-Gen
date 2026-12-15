@@ -1,0 +1,18 @@
+{
+  "core_pipeline_checks_passed": true,
+  "all_checks_passed": true,
+  "full_patch_coverage": true,
+  "patch_checks": 41340,
+  "original_checks": 1378,
+  "restored_images_checked": 936,
+  "issues": 0,
+  "test_pixels_used": false,
+  "trained": false,
+  "source_files_modified": false,
+  "manifest_sha256": {
+    "train": "1c7c5cfb6ab6cc453e6a9051f6669c3ad89ebd9ae345d77cbee4f909539f9916",
+    "val": "9d7be77c4ee2ee958382166c2bdc8d2177c27467764a4ab24cec34d3c0df1cd3",
+    "patches": "a112401b1a34999e44f18de37b3af75fc4cd8769d2d6dff6f3f3f370a9500db7"
+  },
+  "limitations": "Oracle et identité : contrôle technique sans poids appris. Pas de preuve de fidélité chromatique apprise. Une permutation favorable ne suffit pas à prouver une erreur de pipeline."
+}

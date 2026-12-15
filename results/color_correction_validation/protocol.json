@@ -1,0 +1,15 @@
+{
+  "split": "val",
+  "n_pairs": 104,
+  "n_groups": 37,
+  "source_run": "B_v3_psnr",
+  "best_step": 16000,
+  "checkpoint_sha256": "10c4cc9f4d65416c2c80fe3d8d8598ac94789277e2643599f1013188c35b6f68",
+  "val_sha256": "9d7be77c4ee2ee958382166c2bdc8d2177c27467764a4ab24cec34d3c0df1cd3",
+  "color_correction_alpha": 0.75,
+  "original_chroma_alpha": 1.0,
+  "device": "cpu",
+  "bootstrap": 5000,
+  "test_pixels_used": false,
+  "exploratory_after_official_test": true
+}
