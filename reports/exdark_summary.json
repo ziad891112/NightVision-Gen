@@ -1,0 +1,21 @@
+{
+  "images_found": 7363,
+  "eligible_images": 7327,
+  "excluded": 36,
+  "evaluation_images": 1000,
+  "evaluation_classes": {
+    "Bicycle": 88,
+    "Boat": 92,
+    "Bottle": 75,
+    "Bus": 72,
+    "Car": 87,
+    "Cat": 100,
+    "Chair": 88,
+    "Cup": 71,
+    "Dog": 109,
+    "Motorbike": 68,
+    "People": 82,
+    "Table": 68
+  },
+  "seed": 42
+}

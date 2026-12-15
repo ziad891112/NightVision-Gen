@@ -1,0 +1,17 @@
+{
+  "valid_pairs": 789,
+  "pair_splits": {
+    "train": 585,
+    "val": 104,
+    "test": 100
+  },
+  "issues": 0,
+  "duplicate_candidates": 961,
+  "patch_counts": {
+    "train": 11700,
+    "val": 2080
+  },
+  "seed": 42,
+  "patch_size": 128,
+  "phash_threshold": 4
+}

@@ -1,0 +1,17 @@
+.venv/
+.venv_cuda/
+data/
+backup*/
+__pycache__/
+.ipynb_checkpoints/
+*.bak
+*.pyc
+*.log
+*.tmp
+*.zip
+.env
+.env.*
+secrets.toml
+last.pt
+Thumbs.db
+.DS_Store

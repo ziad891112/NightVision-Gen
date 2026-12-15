@@ -1,0 +1,12 @@
+.block-container{max-width:1160px;padding-top:2rem;padding-bottom:3rem;}
+.nvg-hero{border:1px solid #29465b;border-radius:22px;padding:30px 32px;margin-bottom:22px;background:radial-gradient(ellipse at 90% 10%,#164947 0%,#101d2b 52%,#0d1724 100%);}
+.nvg-hero .eyebrow{font-size:.7rem;font-weight:700;color:#82d8cf;letter-spacing:.16em;}
+.nvg-hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.15;letter-spacing:-.055em;margin:12px 0;color:#f0f6fa;}
+.nvg-hero h1 span{color:#62dfc8;}
+.nvg-hero p{font-size:1.1rem;color:#d4e4ed;margin:0 0 20px;}
+.nvg-tags{font-size:.8rem;color:#a3beca;}
+[data-testid="stMetric"]{border:1px solid #294158;border-radius:14px;padding:14px;background:#142033;}
+[data-testid="stImage"] img{border-radius:12px;}
+[data-testid="stTabs"] button{font-size:1rem;font-weight:600;}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{line-height:1.5;}
+[data-testid="stMetricValue"]{font-size:1.3rem;white-space:normal;overflow-wrap:anywhere;}
