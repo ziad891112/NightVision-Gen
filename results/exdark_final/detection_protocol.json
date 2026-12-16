@@ -1,0 +1,74 @@
+{
+  "selection_sha256": "0736f2252895b2e9cd8af3869e0376d5660a6d4a40cef6b2ddb4e22523a518b7",
+  "sample_sha256": "4d0119bf8bef6539fc1065e3fa3390d13ce6759f75a5ccaf3c99beb9aa546e5a",
+  "annotations_sha256": "b40d4dd1bbabb3a48d6af8cc33ded1c948d6cc16929f6d34c4da4472b70e40aa",
+  "detector": "yolov8n.pt",
+  "detector_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "ultralytics": "8.4.239",
+  "torch": "2.8.0+cu128",
+  "opencv": "5.1.0",
+  "imgsz": 640,
+  "nms_iou": 0.7,
+  "ap_min_conf": 0.001,
+  "operating_conf": 0.25,
+  "operating_iou": 0.5,
+  "max_det": 300,
+  "seed_base": 2900042,
+  "conditions": [
+    "Low",
+    "Gamma+CLAHE",
+    "Best"
+  ],
+  "mapping": {
+    "Bicycle": [
+      1,
+      "bicycle"
+    ],
+    "Boat": [
+      8,
+      "boat"
+    ],
+    "Bottle": [
+      39,
+      "bottle"
+    ],
+    "Bus": [
+      5,
+      "bus"
+    ],
+    "Car": [
+      2,
+      "car"
+    ],
+    "Cat": [
+      15,
+      "cat"
+    ],
+    "Chair": [
+      56,
+      "chair"
+    ],
+    "Cup": [
+      41,
+      "cup"
+    ],
+    "Dog": [
+      16,
+      "dog"
+    ],
+    "Motorbike": [
+      3,
+      "motorcycle"
+    ],
+    "People": [
+      0,
+      "person"
+    ],
+    "Table": [
+      60,
+      "dining table"
+    ]
+  },
+  "resolution": "original restoration; YOLO letterbox imgsz640",
+  "niqe": false
+}

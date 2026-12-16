@@ -1,0 +1,30 @@
+{
+  "signature": "8a84c03c09e8c30094217f812cc4782cbc332b0ba7b2fe39b38e09c7adbe7d2d",
+  "image": "data/raw/ExDark/images/ExDark/Cat/2015_03714.jpg",
+  "rows": [
+    {
+      "image_id": 429,
+      "method": "Low",
+      "restore_seconds": 6.000002031214535e-06,
+      "detect_seconds": 0.008716899988939986,
+      "saturation": 0.00012761900472190317,
+      "predictions": []
+    },
+    {
+      "image_id": 429,
+      "method": "Gamma+CLAHE",
+      "restore_seconds": 0.02536040000268258,
+      "detect_seconds": 0.011255099991103634,
+      "saturation": 0.00015639583911997938,
+      "predictions": []
+    },
+    {
+      "image_id": 429,
+      "method": "Best",
+      "restore_seconds": 8.379996199990273,
+      "detect_seconds": 0.0106625000044005,
+      "saturation": 0.006150735560910549,
+      "predictions": []
+    }
+  ]
+}

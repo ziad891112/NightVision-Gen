@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "8a84c03c09e8c30094217f812cc4782cbc332b0ba7b2fe39b38e09c7adbe7d2d",
+  "n_images": 1000,
+  "ground_truth_boxes": 3229,
+  "niqe": "Non calculé : bonus",
+  "recall": "Micro, confiance 0.25 et IoU 0.50; AR100 COCO séparé"
+}
