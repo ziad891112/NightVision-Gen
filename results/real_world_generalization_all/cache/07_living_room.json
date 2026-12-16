@@ -1,0 +1,866 @@
+{
+  "signature": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "source_sha256": "0d31020ca7c5cf9ea6eaa26e3499e61599cd3b36bc23f8962224d8651d19d1fd",
+  "rows": [
+    {
+      "image": "07_living_room",
+      "method": "Low",
+      "seed": 3900048,
+      "restore_seconds": 0.0,
+      "detect_seconds": 0.0279718999954639,
+      "detection_count": 2,
+      "mean_luminance": 0.1773333102464676,
+      "dark_pixels": 0.3111393229166667,
+      "saturation": 9.403935185185185e-05,
+      "luminance_std": 0.17926913499832153,
+      "origin": "reused"
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma",
+      "seed": 3900048,
+      "restore_seconds": 0.024093199986964464,
+      "detect_seconds": 0.025306299998192117,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.3645949959754944,
+      "dark_pixels": 0.00916015625,
+      "saturation": 0.00018012152777777777,
+      "luminance_std": 0.20661500096321106
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE",
+      "seed": 3900048,
+      "restore_seconds": 0.014714000019012019,
+      "detect_seconds": 0.008887700008926913,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.25524166226387024,
+      "dark_pixels": 0.11042100694444444,
+      "saturation": 0.011037326388888888,
+      "luminance_std": 0.2200869917869568
+    },
+    {
+      "image": "07_living_room",
+      "method": "HE",
+      "seed": 3900048,
+      "restore_seconds": 0.011954699992202222,
+      "detect_seconds": 0.008077100006630644,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.48446258902549744,
+      "dark_pixels": 0.03688802083333333,
+      "saturation": 0.08307870370370371,
+      "luminance_std": 0.2763460874557495
+    },
+    {
+      "image": "07_living_room",
+      "method": "Bilateral",
+      "seed": 3900048,
+      "restore_seconds": 0.011242899985518306,
+      "detect_seconds": 0.008731999987503514,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.17733833193778992,
+      "dark_pixels": 0.3109592013888889,
+      "saturation": 5.787037037037037e-05,
+      "luminance_std": 0.17894138395786285
+    },
+    {
+      "image": "07_living_room",
+      "method": "NLM",
+      "seed": 3900048,
+      "restore_seconds": 2.251306999998633,
+      "detect_seconds": 0.01481749999220483,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.17561966180801392,
+      "dark_pixels": 0.3248198784722222,
+      "saturation": 0.00013382523148148148,
+      "luminance_std": 0.17905408143997192
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+CLAHE",
+      "seed": 3900048,
+      "restore_seconds": 0.04241130000445992,
+      "detect_seconds": 0.019960700010415167,
+      "detection_count": 2,
+      "mean_luminance": 0.4014212191104889,
+      "dark_pixels": 0.010750144675925926,
+      "saturation": 0.00876953125,
+      "luminance_std": 0.21497754752635956,
+      "origin": "reused"
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+NLM",
+      "seed": 3900048,
+      "restore_seconds": 2.209721699997317,
+      "detect_seconds": 0.028331700013950467,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.36351487040519714,
+      "dark_pixels": 0.008512008101851851,
+      "saturation": 0.00015335648148148148,
+      "luminance_std": 0.2061910778284073
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE+NLM",
+      "seed": 3900048,
+      "restore_seconds": 2.150350599986268,
+      "detect_seconds": 0.02948550001019612,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.2535924017429352,
+      "dark_pixels": 0.11675202546296297,
+      "saturation": 0.010726273148148148,
+      "luminance_std": 0.2196405529975891
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+Bilateral",
+      "seed": 3900048,
+      "restore_seconds": 0.033284800010733306,
+      "detect_seconds": 0.033092400000896305,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.3646816313266754,
+      "dark_pixels": 0.007146267361111111,
+      "saturation": 5.570023148148148e-05,
+      "luminance_std": 0.2061946839094162
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE+Bilateral",
+      "seed": 3900048,
+      "restore_seconds": 0.02611470001284033,
+      "detect_seconds": 0.028510799980722368,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.2552552819252014,
+      "dark_pixels": 0.10936197916666666,
+      "saturation": 0.010916521990740741,
+      "luminance_std": 0.21972353756427765
+    },
+    {
+      "image": "07_living_room",
+      "method": "SSR",
+      "seed": 3900048,
+      "restore_seconds": 0.33282430001418106,
+      "detect_seconds": 0.028457800013711676,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.6837086081504822,
+      "dark_pixels": 0.012298177083333334,
+      "saturation": 0.020593894675925924,
+      "luminance_std": 0.17523708939552307
+    },
+    {
+      "image": "07_living_room",
+      "method": "MSR",
+      "seed": 3900048,
+      "restore_seconds": 1.017192699975567,
+      "detect_seconds": 0.028684799995971844,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.6816996932029724,
+      "dark_pixels": 0.011767939814814814,
+      "saturation": 0.02135054976851852,
+      "luminance_std": 0.17611253261566162
+    },
+    {
+      "image": "07_living_room",
+      "method": "MSRCR",
+      "seed": 3900048,
+      "restore_seconds": 1.0964825999981258,
+      "detect_seconds": 0.030692100001033396,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.676387369632721,
+      "dark_pixels": 0.01265625,
+      "saturation": 0.02236472800925926,
+      "luminance_std": 0.17233598232269287
+    },
+    {
+      "image": "07_living_room",
+      "method": "LIME simpl.",
+      "seed": 3900048,
+      "restore_seconds": 0.7124627000011969,
+      "detect_seconds": 0.02883369999472052,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.4972616136074066,
+      "dark_pixels": 0.01236183449074074,
+      "saturation": 0.010999710648148147,
+      "luminance_std": 0.2179388403892517
+    },
+    {
+      "image": "07_living_room",
+      "method": "A",
+      "seed": 3900048,
+      "restore_seconds": 13.21350930002518,
+      "detect_seconds": 0.01303370000096038,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.4550381600856781,
+      "dark_pixels": 0.01324074074074074,
+      "saturation": 0.004742476851851852,
+      "luminance_std": 0.20777876675128937
+    },
+    {
+      "image": "07_living_room",
+      "method": "B",
+      "seed": 3900048,
+      "restore_seconds": 12.93525550000777,
+      "detect_seconds": 0.012988700007554144,
+      "detection_count": 1,
+      "mean_luminance": 0.4004504084587097,
+      "dark_pixels": 0.007880497685185185,
+      "saturation": 0.0036393229166666666,
+      "luminance_std": 0.16857479512691498,
+      "origin": "reused"
+    },
+    {
+      "image": "07_living_room",
+      "method": "C",
+      "seed": 3900048,
+      "restore_seconds": 13.135969700000715,
+      "detect_seconds": 0.011661900003673509,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.4474603533744812,
+      "dark_pixels": 0.004580439814814815,
+      "saturation": 0.008312355324074074,
+      "luminance_std": 0.18373920023441315
+    },
+    {
+      "image": "07_living_room",
+      "method": "D",
+      "seed": 3900048,
+      "restore_seconds": 12.924582700012252,
+      "detect_seconds": 0.015099299984285608,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.3786323368549347,
+      "dark_pixels": 0.01585575810185185,
+      "saturation": 0.009055266203703704,
+      "luminance_std": 0.1902030110359192
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+ColorCorrection",
+      "seed": 3900048,
+      "restore_seconds": 13.0595239999966,
+      "detect_seconds": 0.010044499998912215,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.41263681650161743,
+      "dark_pixels": 0.005711805555555556,
+      "saturation": 0.0013845486111111111,
+      "luminance_std": 0.16238269209861755
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+OriginalChroma",
+      "seed": 3900048,
+      "restore_seconds": 13.016570399995544,
+      "detect_seconds": 0.008864999996148981,
+      "detection_count": 2,
+      "mean_luminance": 0.41499412059783936,
+      "dark_pixels": 0.005064380787037037,
+      "saturation": 0.003107638888888889,
+      "luminance_std": 0.1611439287662506,
+      "origin": "reused"
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+RGBGain",
+      "seed": 3900048,
+      "restore_seconds": 13.095482200020342,
+      "detect_seconds": 0.008362900000065565,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.39304351806640625,
+      "dark_pixels": 0.00894603587962963,
+      "saturation": 0.00047019675925925923,
+      "luminance_std": 0.19050686061382294
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+LABFusion",
+      "seed": 3900048,
+      "restore_seconds": 13.075251899994328,
+      "detect_seconds": 0.008436900010565296,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.40356531739234924,
+      "dark_pixels": 0.002457320601851852,
+      "saturation": 0.0005649594907407408,
+      "luminance_std": 0.18413923680782318
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+LABFusionDenoise",
+      "seed": 3900048,
+      "restore_seconds": 13.090777200006414,
+      "detect_seconds": 0.009065099991858006,
+      "detection_count": 2,
+      "mean_luminance": 0.40359967947006226,
+      "dark_pixels": 0.0023430266203703703,
+      "saturation": 0.000669849537037037,
+      "luminance_std": 0.1840861290693283,
+      "origin": "reused"
+    }
+  ],
+  "predictions": [
+    {
+      "image": "07_living_room",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8916531801223755,
+      "xyxy": [
+        91.1654281616211,
+        77.33798217773438,
+        959.0431518554688,
+        1424.7935791015625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4526729881763458,
+      "xyxy": [
+        0.0,
+        308.36138916015625,
+        110.53221893310547,
+        1366.494384765625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8953162431716919,
+      "xyxy": [
+        85.9540786743164,
+        87.08944702148438,
+        959.779052734375,
+        1418.793701171875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4839589595794678,
+      "xyxy": [
+        0.1773936152458191,
+        318.0543212890625,
+        103.08935546875,
+        1395.6644287109375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8815695643424988,
+      "xyxy": [
+        90.30078887939453,
+        82.24996948242188,
+        960.0,
+        1426.941650390625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.44793301820755005,
+      "xyxy": [
+        0.00017581555584911257,
+        312.61322021484375,
+        123.9053726196289,
+        1387.150390625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8872953057289124,
+      "xyxy": [
+        89.3348159790039,
+        82.72773742675781,
+        960.0,
+        1420.85205078125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3431524336338043,
+      "xyxy": [
+        0.0,
+        341.703369140625,
+        117.2961196899414,
+        1435.5140380859375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8966202735900879,
+      "xyxy": [
+        87.7422866821289,
+        76.61988830566406,
+        958.7828369140625,
+        1414.6396484375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4868537485599518,
+      "xyxy": [
+        0.0,
+        309.979248046875,
+        111.3692398071289,
+        1357.82763671875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.9025509357452393,
+      "xyxy": [
+        87.31470489501953,
+        75.34822082519531,
+        958.7020874023438,
+        1419.068115234375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4648567736148834,
+      "xyxy": [
+        0.0,
+        301.56427001953125,
+        111.1884765625,
+        1371.6614990234375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8909776210784912,
+      "xyxy": [
+        87.48849487304688,
+        82.94581604003906,
+        959.6173095703125,
+        1416.815673828125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4046436548233032,
+      "xyxy": [
+        0.0,
+        309.09454345703125,
+        110.29376220703125,
+        1365.9927978515625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.9042198657989502,
+      "xyxy": [
+        78.09291076660156,
+        94.1802978515625,
+        958.52197265625,
+        1409.4554443359375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.49926865100860596,
+      "xyxy": [
+        0.5925841927528381,
+        311.84539794921875,
+        107.83677673339844,
+        1359.9522705078125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8790671229362488,
+      "xyxy": [
+        89.39581298828125,
+        79.92787170410156,
+        959.3735961914062,
+        1422.6138916015625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.541166365146637,
+      "xyxy": [
+        0.0,
+        319.0229187011719,
+        121.2337417602539,
+        1361.9671630859375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.9030627608299255,
+      "xyxy": [
+        93.47212982177734,
+        90.03021240234375,
+        955.7363891601562,
+        1375.03369140625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5059593915939331,
+      "xyxy": [
+        0.3241824507713318,
+        312.64959716796875,
+        105.80892181396484,
+        1381.3702392578125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8788561224937439,
+      "xyxy": [
+        91.91053771972656,
+        85.14033508300781,
+        960.0,
+        1434.178466796875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4789084196090698,
+      "xyxy": [
+        0.0,
+        314.7964782714844,
+        114.25997161865234,
+        1367.54150390625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8898931741714478,
+      "xyxy": [
+        87.25631713867188,
+        91.69436645507812,
+        958.7448120117188,
+        1416.0994873046875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8928763270378113,
+      "xyxy": [
+        92.42388916015625,
+        92.7476806640625,
+        958.2714233398438,
+        1418.6878662109375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8953042030334473,
+      "xyxy": [
+        94.8607406616211,
+        91.51858520507812,
+        959.0786743164062,
+        1419.72509765625
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8810827136039734,
+      "xyxy": [
+        93.71171569824219,
+        80.70185852050781,
+        959.3975830078125,
+        1418.2669677734375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3580125868320465,
+      "xyxy": [
+        0.0,
+        314.8482666015625,
+        96.09989929199219,
+        1426.6063232421875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8611814379692078,
+      "xyxy": [
+        43.77536392211914,
+        84.36799621582031,
+        958.9948120117188,
+        1423.581298828125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8604985475540161,
+      "xyxy": [
+        84.97685241699219,
+        80.64404296875,
+        952.9271850585938,
+        1363.3614501953125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7977456450462341,
+      "xyxy": [
+        63.6948356628418,
+        99.52267456054688,
+        950.3659057617188,
+        1420.28564453125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "C",
+      "class_id": 60,
+      "label": "dining table",
+      "confidence": 0.33471548557281494,
+      "xyxy": [
+        0.0,
+        1061.9703369140625,
+        955.0178833007812,
+        1439.2081298828125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "D",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8775137066841125,
+      "xyxy": [
+        68.80998992919922,
+        86.98480224609375,
+        952.899658203125,
+        1417.23193359375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8731847405433655,
+      "xyxy": [
+        89.44864654541016,
+        90.24856567382812,
+        953.2047119140625,
+        1370.5106201171875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.29224124550819397,
+      "xyxy": [
+        0.05607229843735695,
+        288.8849792480469,
+        107.4210433959961,
+        1404.1590576171875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.905013382434845,
+      "xyxy": [
+        89.32260131835938,
+        78.75151062011719,
+        953.974853515625,
+        1377.1827392578125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.33799153566360474,
+      "xyxy": [
+        0.0,
+        315.98480224609375,
+        105.99852752685547,
+        1381.7738037109375
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8912038803100586,
+      "xyxy": [
+        89.4480972290039,
+        83.71609497070312,
+        959.7582397460938,
+        1417.6700439453125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4027721881866455,
+      "xyxy": [
+        0.0,
+        309.61865234375,
+        112.7848892211914,
+        1372.645263671875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8925403356552124,
+      "xyxy": [
+        88.41460418701172,
+        83.31413269042969,
+        959.4273071289062,
+        1412.66796875
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.36263808608055115,
+      "xyxy": [
+        0.0,
+        307.6412353515625,
+        113.1081314086914,
+        1363.6593017578125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8924013376235962,
+      "xyxy": [
+        87.86935424804688,
+        83.41754150390625,
+        959.448486328125,
+        1413.6064453125
+      ]
+    },
+    {
+      "image": "07_living_room",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.36973288655281067,
+      "xyxy": [
+        0.0,
+        307.7160339355469,
+        111.92728424072266,
+        1363.115966796875
+      ]
+    }
+  ]
+}

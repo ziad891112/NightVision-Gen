@@ -1,0 +1,2075 @@
+{
+  "signature": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "source_sha256": "0a0550832dc22082752c5f13629c8217d686ca88229f25977322197c742d3da1",
+  "rows": [
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Low",
+      "seed": 3900045,
+      "restore_seconds": 0.0,
+      "detect_seconds": 0.01088539999909699,
+      "detection_count": 4,
+      "mean_luminance": 0.2988359332084656,
+      "dark_pixels": 0.06807674752217006,
+      "saturation": 0.045554577464788734,
+      "luminance_std": 0.23231226205825806,
+      "origin": "reused"
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma",
+      "seed": 3900045,
+      "restore_seconds": 0.009539699996821582,
+      "detect_seconds": 0.009203900001011789,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.5044739246368408,
+      "dark_pixels": 0.004507368283776734,
+      "saturation": 0.05243707616066771,
+      "luminance_std": 0.20727959275245667
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE",
+      "seed": 3900045,
+      "restore_seconds": 0.007830099988495931,
+      "detect_seconds": 0.008740199991734698,
+      "detection_count": 4,
+      "origin": "new",
+      "mean_luminance": 0.3716975450515747,
+      "dark_pixels": 0.022734089723526342,
+      "saturation": 0.04551382368283777,
+      "luminance_std": 0.24310250580310822
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "HE",
+      "seed": 3900045,
+      "restore_seconds": 0.0056031999993138015,
+      "detect_seconds": 0.008358099992619827,
+      "detection_count": 6,
+      "origin": "new",
+      "mean_luminance": 0.48046866059303284,
+      "dark_pixels": 0.032167775169535735,
+      "saturation": 0.11324171883150756,
+      "luminance_std": 0.2795366048812866
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Bilateral",
+      "seed": 3900045,
+      "restore_seconds": 0.005112700018798932,
+      "detect_seconds": 0.007649799983482808,
+      "detection_count": 4,
+      "origin": "new",
+      "mean_luminance": 0.29880237579345703,
+      "dark_pixels": 0.06365740740740741,
+      "saturation": 0.04681794470526865,
+      "luminance_std": 0.23144303262233734
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "seed": 3900045,
+      "restore_seconds": 0.9790811999992002,
+      "detect_seconds": 0.007825400010915473,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.2967933416366577,
+      "dark_pixels": 0.07006716223265519,
+      "saturation": 0.04436945748565467,
+      "luminance_std": 0.231139674782753
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+CLAHE",
+      "seed": 3900045,
+      "restore_seconds": 0.018017099995631725,
+      "detect_seconds": 0.008301800000481308,
+      "detection_count": 6,
+      "mean_luminance": 0.4907645881175995,
+      "dark_pixels": 0.008393648930620761,
+      "saturation": 0.03787656494522692,
+      "luminance_std": 0.2237348109483719,
+      "origin": "reused"
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+NLM",
+      "seed": 3900045,
+      "restore_seconds": 0.9591836999752559,
+      "detect_seconds": 0.010332400008337572,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.5030052065849304,
+      "dark_pixels": 0.00481546687532603,
+      "saturation": 0.04918166405842462,
+      "luminance_std": 0.20533187687397003
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+NLM",
+      "seed": 3900045,
+      "restore_seconds": 0.9792509000108112,
+      "detect_seconds": 0.016497100004926324,
+      "detection_count": 4,
+      "origin": "new",
+      "mean_luminance": 0.36988943815231323,
+      "dark_pixels": 0.022978612415232132,
+      "saturation": 0.04266268909754825,
+      "luminance_std": 0.24178768694400787
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+Bilateral",
+      "seed": 3900045,
+      "restore_seconds": 0.015445299999555573,
+      "detect_seconds": 0.0161493000050541,
+      "detection_count": 6,
+      "origin": "new",
+      "mean_luminance": 0.504637598991394,
+      "dark_pixels": 0.00350971570161711,
+      "saturation": 0.05331572769953052,
+      "luminance_std": 0.206123948097229
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+Bilateral",
+      "seed": 3900045,
+      "restore_seconds": 0.010889400000451133,
+      "detect_seconds": 0.019253999984357506,
+      "detection_count": 5,
+      "origin": "new",
+      "mean_luminance": 0.3717118799686432,
+      "dark_pixels": 0.01738393322900365,
+      "saturation": 0.04499380542514345,
+      "luminance_std": 0.2419784665107727
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "SSR",
+      "seed": 3900045,
+      "restore_seconds": 0.15544500001124106,
+      "detect_seconds": 0.015473700012080371,
+      "detection_count": 5,
+      "origin": "new",
+      "mean_luminance": 0.7492499351501465,
+      "dark_pixels": 0.0030369718309859154,
+      "saturation": 0.024525625978090767,
+      "luminance_std": 0.1497652679681778
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSR",
+      "seed": 3900045,
+      "restore_seconds": 0.42360479998751543,
+      "detect_seconds": 0.01505750001524575,
+      "detection_count": 5,
+      "origin": "new",
+      "mean_luminance": 0.7560341954231262,
+      "dark_pixels": 0.0032162884715701617,
+      "saturation": 0.024310446009389673,
+      "luminance_std": 0.147169291973114
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSRCR",
+      "seed": 3900045,
+      "restore_seconds": 0.43376980000175536,
+      "detect_seconds": 0.024804599990602583,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.6785821914672852,
+      "dark_pixels": 0.01262878195096505,
+      "saturation": 0.022165166927490872,
+      "luminance_std": 0.18102815747261047
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "LIME simpl.",
+      "seed": 3900045,
+      "restore_seconds": 0.2989767999970354,
+      "detect_seconds": 0.022933400003239512,
+      "detection_count": 4,
+      "origin": "new",
+      "mean_luminance": 0.6652129888534546,
+      "dark_pixels": 0.007164514866979656,
+      "saturation": 0.11989273604590506,
+      "luminance_std": 0.19555430114269257
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "A",
+      "seed": 3900045,
+      "restore_seconds": 5.401842000021134,
+      "detect_seconds": 0.00910890000523068,
+      "detection_count": 3,
+      "origin": "new",
+      "mean_luminance": 0.41423362493515015,
+      "dark_pixels": 0.03002575639019301,
+      "saturation": 0.023969744392279602,
+      "luminance_std": 0.24537597596645355
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "seed": 3900045,
+      "restore_seconds": 5.275022600006196,
+      "detect_seconds": 0.011355200011166744,
+      "detection_count": 8,
+      "mean_luminance": 0.40228918194770813,
+      "dark_pixels": 0.03491784037558685,
+      "saturation": 0.03179773082942097,
+      "luminance_std": 0.22632169723510742,
+      "origin": "reused"
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "C",
+      "seed": 3900045,
+      "restore_seconds": 5.209449200017843,
+      "detect_seconds": 0.009538199985399842,
+      "detection_count": 5,
+      "origin": "new",
+      "mean_luminance": 0.42194870114326477,
+      "dark_pixels": 0.02132726917057903,
+      "saturation": 0.038574269692227436,
+      "luminance_std": 0.2278689593076706
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "D",
+      "seed": 3900045,
+      "restore_seconds": 5.392197400011355,
+      "detect_seconds": 0.01232099998742342,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.3893703818321228,
+      "dark_pixels": 0.05094548774126239,
+      "saturation": 0.03697835159102765,
+      "luminance_std": 0.2487904578447342
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+ColorCorrection",
+      "seed": 3900045,
+      "restore_seconds": 5.328627599999891,
+      "detect_seconds": 0.009050799999386072,
+      "detection_count": 6,
+      "origin": "new",
+      "mean_luminance": 0.41235482692718506,
+      "dark_pixels": 0.028072835159102763,
+      "saturation": 0.015326682316118936,
+      "luminance_std": 0.2212858945131302
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+OriginalChroma",
+      "seed": 3900045,
+      "restore_seconds": 5.311417899996741,
+      "detect_seconds": 0.00868060000357218,
+      "detection_count": 6,
+      "mean_luminance": 0.4122202396392822,
+      "dark_pixels": 0.027150169535732915,
+      "saturation": 0.030974504434011476,
+      "luminance_std": 0.21969100832939148,
+      "origin": "reused"
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+RGBGain",
+      "seed": 3900045,
+      "restore_seconds": 5.342150700002094,
+      "detect_seconds": 0.008795200003078207,
+      "detection_count": 6,
+      "origin": "new",
+      "mean_luminance": 0.46038442850112915,
+      "dark_pixels": 0.008871283255086073,
+      "saturation": 0.0038601982263954094,
+      "luminance_std": 0.21522699296474457
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusion",
+      "seed": 3900045,
+      "restore_seconds": 5.3318155000015395,
+      "detect_seconds": 0.008297399996081367,
+      "detection_count": 6,
+      "origin": "new",
+      "mean_luminance": 0.46256521344184875,
+      "dark_pixels": 0.011557772561293688,
+      "saturation": 0.0061081768388106415,
+      "luminance_std": 0.21969306468963623
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusionDenoise",
+      "seed": 3900045,
+      "restore_seconds": 5.340885600002366,
+      "detect_seconds": 0.009320600001956336,
+      "detection_count": 6,
+      "mean_luminance": 0.4626498818397522,
+      "dark_pixels": 0.011411058946270213,
+      "saturation": 0.008568075117370892,
+      "luminance_std": 0.21956737339496613,
+      "origin": "reused"
+    }
+  ],
+  "predictions": [
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8431121706962585,
+      "xyxy": [
+        257.0867614746094,
+        345.2419738769531,
+        422.2110595703125,
+        426.1517028808594
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7148633003234863,
+      "xyxy": [
+        0.00977325439453125,
+        326.3970031738281,
+        115.88134002685547,
+        533.0718383789062
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.49868109822273254,
+      "xyxy": [
+        443.9599609375,
+        352.93133544921875,
+        500.882568359375,
+        385.2345886230469
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Low",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3006627857685089,
+      "xyxy": [
+        688.88720703125,
+        404.2184143066406,
+        850.6781005859375,
+        557.3648681640625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8035154938697815,
+      "xyxy": [
+        254.82769775390625,
+        345.37652587890625,
+        411.88739013671875,
+        426.9132385253906
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7569379210472107,
+      "xyxy": [
+        0.0128631591796875,
+        326.45245361328125,
+        115.05694580078125,
+        537.0908813476562
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.38599923253059387,
+      "xyxy": [
+        722.9177856445312,
+        461.7513427734375,
+        834.90673828125,
+        567.4349365234375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.38279464840888977,
+      "xyxy": [
+        469.89569091796875,
+        352.4571838378906,
+        501.9656982421875,
+        383.79510498046875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3755948841571808,
+      "xyxy": [
+        442.3865661621094,
+        355.19244384765625,
+        499.5932922363281,
+        385.54534912109375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.26518282294273376,
+      "xyxy": [
+        688.15478515625,
+        423.30767822265625,
+        826.4810791015625,
+        528.6682739257812
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.2522890269756317,
+      "xyxy": [
+        698.3348388671875,
+        445.8206787109375,
+        834.772216796875,
+        539.0757446289062
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.850601851940155,
+      "xyxy": [
+        256.8686828613281,
+        345.0992126464844,
+        423.7950439453125,
+        426.7071533203125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7805323004722595,
+      "xyxy": [
+        0.0,
+        327.91119384765625,
+        115.21820068359375,
+        532.9036254882812
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4437011778354645,
+      "xyxy": [
+        443.79693603515625,
+        353.04296875,
+        501.198486328125,
+        385.102783203125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.38948506116867065,
+      "xyxy": [
+        687.6659545898438,
+        407.3127136230469,
+        845.359619140625,
+        565.9984130859375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.802760660648346,
+      "xyxy": [
+        256.1459655761719,
+        345.00885009765625,
+        424.04095458984375,
+        427.4927978515625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.744799017906189,
+      "xyxy": [
+        0.0,
+        327.4859313964844,
+        115.29414367675781,
+        532.9414672851562
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4051420986652374,
+      "xyxy": [
+        442.0992736816406,
+        356.07666015625,
+        498.6120300292969,
+        385.4775695800781
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "HE",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.36598560214042664,
+      "xyxy": [
+        687.6558837890625,
+        408.40887451171875,
+        845.1195068359375,
+        564.9019775390625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2747519612312317,
+      "xyxy": [
+        468.1788024902344,
+        354.7154235839844,
+        501.7177734375,
+        383.5675048828125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.25531190633773804,
+      "xyxy": [
+        437.5137634277344,
+        358.17767333984375,
+        484.6949157714844,
+        387.6883544921875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8539397716522217,
+      "xyxy": [
+        257.34637451171875,
+        345.33758544921875,
+        423.178955078125,
+        426.0953369140625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.687020480632782,
+      "xyxy": [
+        0.0090179443359375,
+        326.8262023925781,
+        116.21637725830078,
+        528.96826171875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.520167350769043,
+      "xyxy": [
+        444.03753662109375,
+        352.11944580078125,
+        501.0106201171875,
+        385.31903076171875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Bilateral",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3008107841014862,
+      "xyxy": [
+        688.8782958984375,
+        404.69366455078125,
+        849.1666259765625,
+        556.6534423828125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.858123779296875,
+      "xyxy": [
+        256.06341552734375,
+        345.2165222167969,
+        420.7335205078125,
+        426.8804626464844
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7400975227355957,
+      "xyxy": [
+        0.0,
+        326.1044006347656,
+        116.18722534179688,
+        533.524658203125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.48027917742729187,
+      "xyxy": [
+        454.5865478515625,
+        351.6482238769531,
+        500.6201171875,
+        385.12994384765625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.42897334694862366,
+      "xyxy": [
+        466.10675048828125,
+        349.675048828125,
+        501.0059814453125,
+        384.37371826171875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.30632051825523376,
+      "xyxy": [
+        609.2156372070312,
+        353.5255126953125,
+        643.3109741210938,
+        374.65594482421875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.30534765124320984,
+      "xyxy": [
+        688.0003662109375,
+        402.63409423828125,
+        847.6177368164062,
+        537.3477172851562
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3020065724849701,
+      "xyxy": [
+        609.5126953125,
+        353.95538330078125,
+        632.80078125,
+        373.62664794921875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "NLM",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.2860451638698578,
+      "xyxy": [
+        707.492919921875,
+        426.99554443359375,
+        941.899169921875,
+        564.349853515625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8113877773284912,
+      "xyxy": [
+        255.9917449951172,
+        345.3118591308594,
+        419.07025146484375,
+        426.81500244140625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7486522197723389,
+      "xyxy": [
+        0.0,
+        326.71661376953125,
+        114.78861236572266,
+        534.789794921875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4063401222229004,
+      "xyxy": [
+        443.99114990234375,
+        352.6669921875,
+        501.0712890625,
+        385.4543151855469
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+CLAHE",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3394283056259155,
+      "xyxy": [
+        722.6533813476562,
+        457.599365234375,
+        834.75,
+        567.8255615234375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.28909528255462646,
+      "xyxy": [
+        465.1506042480469,
+        351.3972473144531,
+        501.7912902832031,
+        384.1798095703125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+CLAHE",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.28604361414909363,
+      "xyxy": [
+        691.94775390625,
+        438.82293701171875,
+        834.3817749023438,
+        550.687255859375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8275481462478638,
+      "xyxy": [
+        256.3795166015625,
+        345.57330322265625,
+        421.8211669921875,
+        426.2593688964844
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7658280730247498,
+      "xyxy": [
+        0.0,
+        326.14874267578125,
+        115.50650024414062,
+        539.328857421875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3589337170124054,
+      "xyxy": [
+        451.25079345703125,
+        351.0999755859375,
+        500.73358154296875,
+        385.10394287109375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+NLM",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3553168773651123,
+      "xyxy": [
+        723.2547607421875,
+        461.8133239746094,
+        835.4188232421875,
+        565.00634765625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3494371175765991,
+      "xyxy": [
+        467.267578125,
+        352.564697265625,
+        500.64404296875,
+        384.62371826171875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+NLM",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3177637755870819,
+      "xyxy": [
+        688.702392578125,
+        425.39263916015625,
+        835.30322265625,
+        531.6513061523438
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+NLM",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.26513972878456116,
+      "xyxy": [
+        697.4038696289062,
+        454.57489013671875,
+        834.3446044921875,
+        535.7706298828125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8589003086090088,
+      "xyxy": [
+        256.01763916015625,
+        345.14593505859375,
+        422.2298583984375,
+        427.3919677734375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8309611082077026,
+      "xyxy": [
+        0.0,
+        327.1755065917969,
+        115.61959075927734,
+        537.1497802734375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4284048080444336,
+      "xyxy": [
+        463.6280822753906,
+        349.97833251953125,
+        500.9336242675781,
+        384.9976501464844
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+NLM",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3263322114944458,
+      "xyxy": [
+        687.716064453125,
+        423.4398193359375,
+        835.6925048828125,
+        552.48486328125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7902181148529053,
+      "xyxy": [
+        255.2669219970703,
+        345.3614501953125,
+        413.66766357421875,
+        426.98675537109375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7622794508934021,
+      "xyxy": [
+        0.0,
+        326.7237243652344,
+        115.20943450927734,
+        538.560791015625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+Bilateral",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.39682623744010925,
+      "xyxy": [
+        722.2603759765625,
+        461.3125305175781,
+        835.4993896484375,
+        568.4576416015625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.39026814699172974,
+      "xyxy": [
+        443.06280517578125,
+        354.7767639160156,
+        500.35943603515625,
+        385.6182861328125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3894054889678955,
+      "xyxy": [
+        469.76873779296875,
+        352.6912536621094,
+        501.720947265625,
+        383.7834777832031
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "Gamma+Bilateral",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.2906244695186615,
+      "xyxy": [
+        688.184814453125,
+        418.9937438964844,
+        831.6718139648438,
+        531.7828369140625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8567363619804382,
+      "xyxy": [
+        257.17413330078125,
+        345.12969970703125,
+        424.3837890625,
+        426.4314880371094
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7533122897148132,
+      "xyxy": [
+        0.0,
+        328.518798828125,
+        115.55258178710938,
+        534.0062866210938
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.46052438020706177,
+      "xyxy": [
+        443.9826965332031,
+        352.51336669921875,
+        501.3653869628906,
+        385.26654052734375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+Bilateral",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.39626345038414,
+      "xyxy": [
+        687.665283203125,
+        406.6101379394531,
+        845.818603515625,
+        565.508544921875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2828136086463928,
+      "xyxy": [
+        466.490234375,
+        352.6596374511719,
+        501.7091064453125,
+        384.2178955078125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "SSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8042997717857361,
+      "xyxy": [
+        252.92742919921875,
+        345.2620849609375,
+        408.80377197265625,
+        427.24737548828125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "SSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7009429931640625,
+      "xyxy": [
+        0.057071685791015625,
+        326.04473876953125,
+        115.6933364868164,
+        536.144775390625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "SSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4435785412788391,
+      "xyxy": [
+        470.8785095214844,
+        353.35028076171875,
+        502.5995178222656,
+        383.64630126953125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "SSR",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.387550413608551,
+      "xyxy": [
+        689.42529296875,
+        424.4153137207031,
+        815.6947021484375,
+        528.8680419921875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "SSR",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3742663562297821,
+      "xyxy": [
+        721.1982421875,
+        467.24041748046875,
+        835.4089965820312,
+        567.5027465820312
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7860785126686096,
+      "xyxy": [
+        252.7405242919922,
+        345.29864501953125,
+        408.1343078613281,
+        427.23779296875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.684689998626709,
+      "xyxy": [
+        0.07386016845703125,
+        326.07073974609375,
+        115.3696060180664,
+        535.4764404296875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4343818724155426,
+      "xyxy": [
+        470.52166748046875,
+        353.40771484375,
+        502.6727294921875,
+        383.6800537109375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSR",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.4120042026042938,
+      "xyxy": [
+        721.568603515625,
+        466.0302429199219,
+        835.501708984375,
+        567.4525146484375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSR",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3672366142272949,
+      "xyxy": [
+        689.4600219726562,
+        424.6344909667969,
+        814.0235595703125,
+        528.823486328125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7948554754257202,
+      "xyxy": [
+        254.1497039794922,
+        344.87738037109375,
+        411.64300537109375,
+        427.2638854980469
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6775258779525757,
+      "xyxy": [
+        0.042812347412109375,
+        326.9395751953125,
+        114.83654022216797,
+        537.2832641601562
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSRCR",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.44679737091064453,
+      "xyxy": [
+        690.0800170898438,
+        432.636474609375,
+        835.5693969726562,
+        567.3087158203125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSRCR",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.38536742329597473,
+      "xyxy": [
+        721.7252807617188,
+        455.8309020996094,
+        835.4249267578125,
+        567.3506469726562
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3592253625392914,
+      "xyxy": [
+        440.2019348144531,
+        356.37371826171875,
+        496.46630859375,
+        385.6383056640625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2808767259120941,
+      "xyxy": [
+        437.66143798828125,
+        358.1430969238281,
+        484.73016357421875,
+        387.62091064453125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.25891074538230896,
+      "xyxy": [
+        511.97314453125,
+        348.65936279296875,
+        534.6410522460938,
+        368.2131042480469
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "LIME simpl.",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7748440504074097,
+      "xyxy": [
+        252.37435913085938,
+        345.5611572265625,
+        408.980224609375,
+        427.649169921875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "LIME simpl.",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7337711453437805,
+      "xyxy": [
+        0.064544677734375,
+        328.2772216796875,
+        114.65794372558594,
+        534.72705078125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "LIME simpl.",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3385581374168396,
+      "xyxy": [
+        687.9054565429688,
+        428.55963134765625,
+        811.3936767578125,
+        528.3541259765625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "LIME simpl.",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2971579432487488,
+      "xyxy": [
+        474.01873779296875,
+        351.70135498046875,
+        501.2060546875,
+        383.28302001953125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "A",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.871497392654419,
+      "xyxy": [
+        255.218994140625,
+        344.4638671875,
+        423.199951171875,
+        425.11541748046875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "A",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7305399775505066,
+      "xyxy": [
+        0.12802505493164062,
+        332.4742431640625,
+        114.77099609375,
+        537.2377319335938
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "A",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4121740460395813,
+      "xyxy": [
+        446.5458984375,
+        352.4541320800781,
+        500.165771484375,
+        385.33245849609375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8662738800048828,
+      "xyxy": [
+        253.92205810546875,
+        344.8040771484375,
+        422.2105407714844,
+        426.13165283203125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7130218148231506,
+      "xyxy": [
+        0.11899566650390625,
+        330.85626220703125,
+        116.34663391113281,
+        537.5111694335938
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3250764012336731,
+      "xyxy": [
+        688.37060546875,
+        433.64068603515625,
+        841.92138671875,
+        527.94921875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3216099739074707,
+      "xyxy": [
+        724.8883056640625,
+        474.88092041015625,
+        834.570068359375,
+        563.9672241210938
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.30560302734375,
+      "xyxy": [
+        697.7052001953125,
+        456.7200622558594,
+        826.1966552734375,
+        529.927490234375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.29688432812690735,
+      "xyxy": [
+        510.78509521484375,
+        345.18927001953125,
+        539.505859375,
+        367.38836669921875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.29282116889953613,
+      "xyxy": [
+        440.4151611328125,
+        353.0777893066406,
+        500.53289794921875,
+        386.1977233886719
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2504330575466156,
+      "xyxy": [
+        511.54779052734375,
+        344.01556396484375,
+        549.802001953125,
+        366.91253662109375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "C",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8298977613449097,
+      "xyxy": [
+        256.9984130859375,
+        345.1548156738281,
+        419.92327880859375,
+        425.2584228515625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "C",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7084647417068481,
+      "xyxy": [
+        0.13894271850585938,
+        330.3044128417969,
+        116.00349426269531,
+        538.246337890625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "C",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3193137049674988,
+      "xyxy": [
+        436.03802490234375,
+        351.65130615234375,
+        501.3863525390625,
+        386.6637268066406
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "C",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.29957306385040283,
+      "xyxy": [
+        510.5939025878906,
+        344.3530578613281,
+        539.9345703125,
+        366.85357666015625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "C",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.27940645813941956,
+      "xyxy": [
+        170.34181213378906,
+        341.64739990234375,
+        274.2378845214844,
+        390.16839599609375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8773925304412842,
+      "xyxy": [
+        255.7273406982422,
+        344.64007568359375,
+        424.308349609375,
+        425.9530334472656
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5072533488273621,
+      "xyxy": [
+        0.0,
+        329.0075378417969,
+        115.94853973388672,
+        533.5751953125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3545317053794861,
+      "xyxy": [
+        509.578857421875,
+        344.4888916015625,
+        540.94775390625,
+        367.34423828125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.29875004291534424,
+      "xyxy": [
+        438.2436218261719,
+        351.1302795410156,
+        500.7160949707031,
+        384.7345275878906
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "D",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.280975341796875,
+      "xyxy": [
+        689.1236572265625,
+        436.78912353515625,
+        827.4188232421875,
+        529.562255859375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "D",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.27736419439315796,
+      "xyxy": [
+        725.4598388671875,
+        475.2252502441406,
+        834.9228515625,
+        562.06640625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "D",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.2524031400680542,
+      "xyxy": [
+        715.977783203125,
+        458.7726745605469,
+        827.1626586914062,
+        531.4677734375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8355527520179749,
+      "xyxy": [
+        254.11505126953125,
+        345.1312561035156,
+        421.0093994140625,
+        426.86407470703125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6304883360862732,
+      "xyxy": [
+        0.11449813842773438,
+        330.17828369140625,
+        116.39222717285156,
+        528.8546142578125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.42971494793891907,
+      "xyxy": [
+        443.3341369628906,
+        353.15301513671875,
+        500.5604553222656,
+        387.19403076171875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+ColorCorrection",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.33134597539901733,
+      "xyxy": [
+        688.9634399414062,
+        434.9937744140625,
+        842.4993896484375,
+        528.0694580078125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+ColorCorrection",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.32267728447914124,
+      "xyxy": [
+        723.5016479492188,
+        471.5521545410156,
+        835.7816162109375,
+        559.066650390625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+ColorCorrection",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.2887999713420868,
+      "xyxy": [
+        691.1495361328125,
+        458.49981689453125,
+        826.2233276367188,
+        530.2112426757812
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8437725901603699,
+      "xyxy": [
+        253.39682006835938,
+        345.22198486328125,
+        421.3565673828125,
+        426.814697265625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7131031155586243,
+      "xyxy": [
+        0.09239959716796875,
+        330.7701416015625,
+        116.61824035644531,
+        527.1780395507812
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5553146600723267,
+      "xyxy": [
+        442.21478271484375,
+        352.97247314453125,
+        500.87445068359375,
+        387.53509521484375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+OriginalChroma",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.4019397497177124,
+      "xyxy": [
+        689.10400390625,
+        420.197021484375,
+        849.8582153320312,
+        526.3097534179688
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+OriginalChroma",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.3106696605682373,
+      "xyxy": [
+        728.0374145507812,
+        443.3718566894531,
+        958.3553466796875,
+        581.3223876953125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+OriginalChroma",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.25421595573425293,
+      "xyxy": [
+        693.199951171875,
+        455.7841796875,
+        828.2704467773438,
+        528.6836547851562
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8179708123207092,
+      "xyxy": [
+        256.0491943359375,
+        345.33612060546875,
+        419.3601379394531,
+        426.76806640625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7611554861068726,
+      "xyxy": [
+        0.0,
+        326.61627197265625,
+        114.81671905517578,
+        534.839111328125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.419016569852829,
+      "xyxy": [
+        443.1396789550781,
+        352.61083984375,
+        501.1440124511719,
+        385.47686767578125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+RGBGain",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.34056591987609863,
+      "xyxy": [
+        722.6987915039062,
+        457.41656494140625,
+        834.7348022460938,
+        567.93994140625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.289675772190094,
+      "xyxy": [
+        464.93975830078125,
+        351.697509765625,
+        501.7969665527344,
+        384.13214111328125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+RGBGain",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.27767911553382874,
+      "xyxy": [
+        692.12939453125,
+        439.1636962890625,
+        834.445556640625,
+        552.7925415039062
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.817041277885437,
+      "xyxy": [
+        256.1015625,
+        345.32073974609375,
+        418.8712463378906,
+        426.99981689453125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7544295787811279,
+      "xyxy": [
+        0.0,
+        326.6650390625,
+        114.85539245605469,
+        535.0059204101562
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.40928420424461365,
+      "xyxy": [
+        443.1466369628906,
+        352.685302734375,
+        501.071044921875,
+        385.5054931640625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusion",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.32880088686943054,
+      "xyxy": [
+        722.7806396484375,
+        457.1320495605469,
+        834.8155517578125,
+        567.8809814453125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusion",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.28131958842277527,
+      "xyxy": [
+        691.8880004882812,
+        437.3722229003906,
+        834.5491333007812,
+        553.134521484375
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.27562353014945984,
+      "xyxy": [
+        464.975830078125,
+        351.7002258300781,
+        501.7489013671875,
+        384.181640625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8190686106681824,
+      "xyxy": [
+        256.242431640625,
+        345.3221740722656,
+        419.0958251953125,
+        427.089111328125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7590333819389343,
+      "xyxy": [
+        0.0,
+        326.74090576171875,
+        114.83086395263672,
+        534.94189453125
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.41143620014190674,
+      "xyxy": [
+        443.36151123046875,
+        352.56658935546875,
+        501.0711364746094,
+        385.4976806640625
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusionDenoise",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.32410502433776855,
+      "xyxy": [
+        722.3853759765625,
+        456.74554443359375,
+        834.814697265625,
+        567.690185546875
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusionDenoise",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.2941848635673523,
+      "xyxy": [
+        691.27294921875,
+        437.06231689453125,
+        834.5330200195312,
+        554.9346313476562
+      ]
+    },
+    {
+      "image": "04_cars_motorbikes",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2812442183494568,
+      "xyxy": [
+        465.0655517578125,
+        351.4477844238281,
+        501.7643737792969,
+        384.1592102050781
+      ]
+    }
+  ]
+}

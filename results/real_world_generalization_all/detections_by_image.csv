@@ -1,0 +1,11 @@
+image,Low,Gamma,CLAHE,HE,Bilateral,NLM,Gamma+CLAHE,Gamma+NLM,CLAHE+NLM,Gamma+Bilateral,CLAHE+Bilateral,SSR,MSR,MSRCR,LIME simpl.,A,B,C,D,B+ColorCorrection,B+OriginalChroma,B+RGBGain,B+LABFusion,B+LABFusionDenoise
+01_cars,12,12,14,12,11,13,15,13,10,12,14,13,12,12,14,6,6,7,5,10,13,15,15,15
+02_parking,1,0,1,3,1,1,1,1,1,1,1,1,0,0,1,0,5,0,5,1,2,1,1,1
+03_pedestrians,8,8,8,9,8,10,8,9,10,10,8,8,8,8,9,7,5,7,4,7,6,8,8,8
+04_cars_motorbikes,4,7,4,6,4,8,6,7,4,6,5,5,5,7,4,3,8,5,7,6,6,6,6,6
+05_snow_bike,3,2,1,1,2,2,2,3,2,3,1,1,1,1,2,2,2,3,2,2,2,2,2,2
+06_reading,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,2,0,2,2,1,1,1,1
+07_living_room,2,2,2,2,2,2,2,2,2,2,2,1,1,1,2,1,1,2,1,2,2,2,2,2
+08_furniture,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,1
+09_intersection,0,0,1,1,0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,1,1,1,1,1
+10_bicycles,9,11,8,9,8,8,10,8,7,11,9,7,8,11,9,5,6,5,7,9,7,10,10,10

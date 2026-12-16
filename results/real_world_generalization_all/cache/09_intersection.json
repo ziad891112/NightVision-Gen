@@ -1,0 +1,463 @@
+{
+  "signature": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "source_sha256": "44c8be2d984eb15790fc7880895f1dfbfada9f0d1baa8469f0938737f9da1b93",
+  "rows": [
+    {
+      "image": "09_intersection",
+      "method": "Low",
+      "seed": 3900050,
+      "restore_seconds": 0.0,
+      "detect_seconds": 0.010793099994771183,
+      "detection_count": 0,
+      "mean_luminance": 0.2345227301120758,
+      "dark_pixels": 0.16806533646322377,
+      "saturation": 0.01927164840897235,
+      "luminance_std": 0.21237316727638245,
+      "origin": "reused"
+    },
+    {
+      "image": "09_intersection",
+      "method": "Gamma",
+      "seed": 3900050,
+      "restore_seconds": 0.008948300004703924,
+      "detect_seconds": 0.009515900019323453,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.43535247445106506,
+      "dark_pixels": 0.004169926969222744,
+      "saturation": 0.022339593114241,
+      "luminance_std": 0.20846420526504517
+    },
+    {
+      "image": "09_intersection",
+      "method": "CLAHE",
+      "seed": 3900050,
+      "restore_seconds": 0.006882500019855797,
+      "detect_seconds": 0.00997559999814257,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.31961625814437866,
+      "dark_pixels": 0.026577986437141366,
+      "saturation": 0.03542807772561294,
+      "luminance_std": 0.24466271698474884
+    },
+    {
+      "image": "09_intersection",
+      "method": "HE",
+      "seed": 3900050,
+      "restore_seconds": 0.006928599992534146,
+      "detect_seconds": 0.008442899998044595,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.48277440667152405,
+      "dark_pixels": 0.024938054251434534,
+      "saturation": 0.09247359154929577,
+      "luminance_std": 0.27817657589912415
+    },
+    {
+      "image": "09_intersection",
+      "method": "Bilateral",
+      "seed": 3900050,
+      "restore_seconds": 0.005322800017893314,
+      "detect_seconds": 0.006934099976206198,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.23444953560829163,
+      "dark_pixels": 0.1654848069900887,
+      "saturation": 0.01955692488262911,
+      "luminance_std": 0.21140800416469574
+    },
+    {
+      "image": "09_intersection",
+      "method": "NLM",
+      "seed": 3900050,
+      "restore_seconds": 1.0136037999764085,
+      "detect_seconds": 0.008881499990820885,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.232366144657135,
+      "dark_pixels": 0.17503097287428274,
+      "saturation": 0.021249021909233178,
+      "luminance_std": 0.2112506479024887
+    },
+    {
+      "image": "09_intersection",
+      "method": "Gamma+CLAHE",
+      "seed": 3900050,
+      "restore_seconds": 0.015151199986576103,
+      "detect_seconds": 0.008071800009929575,
+      "detection_count": 1,
+      "mean_luminance": 0.43273085355758667,
+      "dark_pixels": 0.009317944705268649,
+      "saturation": 0.03218570683359416,
+      "luminance_std": 0.22987627983093262,
+      "origin": "reused"
+    },
+    {
+      "image": "09_intersection",
+      "method": "Gamma+NLM",
+      "seed": 3900050,
+      "restore_seconds": 0.9983746999932919,
+      "detect_seconds": 0.014851899992208928,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.4336477518081665,
+      "dark_pixels": 0.004553012519561815,
+      "saturation": 0.023966484089723527,
+      "luminance_std": 0.2067132443189621
+    },
+    {
+      "image": "09_intersection",
+      "method": "CLAHE+NLM",
+      "seed": 3900050,
+      "restore_seconds": 1.0185759000014514,
+      "detect_seconds": 0.01318469998659566,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.31769007444381714,
+      "dark_pixels": 0.0259079942618675,
+      "saturation": 0.03372130933750652,
+      "luminance_std": 0.24363750219345093
+    },
+    {
+      "image": "09_intersection",
+      "method": "Gamma+Bilateral",
+      "seed": 3900050,
+      "restore_seconds": 0.013036100019235164,
+      "detect_seconds": 0.014490900008240715,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.4355178773403168,
+      "dark_pixels": 0.00373141627543036,
+      "saturation": 0.022271126760563382,
+      "luminance_std": 0.20726120471954346
+    },
+    {
+      "image": "09_intersection",
+      "method": "CLAHE+Bilateral",
+      "seed": 3900050,
+      "restore_seconds": 0.012482199992518872,
+      "detect_seconds": 0.014273300010245293,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.3196292519569397,
+      "dark_pixels": 0.018547861241523213,
+      "saturation": 0.03472711267605634,
+      "luminance_std": 0.24362191557884216
+    },
+    {
+      "image": "09_intersection",
+      "method": "SSR",
+      "seed": 3900050,
+      "restore_seconds": 0.15160979999927804,
+      "detect_seconds": 0.01489890000084415,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.6755425333976746,
+      "dark_pixels": 0.005857133541992697,
+      "saturation": 0.02209670057381325,
+      "luminance_std": 0.16346675157546997
+    },
+    {
+      "image": "09_intersection",
+      "method": "MSR",
+      "seed": 3900050,
+      "restore_seconds": 0.4396192000131123,
+      "detect_seconds": 0.015371799992863089,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.6877453923225403,
+      "dark_pixels": 0.0057136802295253,
+      "saturation": 0.023232916014606156,
+      "luminance_std": 0.1604805439710617
+    },
+    {
+      "image": "09_intersection",
+      "method": "MSRCR",
+      "seed": 3900050,
+      "restore_seconds": 0.43945659999735653,
+      "detect_seconds": 0.015047699998831376,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.6215991973876953,
+      "dark_pixels": 0.013797600417318727,
+      "saturation": 0.022277647365675536,
+      "luminance_std": 0.1822640746831894
+    },
+    {
+      "image": "09_intersection",
+      "method": "LIME simpl.",
+      "seed": 3900050,
+      "restore_seconds": 0.2967964999843389,
+      "detect_seconds": 0.016073300008429214,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.586883008480072,
+      "dark_pixels": 0.008450704225352112,
+      "saturation": 0.08525691184141888,
+      "luminance_std": 0.2119048833847046
+    },
+    {
+      "image": "09_intersection",
+      "method": "A",
+      "seed": 3900050,
+      "restore_seconds": 5.626818699995056,
+      "detect_seconds": 0.011012899980414659,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.41206836700439453,
+      "dark_pixels": 0.012984154929577465,
+      "saturation": 0.02013562858633281,
+      "luminance_std": 0.2271582931280136
+    },
+    {
+      "image": "09_intersection",
+      "method": "B",
+      "seed": 3900050,
+      "restore_seconds": 5.492678800001158,
+      "detect_seconds": 0.010654300000169314,
+      "detection_count": 1,
+      "mean_luminance": 0.3942282795906067,
+      "dark_pixels": 0.0225042383933229,
+      "saturation": 0.027246348461137194,
+      "luminance_std": 0.2151920050382614,
+      "origin": "reused"
+    },
+    {
+      "image": "09_intersection",
+      "method": "C",
+      "seed": 3900050,
+      "restore_seconds": 5.274700399982976,
+      "detect_seconds": 0.01140830002259463,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.41436636447906494,
+      "dark_pixels": 0.01232394366197183,
+      "saturation": 0.028250521648408973,
+      "luminance_std": 0.21087433397769928
+    },
+    {
+      "image": "09_intersection",
+      "method": "D",
+      "seed": 3900050,
+      "restore_seconds": 5.228435299999546,
+      "detect_seconds": 0.00857400000677444,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.38263726234436035,
+      "dark_pixels": 0.02760335159102765,
+      "saturation": 0.027128977569118414,
+      "luminance_std": 0.22757871448993683
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+ColorCorrection",
+      "seed": 3900050,
+      "restore_seconds": 5.543541199993342,
+      "detect_seconds": 0.010025199997471645,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.4024936854839325,
+      "dark_pixels": 0.018779342723004695,
+      "saturation": 0.014518127282211789,
+      "luminance_std": 0.21093738079071045
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+OriginalChroma",
+      "seed": 3900050,
+      "restore_seconds": 5.535261900004116,
+      "detect_seconds": 0.009790000010980293,
+      "detection_count": 1,
+      "mean_luminance": 0.402222603559494,
+      "dark_pixels": 0.01808815858111633,
+      "saturation": 0.024572900365153888,
+      "luminance_std": 0.20977425575256348,
+      "origin": "reused"
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+RGBGain",
+      "seed": 3900050,
+      "restore_seconds": 5.559406599990325,
+      "detect_seconds": 0.008092100004432723,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.4176449179649353,
+      "dark_pixels": 0.009681468440271257,
+      "saturation": 0.006598852373500261,
+      "luminance_std": 0.21723778545856476
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+LABFusion",
+      "seed": 3900050,
+      "restore_seconds": 5.548259399976814,
+      "detect_seconds": 0.007710100006079301,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.421184778213501,
+      "dark_pixels": 0.010744327073552426,
+      "saturation": 0.009582029212310902,
+      "luminance_std": 0.2188294231891632
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+LABFusionDenoise",
+      "seed": 3900050,
+      "restore_seconds": 5.571103799986304,
+      "detect_seconds": 0.010136999990209006,
+      "detection_count": 1,
+      "mean_luminance": 0.42132705450057983,
+      "dark_pixels": 0.01050632498695879,
+      "saturation": 0.012120174752217005,
+      "luminance_std": 0.21864186227321625,
+      "origin": "reused"
+    }
+  ],
+  "predictions": [
+    {
+      "image": "09_intersection",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.27166181802749634,
+      "xyxy": [
+        744.3499755859375,
+        450.91766357421875,
+        763.3382568359375,
+        482.793701171875
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.26876145601272583,
+      "xyxy": [
+        744.5435791015625,
+        451.4964294433594,
+        764.055908203125,
+        482.8598327636719
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3029335141181946,
+      "xyxy": [
+        744.47509765625,
+        451.0428771972656,
+        763.197021484375,
+        482.9933166503906
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2589690387248993,
+      "xyxy": [
+        744.333251953125,
+        451.1114501953125,
+        763.3412475585938,
+        482.8092956542969
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3158831000328064,
+      "xyxy": [
+        744.8981323242188,
+        448.48480224609375,
+        763.7452392578125,
+        485.29083251953125
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3460480868816376,
+      "xyxy": [
+        744.354736328125,
+        444.2410583496094,
+        764.8447875976562,
+        483.7206115722656
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.36002177000045776,
+      "xyxy": [
+        744.457763671875,
+        444.5451965332031,
+        763.9163818359375,
+        483.7407531738281
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.29541894793510437,
+      "xyxy": [
+        744.2752685546875,
+        449.2358093261719,
+        764.345947265625,
+        485.5773010253906
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2952217757701874,
+      "xyxy": [
+        744.509521484375,
+        450.643310546875,
+        763.2266845703125,
+        483.007080078125
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.29951149225234985,
+      "xyxy": [
+        744.4927978515625,
+        450.52471923828125,
+        763.1992797851562,
+        483.02960205078125
+      ]
+    },
+    {
+      "image": "09_intersection",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2971450984477997,
+      "xyxy": [
+        744.4569091796875,
+        450.701171875,
+        763.20068359375,
+        483.03466796875
+      ]
+    }
+  ]
+}

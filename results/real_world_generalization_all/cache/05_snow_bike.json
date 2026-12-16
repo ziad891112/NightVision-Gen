@@ -1,0 +1,918 @@
+{
+  "signature": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "source_sha256": "98554fae5c522da71a6beb4c7ace65fab7b32c51090d366f0ed41979a22a6615",
+  "rows": [
+    {
+      "image": "05_snow_bike",
+      "method": "Low",
+      "seed": 3900046,
+      "restore_seconds": 0.0,
+      "detect_seconds": 0.010836700006620958,
+      "detection_count": 3,
+      "mean_luminance": 0.49591514468193054,
+      "dark_pixels": 0.01890275611024441,
+      "saturation": 0.000609399375975039,
+      "luminance_std": 0.2557981610298157,
+      "origin": "reused"
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma",
+      "seed": 3900046,
+      "restore_seconds": 0.00929419999010861,
+      "detect_seconds": 0.00808959998539649,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.6711758971214294,
+      "dark_pixels": 0.0039017810712428497,
+      "saturation": 0.0009539131565262611,
+      "luminance_std": 0.2127525508403778
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "CLAHE",
+      "seed": 3900046,
+      "restore_seconds": 0.006029900017892942,
+      "detect_seconds": 0.007725800009211525,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.5050894618034363,
+      "dark_pixels": 0.016302652106084243,
+      "saturation": 0.0028146125845033803,
+      "luminance_std": 0.25072968006134033
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "HE",
+      "seed": 3900046,
+      "restore_seconds": 0.0052167999965604395,
+      "detect_seconds": 0.007648200000403449,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.4831148087978363,
+      "dark_pixels": 0.03408898855954238,
+      "saturation": 0.02360731929277171,
+      "luminance_std": 0.284599632024765
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Bilateral",
+      "seed": 3900046,
+      "restore_seconds": 0.004440599994268268,
+      "detect_seconds": 0.008958200021879748,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.49593469500541687,
+      "dark_pixels": 0.017462948517940717,
+      "saturation": 0.0005720228809152366,
+      "luminance_std": 0.25494125485420227
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "NLM",
+      "seed": 3900046,
+      "restore_seconds": 0.9931822000071406,
+      "detect_seconds": 0.01034310000250116,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.4950476288795471,
+      "dark_pixels": 0.019190392615704627,
+      "saturation": 0.0006061492459698388,
+      "luminance_std": 0.25470247864723206
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+CLAHE",
+      "seed": 3900046,
+      "restore_seconds": 0.01544119999743998,
+      "detect_seconds": 0.00876810000045225,
+      "detection_count": 2,
+      "mean_luminance": 0.6071417331695557,
+      "dark_pixels": 0.005257085283411337,
+      "saturation": 0.0035393915756630266,
+      "luminance_std": 0.23672331869602203,
+      "origin": "reused"
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+NLM",
+      "seed": 3900046,
+      "restore_seconds": 0.9770307999860961,
+      "detect_seconds": 0.011690299987094477,
+      "detection_count": 3,
+      "origin": "new",
+      "mean_luminance": 0.6710261106491089,
+      "dark_pixels": 0.00390503120124805,
+      "saturation": 0.000578523140925637,
+      "luminance_std": 0.21142460405826569
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "CLAHE+NLM",
+      "seed": 3900046,
+      "restore_seconds": 0.9930751999781933,
+      "detect_seconds": 0.016073100006906316,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.503859281539917,
+      "dark_pixels": 0.017003055122204888,
+      "saturation": 0.0025383515340613623,
+      "luminance_std": 0.24802817404270172
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+Bilateral",
+      "seed": 3900046,
+      "restore_seconds": 0.01329890001215972,
+      "detect_seconds": 0.013845699984813109,
+      "detection_count": 3,
+      "origin": "new",
+      "mean_luminance": 0.6713158488273621,
+      "dark_pixels": 0.003175377015080603,
+      "saturation": 0.0006126495059802392,
+      "luminance_std": 0.21187308430671692
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "CLAHE+Bilateral",
+      "seed": 3900046,
+      "restore_seconds": 0.01115789997857064,
+      "detect_seconds": 0.014089600008446723,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.5050849914550781,
+      "dark_pixels": 0.014734464378575143,
+      "saturation": 0.0015974388975559023,
+      "luminance_std": 0.24958382546901703
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "SSR",
+      "seed": 3900046,
+      "restore_seconds": 0.15695210002013482,
+      "detect_seconds": 0.017295099998591468,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.7542461156845093,
+      "dark_pixels": 0.010081903276131045,
+      "saturation": 0.020344188767550703,
+      "luminance_std": 0.15933556854724884
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "MSR",
+      "seed": 3900046,
+      "restore_seconds": 0.4292330000025686,
+      "detect_seconds": 0.00818740000249818,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.7701789140701294,
+      "dark_pixels": 0.010031526261050442,
+      "saturation": 0.02169461778471139,
+      "luminance_std": 0.15742090344429016
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "MSRCR",
+      "seed": 3900046,
+      "restore_seconds": 0.5526222999906167,
+      "detect_seconds": 0.015070199995534495,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.7653380632400513,
+      "dark_pixels": 0.010998439937597504,
+      "saturation": 0.02152723608944358,
+      "luminance_std": 0.160655677318573
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "LIME simpl.",
+      "seed": 3900046,
+      "restore_seconds": 0.3554835000250023,
+      "detect_seconds": 0.024746099981712177,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.8125242590904236,
+      "dark_pixels": 0.005577223088923557,
+      "saturation": 0.10446567862714509,
+      "luminance_std": 0.1814689040184021
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "A",
+      "seed": 3900046,
+      "restore_seconds": 6.306557399977464,
+      "detect_seconds": 0.016787300002761185,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.5102846026420593,
+      "dark_pixels": 0.023192927717108684,
+      "saturation": 0.017111934477379097,
+      "luminance_std": 0.2370980978012085
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B",
+      "seed": 3900046,
+      "restore_seconds": 5.87743269999919,
+      "detect_seconds": 0.00902519999362994,
+      "detection_count": 2,
+      "mean_luminance": 0.4939216375350952,
+      "dark_pixels": 0.02799986999479979,
+      "saturation": 0.02124772490899636,
+      "luminance_std": 0.22040307521820068,
+      "origin": "reused"
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "C",
+      "seed": 3900046,
+      "restore_seconds": 6.2192248000064865,
+      "detect_seconds": 0.010406000015791506,
+      "detection_count": 3,
+      "origin": "new",
+      "mean_luminance": 0.5576798319816589,
+      "dark_pixels": 0.01499934997399896,
+      "saturation": 0.022313767550702027,
+      "luminance_std": 0.2043166160583496
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "D",
+      "seed": 3900046,
+      "restore_seconds": 5.963159300008556,
+      "detect_seconds": 0.009388599981321022,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.4790070950984955,
+      "dark_pixels": 0.03359496879875195,
+      "saturation": 0.027112584503380135,
+      "luminance_std": 0.23149284720420837
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+ColorCorrection",
+      "seed": 3900046,
+      "restore_seconds": 5.926998299997649,
+      "detect_seconds": 0.010281900002155453,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.49974527955055237,
+      "dark_pixels": 0.024580733229329174,
+      "saturation": 0.002640730629225169,
+      "luminance_std": 0.21640680730342865
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+OriginalChroma",
+      "seed": 3900046,
+      "restore_seconds": 5.913391000009142,
+      "detect_seconds": 0.008064900001045316,
+      "detection_count": 2,
+      "mean_luminance": 0.5001741647720337,
+      "dark_pixels": 0.024228094123764952,
+      "saturation": 0.0023693447737909517,
+      "luminance_std": 0.21617257595062256,
+      "origin": "reused"
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+RGBGain",
+      "seed": 3900046,
+      "restore_seconds": 5.9440136999910465,
+      "detect_seconds": 0.00999190000584349,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.5677729249000549,
+      "dark_pixels": 0.005338338533541342,
+      "saturation": 0.0018867004680187208,
+      "luminance_std": 0.21683703362941742
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+LABFusion",
+      "seed": 3900046,
+      "restore_seconds": 5.935669200014672,
+      "detect_seconds": 0.008816799992928281,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.5685033202171326,
+      "dark_pixels": 0.005320462818512741,
+      "saturation": 0.0017290691627665107,
+      "luminance_std": 0.2184695154428482
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+LABFusionDenoise",
+      "seed": 3900046,
+      "restore_seconds": 5.939846299996134,
+      "detect_seconds": 0.007867899999837391,
+      "detection_count": 2,
+      "mean_luminance": 0.5685098767280579,
+      "dark_pixels": 0.005283086323452938,
+      "saturation": 0.0017014430577223089,
+      "luminance_std": 0.21845851838588715,
+      "origin": "reused"
+    }
+  ],
+  "predictions": [
+    {
+      "image": "05_snow_bike",
+      "method": "Low",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.6007800102233887,
+      "xyxy": [
+        101.66560363769531,
+        168.17718505859375,
+        760.321533203125,
+        496.5672302246094
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Low",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3106570243835449,
+      "xyxy": [
+        106.71748352050781,
+        306.8551330566406,
+        426.9530029296875,
+        493.16912841796875
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Low",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.2679826617240906,
+      "xyxy": [
+        440.2010192871094,
+        164.67752075195312,
+        761.6519775390625,
+        470.9609680175781
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4062579870223999,
+      "xyxy": [
+        107.02801513671875,
+        303.85498046875,
+        424.8719482421875,
+        493.2218933105469
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3703269958496094,
+      "xyxy": [
+        450.55572509765625,
+        163.19375610351562,
+        760.4793090820312,
+        468.8837585449219
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "CLAHE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.7678194642066956,
+      "xyxy": [
+        121.12907409667969,
+        172.53758239746094,
+        759.3560180664062,
+        496.0134582519531
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "HE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.7458845973014832,
+      "xyxy": [
+        118.64089965820312,
+        171.9895782470703,
+        764.972900390625,
+        495.9008483886719
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5406515002250671,
+      "xyxy": [
+        99.91742706298828,
+        168.50975036621094,
+        759.9425048828125,
+        497.3989562988281
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.314574658870697,
+      "xyxy": [
+        106.80821228027344,
+        307.0572814941406,
+        426.5409851074219,
+        493.5041809082031
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "NLM",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.8652889132499695,
+      "xyxy": [
+        97.70132446289062,
+        167.1772003173828,
+        761.349609375,
+        497.08551025390625
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "NLM",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4256320297718048,
+      "xyxy": [
+        106.52943420410156,
+        298.7743835449219,
+        428.9835205078125,
+        495.1571350097656
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+CLAHE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.6078740954399109,
+      "xyxy": [
+        94.14555358886719,
+        171.31878662109375,
+        759.889404296875,
+        496.7138366699219
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+CLAHE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.2707073986530304,
+      "xyxy": [
+        107.12004089355469,
+        307.1510925292969,
+        427.07196044921875,
+        493.0149230957031
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+NLM",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.7713575959205627,
+      "xyxy": [
+        65.04876708984375,
+        160.05007934570312,
+        758.796630859375,
+        495.7634582519531
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+NLM",
+      "class_id": 56,
+      "label": "chair",
+      "confidence": 0.5979823470115662,
+      "xyxy": [
+        128.7178192138672,
+        4.150221347808838,
+        258.1654357910156,
+        153.39060974121094
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+NLM",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3736041784286499,
+      "xyxy": [
+        105.58497619628906,
+        299.03753662109375,
+        427.99420166015625,
+        494.6287536621094
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "CLAHE+NLM",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.7788842916488647,
+      "xyxy": [
+        110.8901596069336,
+        168.7185516357422,
+        781.316162109375,
+        495.4337158203125
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "CLAHE+NLM",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3364751935005188,
+      "xyxy": [
+        107.35325622558594,
+        305.7214660644531,
+        428.7564697265625,
+        493.8047180175781
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.45990726351737976,
+      "xyxy": [
+        106.70814514160156,
+        304.5169982910156,
+        425.3463134765625,
+        493.70135498046875
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3231262266635895,
+      "xyxy": [
+        443.0830078125,
+        164.1976318359375,
+        759.7755126953125,
+        469.0904541015625
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "Gamma+Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.27679991722106934,
+      "xyxy": [
+        114.6449203491211,
+        166.90480041503906,
+        765.2371215820312,
+        496.4112854003906
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "CLAHE+Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.769137978553772,
+      "xyxy": [
+        116.33159637451172,
+        172.22689819335938,
+        758.412109375,
+        496.2615661621094
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "SSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4794265627861023,
+      "xyxy": [
+        107.49948120117188,
+        297.2709655761719,
+        425.6351318359375,
+        493.2520446777344
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "MSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5212934017181396,
+      "xyxy": [
+        107.45411682128906,
+        293.569091796875,
+        425.334228515625,
+        493.2401428222656
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "MSRCR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5436363816261292,
+      "xyxy": [
+        107.14883422851562,
+        294.29144287109375,
+        425.0025634765625,
+        493.41522216796875
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "LIME simpl.",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.37244635820388794,
+      "xyxy": [
+        107.89201354980469,
+        304.87872314453125,
+        422.63592529296875,
+        492.494873046875
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "LIME simpl.",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3160840570926666,
+      "xyxy": [
+        107.11772918701172,
+        183.08592224121094,
+        726.1961669921875,
+        494.125732421875
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "A",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.8848704099655151,
+      "xyxy": [
+        113.15625,
+        138.69972229003906,
+        766.433837890625,
+        496.3272399902344
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "A",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3446090519428253,
+      "xyxy": [
+        79.31268310546875,
+        30.726680755615234,
+        821.3292846679688,
+        504.3223571777344
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.7198848724365234,
+      "xyxy": [
+        106.792236328125,
+        108.37228393554688,
+        772.1390991210938,
+        495.85113525390625
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B",
+      "class_id": 39,
+      "label": "bottle",
+      "confidence": 0.34681496024131775,
+      "xyxy": [
+        273.6212158203125,
+        2.557781219482422,
+        438.81878662109375,
+        496.4083251953125
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "C",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.8569290637969971,
+      "xyxy": [
+        51.420135498046875,
+        152.248046875,
+        766.487060546875,
+        494.9775085449219
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "C",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.7057024240493774,
+      "xyxy": [
+        429.0288391113281,
+        157.28981018066406,
+        767.0970458984375,
+        471.9307556152344
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "C",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.48434531688690186,
+      "xyxy": [
+        107.94406127929688,
+        305.5086975097656,
+        424.29473876953125,
+        493.8668518066406
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "D",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.6193334460258484,
+      "xyxy": [
+        105.28937530517578,
+        142.4825897216797,
+        767.771728515625,
+        496.0354919433594
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "D",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5962090492248535,
+      "xyxy": [
+        107.549560546875,
+        251.8270721435547,
+        751.4573974609375,
+        495.4147033691406
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+ColorCorrection",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.774335503578186,
+      "xyxy": [
+        80.8494873046875,
+        111.99744415283203,
+        785.7764282226562,
+        495.48773193359375
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+ColorCorrection",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.35223832726478577,
+      "xyxy": [
+        108.12588500976562,
+        201.7583770751953,
+        748.9222412109375,
+        495.480712890625
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+OriginalChroma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.8702722191810608,
+      "xyxy": [
+        93.70951080322266,
+        157.83547973632812,
+        764.505615234375,
+        495.0116882324219
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+OriginalChroma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.2951783239841461,
+      "xyxy": [
+        108.32180786132812,
+        311.5010986328125,
+        427.35443115234375,
+        495.3384704589844
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+RGBGain",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5921231508255005,
+      "xyxy": [
+        94.15379333496094,
+        173.96246337890625,
+        759.9649047851562,
+        496.498291015625
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+RGBGain",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.27652567625045776,
+      "xyxy": [
+        107.06401062011719,
+        307.4073791503906,
+        426.8787841796875,
+        492.9698486328125
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+LABFusion",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5779944062232971,
+      "xyxy": [
+        92.73696899414062,
+        174.3391571044922,
+        760.0405883789062,
+        496.6217956542969
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+LABFusion",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.2857007384300232,
+      "xyxy": [
+        108.11041259765625,
+        305.78411865234375,
+        427.7789306640625,
+        493.2530822753906
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+LABFusionDenoise",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5822980403900146,
+      "xyxy": [
+        93.41436767578125,
+        175.56195068359375,
+        760.124755859375,
+        496.5966796875
+      ]
+    },
+    {
+      "image": "05_snow_bike",
+      "method": "B+LABFusionDenoise",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.28005319833755493,
+      "xyxy": [
+        107.07176208496094,
+        307.5229187011719,
+        426.9800720214844,
+        492.98614501953125
+      ]
+    }
+  ]
+}

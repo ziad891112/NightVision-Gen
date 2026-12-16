@@ -1,0 +1,27 @@
+{
+  "manifest_coverage": {
+    "lol_train": {
+      "expected": 1170,
+      "present": 1170
+    },
+    "lol_val": {
+      "expected": 208,
+      "present": 208
+    },
+    "lol_test": {
+      "expected": 200,
+      "present": 200
+    },
+    "exdark_eval": {
+      "expected": 1000,
+      "present": 1000
+    }
+  },
+  "unique_reference_files": 50281,
+  "scanned": 50281,
+  "recursive_data_files": 50281,
+  "missing": [],
+  "errors": [],
+  "threshold": 4,
+  "candidates": 0
+}

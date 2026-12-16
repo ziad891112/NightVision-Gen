@@ -1,0 +1,47 @@
+method,image,reason,value
+Gamma,02_parking,minimum de variation du nombre de boîtes vs Low,-1
+Gamma,04_cars_motorbikes,maximum de variation du nombre de boîtes vs Low,3
+CLAHE,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-2
+CLAHE,01_cars,maximum de variation du nombre de boîtes vs Low,2
+HE,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-2
+HE,02_parking,maximum de variation du nombre de boîtes vs Low,2
+Bilateral,01_cars,minimum de variation du nombre de boîtes vs Low,-1
+Bilateral,02_parking,maximum de variation du nombre de boîtes vs Low,0
+NLM,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-1
+NLM,04_cars_motorbikes,maximum de variation du nombre de boîtes vs Low,4
+Gamma+CLAHE,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-1
+Gamma+CLAHE,01_cars,maximum de variation du nombre de boîtes vs Low,3
+Gamma+NLM,10_bicycles,minimum de variation du nombre de boîtes vs Low,-1
+Gamma+NLM,04_cars_motorbikes,maximum de variation du nombre de boîtes vs Low,3
+CLAHE+NLM,01_cars,minimum de variation du nombre de boîtes vs Low,-2
+CLAHE+NLM,03_pedestrians,maximum de variation du nombre de boîtes vs Low,2
+Gamma+Bilateral,01_cars,minimum de variation du nombre de boîtes vs Low,0
+Gamma+Bilateral,03_pedestrians,maximum de variation du nombre de boîtes vs Low,2
+CLAHE+Bilateral,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-2
+CLAHE+Bilateral,01_cars,maximum de variation du nombre de boîtes vs Low,2
+SSR,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-2
+SSR,01_cars,maximum de variation du nombre de boîtes vs Low,1
+MSR,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-2
+MSR,04_cars_motorbikes,maximum de variation du nombre de boîtes vs Low,1
+MSRCR,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-2
+MSRCR,04_cars_motorbikes,maximum de variation du nombre de boîtes vs Low,3
+LIME simpl.,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-1
+LIME simpl.,01_cars,maximum de variation du nombre de boîtes vs Low,2
+A,01_cars,minimum de variation du nombre de boîtes vs Low,-6
+A,09_intersection,maximum de variation du nombre de boîtes vs Low,1
+B,01_cars,minimum de variation du nombre de boîtes vs Low,-6
+B,02_parking,maximum de variation du nombre de boîtes vs Low,4
+C,01_cars,minimum de variation du nombre de boîtes vs Low,-5
+C,04_cars_motorbikes,maximum de variation du nombre de boîtes vs Low,1
+D,01_cars,minimum de variation du nombre de boîtes vs Low,-7
+D,02_parking,maximum de variation du nombre de boîtes vs Low,4
+B+ColorCorrection,01_cars,minimum de variation du nombre de boîtes vs Low,-2
+B+ColorCorrection,04_cars_motorbikes,maximum de variation du nombre de boîtes vs Low,2
+B+OriginalChroma,03_pedestrians,minimum de variation du nombre de boîtes vs Low,-2
+B+OriginalChroma,04_cars_motorbikes,maximum de variation du nombre de boîtes vs Low,2
+B+RGBGain,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-1
+B+RGBGain,01_cars,maximum de variation du nombre de boîtes vs Low,3
+B+LABFusion,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-1
+B+LABFusion,01_cars,maximum de variation du nombre de boîtes vs Low,3
+B+LABFusionDenoise,05_snow_bike,minimum de variation du nombre de boîtes vs Low,-1
+B+LABFusionDenoise,01_cars,maximum de variation du nombre de boîtes vs Low,3

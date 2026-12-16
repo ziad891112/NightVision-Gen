@@ -1,0 +1,2946 @@
+{
+  "signature": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "source_sha256": "c23da7cd390fd77452017d1c53455a73e03b6befecfbdfc331f38f0538579de2",
+  "rows": [
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "seed": 3900051,
+      "restore_seconds": 0.0,
+      "detect_seconds": 0.0285759000107646,
+      "detection_count": 9,
+      "mean_luminance": 0.2657080590724945,
+      "dark_pixels": 0.12215029761904762,
+      "saturation": 0.0067931547619047615,
+      "luminance_std": 0.2022487372159958,
+      "origin": "reused"
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "seed": 3900051,
+      "restore_seconds": 0.01195820001885295,
+      "detect_seconds": 0.027043000009143725,
+      "detection_count": 11,
+      "origin": "new",
+      "mean_luminance": 0.4721044898033142,
+      "dark_pixels": 0.018877728174603176,
+      "saturation": 0.008277529761904762,
+      "luminance_std": 0.20531538128852844
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "seed": 3900051,
+      "restore_seconds": 0.008488999999826774,
+      "detect_seconds": 0.008681000006617978,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.3727567493915558,
+      "dark_pixels": 0.05110739087301587,
+      "saturation": 0.027036210317460316,
+      "luminance_std": 0.24310529232025146
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "seed": 3900051,
+      "restore_seconds": 0.007738200016319752,
+      "detect_seconds": 0.008969100017566234,
+      "detection_count": 9,
+      "origin": "new",
+      "mean_luminance": 0.4778892397880554,
+      "dark_pixels": 0.04416542658730159,
+      "saturation": 0.08058407738095238,
+      "luminance_std": 0.2841557264328003
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "seed": 3900051,
+      "restore_seconds": 0.006358000013278797,
+      "detect_seconds": 0.009523000015178695,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.26543372869491577,
+      "dark_pixels": 0.12193452380952381,
+      "saturation": 0.0066071428571428574,
+      "luminance_std": 0.2007482498884201
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "seed": 3900051,
+      "restore_seconds": 1.3307672000082675,
+      "detect_seconds": 0.010847400000784546,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.2638867199420929,
+      "dark_pixels": 0.12518973214285714,
+      "saturation": 0.007023809523809524,
+      "luminance_std": 0.20130003988742828
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "seed": 3900051,
+      "restore_seconds": 0.025483200006419793,
+      "detect_seconds": 0.010949499992420897,
+      "detection_count": 10,
+      "mean_luminance": 0.48231545090675354,
+      "dark_pixels": 0.02228298611111111,
+      "saturation": 0.026217757936507935,
+      "luminance_std": 0.23557887971401215,
+      "origin": "reused"
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "seed": 3900051,
+      "restore_seconds": 1.3387316999724135,
+      "detect_seconds": 0.016286199999740347,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.4709723889827728,
+      "dark_pixels": 0.01904389880952381,
+      "saturation": 0.007628968253968254,
+      "luminance_std": 0.2039455622434616
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+NLM",
+      "seed": 3900051,
+      "restore_seconds": 1.3312356999958865,
+      "detect_seconds": 0.021507800003746524,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.3710499703884125,
+      "dark_pixels": 0.051899801587301585,
+      "saturation": 0.023598710317460317,
+      "luminance_std": 0.2416163682937622
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "seed": 3900051,
+      "restore_seconds": 0.01873039998463355,
+      "detect_seconds": 0.020074800006113946,
+      "detection_count": 11,
+      "origin": "new",
+      "mean_luminance": 0.4722210466861725,
+      "dark_pixels": 0.016846478174603174,
+      "saturation": 0.007632688492063492,
+      "luminance_std": 0.20351487398147583
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "seed": 3900051,
+      "restore_seconds": 0.015895299991825595,
+      "detect_seconds": 0.01888029999099672,
+      "detection_count": 9,
+      "origin": "new",
+      "mean_luminance": 0.3726300597190857,
+      "dark_pixels": 0.04246279761904762,
+      "saturation": 0.025303819444444445,
+      "luminance_std": 0.2415039837360382
+    },
+    {
+      "image": "10_bicycles",
+      "method": "SSR",
+      "seed": 3900051,
+      "restore_seconds": 0.19895019999239594,
+      "detect_seconds": 0.016918000008445233,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.7226607203483582,
+      "dark_pixels": 0.007059771825396826,
+      "saturation": 0.024001736111111113,
+      "luminance_std": 0.17460192739963531
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "seed": 3900051,
+      "restore_seconds": 0.5733649999892805,
+      "detect_seconds": 0.02501119999215007,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.727855920791626,
+      "dark_pixels": 0.006910962301587302,
+      "saturation": 0.02345610119047619,
+      "luminance_std": 0.1736535131931305
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "seed": 3900051,
+      "restore_seconds": 0.622280600015074,
+      "detect_seconds": 0.02595939999446273,
+      "detection_count": 11,
+      "origin": "new",
+      "mean_luminance": 0.6847081184387207,
+      "dark_pixels": 0.01593998015873016,
+      "saturation": 0.022981150793650793,
+      "luminance_std": 0.18941949307918549
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "seed": 3900051,
+      "restore_seconds": 0.394141299999319,
+      "detect_seconds": 0.026637299975845963,
+      "detection_count": 9,
+      "origin": "new",
+      "mean_luminance": 0.6471983790397644,
+      "dark_pixels": 0.02717137896825397,
+      "saturation": 0.0984796626984127,
+      "luminance_std": 0.23213520646095276
+    },
+    {
+      "image": "10_bicycles",
+      "method": "A",
+      "seed": 3900051,
+      "restore_seconds": 7.69673649998731,
+      "detect_seconds": 0.010468099993886426,
+      "detection_count": 5,
+      "origin": "new",
+      "mean_luminance": 0.4470002055168152,
+      "dark_pixels": 0.02408234126984127,
+      "saturation": 0.024600694444444446,
+      "luminance_std": 0.24132762849330902
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B",
+      "seed": 3900051,
+      "restore_seconds": 7.542182100005448,
+      "detect_seconds": 0.011822200001915917,
+      "detection_count": 6,
+      "mean_luminance": 0.42972490191459656,
+      "dark_pixels": 0.05032986111111111,
+      "saturation": 0.039401041666666664,
+      "luminance_std": 0.2428663671016693,
+      "origin": "reused"
+    },
+    {
+      "image": "10_bicycles",
+      "method": "C",
+      "seed": 3900051,
+      "restore_seconds": 7.613309899985325,
+      "detect_seconds": 0.010101399995619431,
+      "detection_count": 5,
+      "origin": "new",
+      "mean_luminance": 0.4557511806488037,
+      "dark_pixels": 0.033014632936507936,
+      "saturation": 0.042721974206349204,
+      "luminance_std": 0.24078446626663208
+    },
+    {
+      "image": "10_bicycles",
+      "method": "D",
+      "seed": 3900051,
+      "restore_seconds": 7.634398099995451,
+      "detect_seconds": 0.012030099984258413,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.41770103573799133,
+      "dark_pixels": 0.048461061507936505,
+      "saturation": 0.039924355158730156,
+      "luminance_std": 0.25064170360565186
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "seed": 3900051,
+      "restore_seconds": 7.61397560001933,
+      "detect_seconds": 0.00951639999402687,
+      "detection_count": 9,
+      "origin": "new",
+      "mean_luminance": 0.4372393786907196,
+      "dark_pixels": 0.042919146825396826,
+      "saturation": 0.01765625,
+      "luminance_std": 0.2387223094701767
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+OriginalChroma",
+      "seed": 3900051,
+      "restore_seconds": 7.597944799999823,
+      "detect_seconds": 0.008537300003808923,
+      "detection_count": 7,
+      "mean_luminance": 0.4376518726348877,
+      "dark_pixels": 0.04143477182539682,
+      "saturation": 0.03298859126984127,
+      "luminance_std": 0.23800083994865417,
+      "origin": "reused"
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "seed": 3900051,
+      "restore_seconds": 7.633911800017813,
+      "detect_seconds": 0.009131700004218146,
+      "detection_count": 10,
+      "origin": "new",
+      "mean_luminance": 0.4646947979927063,
+      "dark_pixels": 0.022746775793650795,
+      "saturation": 0.00974826388888889,
+      "luminance_std": 0.22885659337043762
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "seed": 3900051,
+      "restore_seconds": 7.6228940000000875,
+      "detect_seconds": 0.00972520001232624,
+      "detection_count": 10,
+      "origin": "new",
+      "mean_luminance": 0.4659867286682129,
+      "dark_pixels": 0.026434771825396827,
+      "saturation": 0.012522321428571428,
+      "luminance_std": 0.2324611097574234
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "seed": 3900051,
+      "restore_seconds": 7.637678700019023,
+      "detect_seconds": 0.008386299989069812,
+      "detection_count": 10,
+      "mean_luminance": 0.46605488657951355,
+      "dark_pixels": 0.025775049603174602,
+      "saturation": 0.014769345238095238,
+      "luminance_std": 0.23235994577407837,
+      "origin": "reused"
+    }
+  ],
+  "predictions": [
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6017394065856934,
+      "xyxy": [
+        424.85614013671875,
+        217.08352661132812,
+        460.9559326171875,
+        248.56008911132812
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5989150404930115,
+      "xyxy": [
+        612.7611083984375,
+        327.4054870605469,
+        667.1317749023438,
+        376.60345458984375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5896995067596436,
+      "xyxy": [
+        679.8587646484375,
+        350.67578125,
+        759.3836669921875,
+        413.7789306640625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.47492843866348267,
+      "xyxy": [
+        468.9454650878906,
+        498.13592529296875,
+        569.503173828125,
+        572.6434326171875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.40163737535476685,
+      "xyxy": [
+        592.8693237304688,
+        310.5374755859375,
+        657.7529296875,
+        361.38592529296875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3949313163757324,
+      "xyxy": [
+        218.82119750976562,
+        237.29061889648438,
+        236.2093505859375,
+        282.94635009765625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.31533926725387573,
+      "xyxy": [
+        635.4478759765625,
+        331.8692626953125,
+        698.3529052734375,
+        388.043701171875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.28684064745903015,
+      "xyxy": [
+        536.9276123046875,
+        571.6898803710938,
+        649.042236328125,
+        670.0321044921875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Low",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.2834272086620331,
+      "xyxy": [
+        455.95849609375,
+        469.8236083984375,
+        567.3735961914062,
+        572.257080078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.6919656991958618,
+      "xyxy": [
+        471.6092529296875,
+        500.95880126953125,
+        568.8477783203125,
+        571.9656372070312
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6227027177810669,
+      "xyxy": [
+        613.1030883789062,
+        327.5318298339844,
+        666.853515625,
+        376.796630859375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5884596109390259,
+      "xyxy": [
+        680.1326293945312,
+        350.9064636230469,
+        759.6558837890625,
+        413.682861328125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5842308402061462,
+      "xyxy": [
+        424.475830078125,
+        217.16212463378906,
+        460.598876953125,
+        248.15830993652344
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.42066118121147156,
+      "xyxy": [
+        537.2750244140625,
+        572.055908203125,
+        648.8140869140625,
+        668.5574340820312
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3896138072013855,
+      "xyxy": [
+        218.85891723632812,
+        237.15440368652344,
+        236.05252075195312,
+        283.7188720703125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3685057759284973,
+      "xyxy": [
+        565.1497802734375,
+        227.16114807128906,
+        583.5499267578125,
+        280.4200439453125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.32467687129974365,
+      "xyxy": [
+        456.438720703125,
+        470.995849609375,
+        556.35498046875,
+        568.9607543945312
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2742407023906708,
+      "xyxy": [
+        633.6768798828125,
+        335.9100341796875,
+        668.1768798828125,
+        386.3544921875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.2544908821582794,
+      "xyxy": [
+        452.3158264160156,
+        470.33258056640625,
+        528.308837890625,
+        541.1771850585938
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.25104275345802307,
+      "xyxy": [
+        593.7877197265625,
+        311.22332763671875,
+        656.5670166015625,
+        359.91754150390625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6189136505126953,
+      "xyxy": [
+        613.206787109375,
+        327.35260009765625,
+        667.554443359375,
+        376.2596435546875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5696240067481995,
+      "xyxy": [
+        680.2735595703125,
+        350.69305419921875,
+        759.369873046875,
+        413.99859619140625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5427716970443726,
+      "xyxy": [
+        424.5462341308594,
+        216.63917541503906,
+        460.9043884277344,
+        248.42477416992188
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4009550213813782,
+      "xyxy": [
+        466.2508850097656,
+        493.26495361328125,
+        569.6456909179688,
+        572.68701171875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4000837802886963,
+      "xyxy": [
+        592.5496826171875,
+        310.7454528808594,
+        659.10546875,
+        360.99774169921875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.39889124035835266,
+      "xyxy": [
+        218.5978546142578,
+        237.49740600585938,
+        236.14100646972656,
+        283.76348876953125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.32181018590927124,
+      "xyxy": [
+        633.8193359375,
+        332.0147705078125,
+        697.8343505859375,
+        387.36090087890625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.30753791332244873,
+      "xyxy": [
+        455.87579345703125,
+        471.87286376953125,
+        566.8095092773438,
+        573.1610107421875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6155077219009399,
+      "xyxy": [
+        613.2361450195312,
+        327.23248291015625,
+        667.1976928710938,
+        376.5211181640625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5552482008934021,
+      "xyxy": [
+        471.79864501953125,
+        501.6325378417969,
+        569.2599487304688,
+        571.8133544921875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5531731843948364,
+      "xyxy": [
+        681.1910400390625,
+        350.7264404296875,
+        759.1890258789062,
+        413.6568603515625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.51223224401474,
+      "xyxy": [
+        424.19970703125,
+        216.83258056640625,
+        460.61846923828125,
+        248.38128662109375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4416833221912384,
+      "xyxy": [
+        218.64508056640625,
+        237.04710388183594,
+        235.59500122070312,
+        283.16851806640625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4324280321598053,
+      "xyxy": [
+        537.128662109375,
+        572.3045654296875,
+        648.594970703125,
+        667.93798828125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.370559424161911,
+      "xyxy": [
+        591.7388916015625,
+        310.8216552734375,
+        658.4429931640625,
+        360.6804504394531
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3455798327922821,
+      "xyxy": [
+        633.8125,
+        332.0063781738281,
+        697.5289916992188,
+        387.88592529296875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.28144678473472595,
+      "xyxy": [
+        566.5799560546875,
+        226.70594787597656,
+        584.0203857421875,
+        279.0921630859375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5943799614906311,
+      "xyxy": [
+        673.02978515625,
+        349.49462890625,
+        759.2164306640625,
+        413.9356689453125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5829504132270813,
+      "xyxy": [
+        612.9007568359375,
+        327.2099609375,
+        667.1305541992188,
+        376.62078857421875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5792544484138489,
+      "xyxy": [
+        424.95867919921875,
+        216.9986114501953,
+        460.8790283203125,
+        248.4674835205078
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.47357872128486633,
+      "xyxy": [
+        469.0470886230469,
+        498.07623291015625,
+        569.8580322265625,
+        572.6151733398438
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4010331630706787,
+      "xyxy": [
+        589.8939819335938,
+        310.3050537109375,
+        657.1919555664062,
+        361.54290771484375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3923373818397522,
+      "xyxy": [
+        218.83163452148438,
+        237.27435302734375,
+        235.98220825195312,
+        282.6425476074219
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3907702565193176,
+      "xyxy": [
+        635.350341796875,
+        330.7114562988281,
+        698.0861206054688,
+        388.49761962890625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3431606888771057,
+      "xyxy": [
+        612.30810546875,
+        329.41259765625,
+        686.294189453125,
+        384.45172119140625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6132804155349731,
+      "xyxy": [
+        612.4964599609375,
+        327.1945495605469,
+        666.8758544921875,
+        376.3407897949219
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5951842069625854,
+      "xyxy": [
+        677.9957275390625,
+        349.32574462890625,
+        759.019287109375,
+        413.4469299316406
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5792807340621948,
+      "xyxy": [
+        424.5787353515625,
+        217.88465881347656,
+        460.7354736328125,
+        248.45631408691406
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4171663522720337,
+      "xyxy": [
+        218.62161254882812,
+        237.19845581054688,
+        235.95867919921875,
+        283.6474304199219
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3801068365573883,
+      "xyxy": [
+        635.5888671875,
+        332.14422607421875,
+        698.280517578125,
+        389.38665771484375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.34561583399772644,
+      "xyxy": [
+        588.833984375,
+        310.4279479980469,
+        657.4283447265625,
+        361.47119140625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3130359351634979,
+      "xyxy": [
+        627.6265869140625,
+        331.4990234375,
+        673.7821655273438,
+        384.67584228515625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "NLM",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.29269006848335266,
+      "xyxy": [
+        471.8326416015625,
+        504.0577697753906,
+        570.396484375,
+        570.93115234375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6555684208869934,
+      "xyxy": [
+        612.9898071289062,
+        327.58209228515625,
+        667.2021484375,
+        376.2638854980469
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6443490386009216,
+      "xyxy": [
+        679.97705078125,
+        350.3875732421875,
+        759.409912109375,
+        413.5379638671875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.563156008720398,
+      "xyxy": [
+        424.26873779296875,
+        216.15467834472656,
+        460.67816162109375,
+        248.31729125976562
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.528922438621521,
+      "xyxy": [
+        465.0858154296875,
+        474.5292663574219,
+        568.6444091796875,
+        572.780517578125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4292524755001068,
+      "xyxy": [
+        536.9779663085938,
+        571.9432373046875,
+        650.172119140625,
+        669.7800903320312
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.41974154114723206,
+      "xyxy": [
+        472.77886962890625,
+        504.5809020996094,
+        568.6964721679688,
+        571.96630859375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.37877681851387024,
+      "xyxy": [
+        565.306396484375,
+        227.055908203125,
+        583.794677734375,
+        280.2186584472656
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3637153208255768,
+      "xyxy": [
+        218.62120056152344,
+        237.44857788085938,
+        236.4656524658203,
+        283.6785888671875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2580215036869049,
+      "xyxy": [
+        593.9342041015625,
+        311.23675537109375,
+        657.2037353515625,
+        360.36212158203125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2571685016155243,
+      "xyxy": [
+        633.589111328125,
+        335.5743713378906,
+        668.7572021484375,
+        386.1590881347656
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6067895293235779,
+      "xyxy": [
+        677.873779296875,
+        348.3458557128906,
+        758.9014892578125,
+        413.04913330078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6057127118110657,
+      "xyxy": [
+        612.711669921875,
+        327.6387939453125,
+        666.7615966796875,
+        376.61785888671875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5515192151069641,
+      "xyxy": [
+        424.4537658691406,
+        218.39324951171875,
+        460.2214050292969,
+        247.759765625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.47566214203834534,
+      "xyxy": [
+        471.54107666015625,
+        501.91619873046875,
+        570.3603515625,
+        571.8571166992188
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4499721825122833,
+      "xyxy": [
+        218.65269470214844,
+        237.41470336914062,
+        236.29344177246094,
+        281.4235534667969
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4400968551635742,
+      "xyxy": [
+        565.4482421875,
+        226.59095764160156,
+        583.6229248046875,
+        277.71868896484375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3238216042518616,
+      "xyxy": [
+        634.1276245117188,
+        331.95562744140625,
+        697.6165161132812,
+        388.4713134765625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.30484887957572937,
+      "xyxy": [
+        622.5320434570312,
+        331.02362060546875,
+        670.3837890625,
+        384.0513916015625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6417123079299927,
+      "xyxy": [
+        613.1129150390625,
+        327.0290222167969,
+        667.4212646484375,
+        376.452392578125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5113555788993835,
+      "xyxy": [
+        681.4114379882812,
+        350.23040771484375,
+        759.1067504882812,
+        414.041748046875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5036332011222839,
+      "xyxy": [
+        423.93798828125,
+        218.0577850341797,
+        460.49371337890625,
+        248.32740783691406
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.40640246868133545,
+      "xyxy": [
+        218.32968139648438,
+        237.7474822998047,
+        236.36962890625,
+        281.9779052734375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.33801671862602234,
+      "xyxy": [
+        644.60205078125,
+        350.27386474609375,
+        758.970947265625,
+        413.99530029296875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2992097735404968,
+      "xyxy": [
+        635.2732543945312,
+        332.54620361328125,
+        697.9374389648438,
+        388.842529296875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.26717376708984375,
+      "xyxy": [
+        591.79638671875,
+        310.6947021484375,
+        658.1585693359375,
+        361.6747741699219
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.6349822282791138,
+      "xyxy": [
+        471.86077880859375,
+        500.53948974609375,
+        569.186767578125,
+        571.8489990234375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6220703721046448,
+      "xyxy": [
+        613.2176513671875,
+        327.31939697265625,
+        667.1112670898438,
+        376.96539306640625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5829870700836182,
+      "xyxy": [
+        676.449951171875,
+        349.6804504394531,
+        759.3611450195312,
+        413.6950378417969
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5626895427703857,
+      "xyxy": [
+        424.55511474609375,
+        217.40505981445312,
+        460.43719482421875,
+        248.08026123046875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.40859463810920715,
+      "xyxy": [
+        218.8853302001953,
+        237.12353515625,
+        235.8863067626953,
+        283.6668395996094
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3092014193534851,
+      "xyxy": [
+        565.2470703125,
+        227.25604248046875,
+        583.6682739257812,
+        278.6022033691406
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.28093528747558594,
+      "xyxy": [
+        455.707763671875,
+        470.26385498046875,
+        557.4803466796875,
+        567.5089721679688
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.2781732976436615,
+      "xyxy": [
+        537.35400390625,
+        572.1044921875,
+        650.1358642578125,
+        669.5557250976562
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.273007333278656,
+      "xyxy": [
+        633.5657958984375,
+        335.7398986816406,
+        668.1622924804688,
+        386.27020263671875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2559650242328644,
+      "xyxy": [
+        592.9525146484375,
+        310.9433898925781,
+        656.5848388671875,
+        360.3888244628906
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2557484209537506,
+      "xyxy": [
+        634.1953125,
+        332.93939208984375,
+        698.32763671875,
+        386.9387512207031
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6131241321563721,
+      "xyxy": [
+        613.2489624023438,
+        327.172119140625,
+        667.7484130859375,
+        376.2856750488281
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5565224289894104,
+      "xyxy": [
+        679.48583984375,
+        350.401123046875,
+        759.1312255859375,
+        414.02850341796875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5367029905319214,
+      "xyxy": [
+        424.5714111328125,
+        216.41038513183594,
+        460.75634765625,
+        248.3119354248047
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4162772595882416,
+      "xyxy": [
+        591.2039794921875,
+        310.57525634765625,
+        658.518310546875,
+        361.0740966796875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.40321263670921326,
+      "xyxy": [
+        218.5641632080078,
+        237.49526977539062,
+        236.1093292236328,
+        283.74310302734375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.39561933279037476,
+      "xyxy": [
+        466.1412048339844,
+        494.6745300292969,
+        569.7718505859375,
+        572.6141967773438
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3608531951904297,
+      "xyxy": [
+        612.4791870117188,
+        329.88800048828125,
+        678.9547119140625,
+        383.9385986328125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.34792041778564453,
+      "xyxy": [
+        633.6615600585938,
+        331.0828857421875,
+        697.5239868164062,
+        387.6673278808594
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "CLAHE+Bilateral",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3024333417415619,
+      "xyxy": [
+        455.244140625,
+        472.5077819824219,
+        566.819091796875,
+        573.0419921875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "SSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5873133540153503,
+      "xyxy": [
+        612.6903076171875,
+        327.7449645996094,
+        667.3936157226562,
+        377.2894592285156
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "SSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5723215937614441,
+      "xyxy": [
+        471.65679931640625,
+        501.87615966796875,
+        568.4515380859375,
+        571.6755981445312
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "SSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5646520853042603,
+      "xyxy": [
+        679.066162109375,
+        349.3094177246094,
+        759.7047119140625,
+        413.426513671875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "SSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5300531387329102,
+      "xyxy": [
+        424.72283935546875,
+        216.8604736328125,
+        460.7362976074219,
+        247.73056030273438
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.42409077286720276,
+      "xyxy": [
+        219.76785278320312,
+        238.3161163330078,
+        235.4000244140625,
+        282.3470458984375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "SSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3909226059913635,
+      "xyxy": [
+        537.8455810546875,
+        572.2965087890625,
+        649.2797241210938,
+        665.8203735351562
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "SSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.30250275135040283,
+      "xyxy": [
+        465.97869873046875,
+        474.73748779296875,
+        566.78857421875,
+        572.9823608398438
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5782232880592346,
+      "xyxy": [
+        612.772705078125,
+        327.787841796875,
+        667.3749389648438,
+        377.42071533203125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5663469433784485,
+      "xyxy": [
+        679.6976318359375,
+        349.26043701171875,
+        759.5774536132812,
+        413.3044738769531
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5578768253326416,
+      "xyxy": [
+        471.66485595703125,
+        501.74981689453125,
+        568.5234375,
+        571.6957397460938
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5232309699058533,
+      "xyxy": [
+        424.74261474609375,
+        216.93536376953125,
+        460.780517578125,
+        247.76837158203125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.41421976685523987,
+      "xyxy": [
+        219.71670532226562,
+        238.2711639404297,
+        235.32168579101562,
+        282.2207336425781
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3945485055446625,
+      "xyxy": [
+        537.8603515625,
+        572.2860717773438,
+        649.099609375,
+        665.9357299804688
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3003055453300476,
+      "xyxy": [
+        465.93377685546875,
+        474.2558898925781,
+        566.867919921875,
+        572.9940185546875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.2525683641433716,
+      "xyxy": [
+        460.05657958984375,
+        471.7720642089844,
+        543.5851440429688,
+        569.704345703125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.6855968236923218,
+      "xyxy": [
+        471.6827087402344,
+        501.1787109375,
+        568.9005126953125,
+        571.874267578125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6206207275390625,
+      "xyxy": [
+        612.4129638671875,
+        327.5651550292969,
+        668.261962890625,
+        377.4898681640625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5807503461837769,
+      "xyxy": [
+        678.896728515625,
+        349.6339416503906,
+        760.0182495117188,
+        413.79547119140625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4685806632041931,
+      "xyxy": [
+        422.98046875,
+        215.68963623046875,
+        460.06683349609375,
+        247.53543090820312
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.41970694065093994,
+      "xyxy": [
+        537.0299072265625,
+        572.349853515625,
+        645.9263916015625,
+        664.1495361328125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3719971179962158,
+      "xyxy": [
+        219.90481567382812,
+        237.85308837890625,
+        235.35964965820312,
+        281.34954833984375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.36411431431770325,
+      "xyxy": [
+        219.32363891601562,
+        169.7978515625,
+        229.48049926757812,
+        189.62411499023438
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.30984005331993103,
+      "xyxy": [
+        585.8968505859375,
+        310.4898376464844,
+        655.7305297851562,
+        360.0720520019531
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.29181984066963196,
+      "xyxy": [
+        565.7433471679688,
+        228.08853149414062,
+        583.7089233398438,
+        281.1382141113281
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.2796325087547302,
+      "xyxy": [
+        464.09869384765625,
+        475.3003234863281,
+        566.4757080078125,
+        573.0599365234375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "MSRCR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.25770869851112366,
+      "xyxy": [
+        632.569580078125,
+        334.6080322265625,
+        668.52783203125,
+        387.0828552246094
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.6780748963356018,
+      "xyxy": [
+        537.3073120117188,
+        572.5947265625,
+        647.9395141601562,
+        671.0690307617188
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.6145458221435547,
+      "xyxy": [
+        471.9796142578125,
+        501.8697509765625,
+        568.3070068359375,
+        572.1402587890625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5638557076454163,
+      "xyxy": [
+        612.0518188476562,
+        327.6649475097656,
+        666.4425659179688,
+        376.62908935546875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.48473048210144043,
+      "xyxy": [
+        684.927490234375,
+        350.955078125,
+        760.6729736328125,
+        414.03924560546875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.47270938754081726,
+      "xyxy": [
+        425.7076416015625,
+        220.08926391601562,
+        460.3602294921875,
+        249.4864501953125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3630695343017578,
+      "xyxy": [
+        627.3634643554688,
+        332.96209716796875,
+        668.572265625,
+        384.685546875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.35141754150390625,
+      "xyxy": [
+        452.8291015625,
+        470.16510009765625,
+        529.2178955078125,
+        543.5907592773438
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3419485092163086,
+      "xyxy": [
+        218.43035888671875,
+        237.642333984375,
+        235.855224609375,
+        283.26336669921875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "LIME simpl.",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3345858156681061,
+      "xyxy": [
+        459.48651123046875,
+        470.77276611328125,
+        535.9114379882812,
+        569.5225830078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "A",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5453755855560303,
+      "xyxy": [
+        674.9752807617188,
+        348.0302734375,
+        757.3582763671875,
+        412.665771484375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "A",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4100501239299774,
+      "xyxy": [
+        467.5916748046875,
+        492.1956481933594,
+        575.2443237304688,
+        574.7542724609375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "A",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.39996522665023804,
+      "xyxy": [
+        613.2645263671875,
+        329.80450439453125,
+        668.5838012695312,
+        377.1630859375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "A",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.38101398944854736,
+      "xyxy": [
+        864.215087890625,
+        436.107421875,
+        959.7203369140625,
+        540.2413330078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "A",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.25912362337112427,
+      "xyxy": [
+        621.0323486328125,
+        332.254638671875,
+        696.9130859375,
+        386.60418701171875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6669907569885254,
+      "xyxy": [
+        679.3255004882812,
+        347.64752197265625,
+        756.4641723632812,
+        412.0016784667969
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.44227534532546997,
+      "xyxy": [
+        612.781005859375,
+        328.92669677734375,
+        666.7880249023438,
+        376.52667236328125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4122394323348999,
+      "xyxy": [
+        470.3387451171875,
+        478.8849792480469,
+        571.8936157226562,
+        573.612060546875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.34787821769714355,
+      "xyxy": [
+        653.904541015625,
+        349.30548095703125,
+        759.2322998046875,
+        413.88726806640625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2923751473426819,
+      "xyxy": [
+        218.41195678710938,
+        235.71499633789062,
+        234.85556030273438,
+        284.09686279296875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2720576226711273,
+      "xyxy": [
+        633.724609375,
+        338.57611083984375,
+        667.5009765625,
+        387.72491455078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "C",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5733481049537659,
+      "xyxy": [
+        680.2691650390625,
+        351.60205078125,
+        757.73486328125,
+        412.3880310058594
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "C",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.36682161688804626,
+      "xyxy": [
+        471.1048583984375,
+        495.5179138183594,
+        574.7251586914062,
+        572.3099365234375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.32027605175971985,
+      "xyxy": [
+        218.12570190429688,
+        237.4005889892578,
+        235.30157470703125,
+        282.9661560058594
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "C",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2938263714313507,
+      "xyxy": [
+        650.05810546875,
+        350.0660400390625,
+        757.940673828125,
+        413.98638916015625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "C",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2868509888648987,
+      "xyxy": [
+        612.5538940429688,
+        329.0770263671875,
+        668.30859375,
+        379.22491455078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6138367056846619,
+      "xyxy": [
+        668.5076293945312,
+        346.63543701171875,
+        757.8768310546875,
+        411.9947204589844
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.47162866592407227,
+      "xyxy": [
+        612.9131469726562,
+        328.8916015625,
+        667.4754638671875,
+        376.3067321777344
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "D",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.403860479593277,
+      "xyxy": [
+        470.07421875,
+        483.3177795410156,
+        574.7070922851562,
+        573.4239501953125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3525391221046448,
+      "xyxy": [
+        586.132080078125,
+        310.3592529296875,
+        663.5953369140625,
+        359.7232666015625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.32297083735466003,
+      "xyxy": [
+        634.7745361328125,
+        339.2308044433594,
+        667.3236083984375,
+        390.209716796875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.31113654375076294,
+      "xyxy": [
+        617.4173583984375,
+        332.7891845703125,
+        671.0758666992188,
+        385.677490234375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "D",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.29643145203590393,
+      "xyxy": [
+        218.64590454101562,
+        236.79251098632812,
+        234.94613647460938,
+        283.9402160644531
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6439604163169861,
+      "xyxy": [
+        678.2880859375,
+        348.77581787109375,
+        757.3424072265625,
+        413.964111328125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6013764142990112,
+      "xyxy": [
+        612.714599609375,
+        327.5311279296875,
+        667.2353515625,
+        377.54107666015625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4231577515602112,
+      "xyxy": [
+        423.9310302734375,
+        216.4720001220703,
+        461.252685546875,
+        248.50584411621094
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.40711286664009094,
+      "xyxy": [
+        217.68460083007812,
+        235.86561584472656,
+        236.45538330078125,
+        284.98858642578125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4061974585056305,
+      "xyxy": [
+        471.3545837402344,
+        498.7529296875,
+        573.955322265625,
+        572.31005859375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.31931746006011963,
+      "xyxy": [
+        616.8341064453125,
+        333.3798522949219,
+        671.4801025390625,
+        384.4493408203125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2854919731616974,
+      "xyxy": [
+        634.7484130859375,
+        333.8575744628906,
+        696.21875,
+        389.5045166015625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 3,
+      "label": "motorcycle",
+      "confidence": 0.271127849817276,
+      "xyxy": [
+        537.7232666015625,
+        572.1654052734375,
+        652.7530517578125,
+        680.4072875976562
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2665103077888489,
+      "xyxy": [
+        633.9061279296875,
+        337.748291015625,
+        667.7658081054688,
+        387.523681640625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5511724948883057,
+      "xyxy": [
+        664.1281127929688,
+        348.0381774902344,
+        758.7249755859375,
+        415.2801818847656
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5478786826133728,
+      "xyxy": [
+        612.134521484375,
+        327.421630859375,
+        667.6282348632812,
+        377.013671875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4430001378059387,
+      "xyxy": [
+        218.42010498046875,
+        236.2533416748047,
+        235.82107543945312,
+        284.62176513671875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.4043392837047577,
+      "xyxy": [
+        423.84246826171875,
+        216.26651000976562,
+        461.24249267578125,
+        248.53001403808594
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+OriginalChroma",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.3106555640697479,
+      "xyxy": [
+        472.6057434082031,
+        500.36346435546875,
+        575.27587890625,
+        571.3983154296875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2882956564426422,
+      "xyxy": [
+        585.8757934570312,
+        310.5927429199219,
+        657.7208862304688,
+        361.2027587890625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.26633304357528687,
+      "xyxy": [
+        634.4121704101562,
+        334.13177490234375,
+        696.2644653320312,
+        389.36053466796875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6597893238067627,
+      "xyxy": [
+        612.9893188476562,
+        327.5869140625,
+        667.2242431640625,
+        376.2005615234375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6108574867248535,
+      "xyxy": [
+        677.948974609375,
+        349.4911804199219,
+        759.783935546875,
+        413.98370361328125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.565339982509613,
+      "xyxy": [
+        424.3254089355469,
+        216.2406463623047,
+        460.7054443359375,
+        248.29957580566406
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5170415043830872,
+      "xyxy": [
+        464.8222961425781,
+        474.8740539550781,
+        568.615966796875,
+        572.8226318359375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.43332380056381226,
+      "xyxy": [
+        472.6556396484375,
+        504.89239501953125,
+        568.708740234375,
+        571.9871215820312
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.41602233052253723,
+      "xyxy": [
+        536.94482421875,
+        571.9357299804688,
+        650.2410888671875,
+        670.1405029296875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.37091395258903503,
+      "xyxy": [
+        565.312744140625,
+        227.03997802734375,
+        583.80859375,
+        280.2066650390625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3636523187160492,
+      "xyxy": [
+        218.62924194335938,
+        237.4801483154297,
+        236.46841430664062,
+        283.6669006347656
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2709087133407593,
+      "xyxy": [
+        633.6292114257812,
+        335.6342468261719,
+        668.6946411132812,
+        386.2166748046875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.25914323329925537,
+      "xyxy": [
+        593.92724609375,
+        311.3373718261719,
+        657.0570068359375,
+        360.3089599609375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6539028286933899,
+      "xyxy": [
+        679.80322265625,
+        350.32861328125,
+        759.4381713867188,
+        413.8211975097656
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6530933976173401,
+      "xyxy": [
+        612.9537353515625,
+        327.6231994628906,
+        667.2637939453125,
+        376.21826171875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5670710206031799,
+      "xyxy": [
+        424.2475891113281,
+        216.1588897705078,
+        460.7258605957031,
+        248.3123016357422
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5215528011322021,
+      "xyxy": [
+        464.7078552246094,
+        474.2677917480469,
+        568.6038818359375,
+        572.8482666015625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.4181728661060333,
+      "xyxy": [
+        472.72119140625,
+        504.7013854980469,
+        568.66064453125,
+        571.97705078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.41564059257507324,
+      "xyxy": [
+        536.9083251953125,
+        571.9203491210938,
+        649.97265625,
+        670.0231323242188
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.36838796734809875,
+      "xyxy": [
+        218.62692260742188,
+        237.47329711914062,
+        236.45608520507812,
+        283.6990051269531
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3522522747516632,
+      "xyxy": [
+        565.3505859375,
+        227.06382751464844,
+        583.75927734375,
+        280.085693359375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2791256308555603,
+      "xyxy": [
+        594.0770874023438,
+        311.38043212890625,
+        657.4010009765625,
+        360.39801025390625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2759025990962982,
+      "xyxy": [
+        633.7186279296875,
+        335.78887939453125,
+        668.8306274414062,
+        386.43585205078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6636117100715637,
+      "xyxy": [
+        613.0013427734375,
+        327.61859130859375,
+        667.4559326171875,
+        376.3841552734375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6463309526443481,
+      "xyxy": [
+        679.9266357421875,
+        350.28961181640625,
+        759.4832763671875,
+        413.7408447265625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5559722781181335,
+      "xyxy": [
+        424.21893310546875,
+        216.23240661621094,
+        460.614990234375,
+        248.28341674804688
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.5006239414215088,
+      "xyxy": [
+        464.8191833496094,
+        474.5435485839844,
+        568.5914306640625,
+        572.8074951171875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.40860602259635925,
+      "xyxy": [
+        472.69866943359375,
+        504.6090087890625,
+        568.7191772460938,
+        571.95703125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.38396120071411133,
+      "xyxy": [
+        565.3233642578125,
+        226.9530487060547,
+        583.804443359375,
+        280.27874755859375
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3737304210662842,
+      "xyxy": [
+        218.61709594726562,
+        237.46957397460938,
+        236.45413208007812,
+        283.61163330078125
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 1,
+      "label": "bicycle",
+      "confidence": 0.371884822845459,
+      "xyxy": [
+        536.9105224609375,
+        571.9324951171875,
+        649.9663696289062,
+        669.6353759765625
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.28711462020874023,
+      "xyxy": [
+        633.8458251953125,
+        335.9228515625,
+        668.8859252929688,
+        386.2615966796875
+      ]
+    },
+    {
+      "image": "10_bicycles",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2835542857646942,
+      "xyxy": [
+        593.7639770507812,
+        311.25250244140625,
+        657.052978515625,
+        360.28082275390625
+      ]
+    }
+  ]
+}

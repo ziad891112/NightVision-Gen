@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "n_images": 10,
+  "n_conditions": 24,
+  "n_restored": 230,
+  "n_rows": 240,
+  "reused_rows": 50,
+  "new_rows": 190,
+  "manual_review_pending": true,
+  "ground_truth": false
+}

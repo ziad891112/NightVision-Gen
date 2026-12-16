@@ -1,0 +1,645 @@
+{
+  "signature": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "source_sha256": "acedcb365ef5c21568f4ca15e78372af571b34e59da4865759cbea53920412da",
+  "rows": [
+    {
+      "image": "06_reading",
+      "method": "Low",
+      "seed": 3900047,
+      "restore_seconds": 0.0,
+      "detect_seconds": 0.010900599998421967,
+      "detection_count": 1,
+      "mean_luminance": 0.1485660821199417,
+      "dark_pixels": 0.566086332811685,
+      "saturation": 0.00011085028690662493,
+      "luminance_std": 0.24916575849056244,
+      "origin": "reused"
+    },
+    {
+      "image": "06_reading",
+      "method": "Gamma",
+      "seed": 3900047,
+      "restore_seconds": 0.009439599991310388,
+      "detect_seconds": 0.009153099992545322,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.28592827916145325,
+      "dark_pixels": 0.04186391497130934,
+      "saturation": 0.00018257694314032343,
+      "luminance_std": 0.25723809003829956
+    },
+    {
+      "image": "06_reading",
+      "method": "CLAHE",
+      "seed": 3900047,
+      "restore_seconds": 0.006729099986841902,
+      "detect_seconds": 0.008431399997789413,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.20563742518424988,
+      "dark_pixels": 0.3750635758998435,
+      "saturation": 0.002363719353155973,
+      "luminance_std": 0.25984811782836914
+    },
+    {
+      "image": "06_reading",
+      "method": "HE",
+      "seed": 3900047,
+      "restore_seconds": 0.005288600019412115,
+      "detect_seconds": 0.008453699992969632,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.49370935559272766,
+      "dark_pixels": 0.03978384194053208,
+      "saturation": 0.08417938184663537,
+      "luminance_std": 0.26284393668174744
+    },
+    {
+      "image": "06_reading",
+      "method": "Bilateral",
+      "seed": 3900047,
+      "restore_seconds": 0.004820400004973635,
+      "detect_seconds": 0.007718300010310486,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.14855071902275085,
+      "dark_pixels": 0.5675583594157538,
+      "saturation": 9.943922796035472e-05,
+      "luminance_std": 0.2490139752626419
+    },
+    {
+      "image": "06_reading",
+      "method": "NLM",
+      "seed": 3900047,
+      "restore_seconds": 0.9603828999970574,
+      "detect_seconds": 0.009591500012902543,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.1466493159532547,
+      "dark_pixels": 0.5738230307772562,
+      "saturation": 0.00026734480959833074,
+      "luminance_std": 0.24965137243270874
+    },
+    {
+      "image": "06_reading",
+      "method": "Gamma+CLAHE",
+      "seed": 3900047,
+      "restore_seconds": 0.01630809999187477,
+      "detect_seconds": 0.008432899994659238,
+      "detection_count": 1,
+      "mean_luminance": 0.32825741171836853,
+      "dark_pixels": 0.03434239697443923,
+      "saturation": 0.0066819900886802295,
+      "luminance_std": 0.2690857946872711,
+      "origin": "reused"
+    },
+    {
+      "image": "06_reading",
+      "method": "Gamma+NLM",
+      "seed": 3900047,
+      "restore_seconds": 0.9955333000107203,
+      "detect_seconds": 0.014006899989908561,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.2847104072570801,
+      "dark_pixels": 0.04165036515388628,
+      "saturation": 0.0011769692227438706,
+      "luminance_std": 0.2573053538799286
+    },
+    {
+      "image": "06_reading",
+      "method": "CLAHE+NLM",
+      "seed": 3900047,
+      "restore_seconds": 0.9655243000015616,
+      "detect_seconds": 0.016280500014545396,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.20388859510421753,
+      "dark_pixels": 0.3807136802295253,
+      "saturation": 0.003268453312467397,
+      "luminance_std": 0.26017463207244873
+    },
+    {
+      "image": "06_reading",
+      "method": "Gamma+Bilateral",
+      "seed": 3900047,
+      "restore_seconds": 0.013283400010550395,
+      "detect_seconds": 0.015974199981428683,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.2860778868198395,
+      "dark_pixels": 0.039452921231090246,
+      "saturation": 0.00011574074074074075,
+      "luminance_std": 0.2568829655647278
+    },
+    {
+      "image": "06_reading",
+      "method": "CLAHE+Bilateral",
+      "seed": 3900047,
+      "restore_seconds": 0.010684499982744455,
+      "detect_seconds": 0.01834209999651648,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.20562799274921417,
+      "dark_pixels": 0.3686179577464789,
+      "saturation": 0.0020295383411580593,
+      "luminance_std": 0.2596026360988617
+    },
+    {
+      "image": "06_reading",
+      "method": "SSR",
+      "seed": 3900047,
+      "restore_seconds": 0.14694899998721667,
+      "detect_seconds": 0.01713009999366477,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.6099593639373779,
+      "dark_pixels": 0.014744718309859154,
+      "saturation": 0.01799034950443401,
+      "luminance_std": 0.21595431864261627
+    },
+    {
+      "image": "06_reading",
+      "method": "MSR",
+      "seed": 3900047,
+      "restore_seconds": 0.43181780001032166,
+      "detect_seconds": 0.010278799978550524,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.6146764159202576,
+      "dark_pixels": 0.012638562858633282,
+      "saturation": 0.017158972352634326,
+      "luminance_std": 0.2138461321592331
+    },
+    {
+      "image": "06_reading",
+      "method": "MSRCR",
+      "seed": 3900047,
+      "restore_seconds": 0.452878599986434,
+      "detect_seconds": 0.010054900019895285,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.6002801060676575,
+      "dark_pixels": 0.016340636411058946,
+      "saturation": 0.01770996348461137,
+      "luminance_std": 0.2157265841960907
+    },
+    {
+      "image": "06_reading",
+      "method": "LIME simpl.",
+      "seed": 3900047,
+      "restore_seconds": 0.2909016000048723,
+      "detect_seconds": 0.015840699983527884,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.37704020738601685,
+      "dark_pixels": 0.12046654929577465,
+      "saturation": 0.06663080333854982,
+      "luminance_std": 0.28451961278915405
+    },
+    {
+      "image": "06_reading",
+      "method": "A",
+      "seed": 3900047,
+      "restore_seconds": 5.411625400010962,
+      "detect_seconds": 0.009490299999015406,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.48414188623428345,
+      "dark_pixels": 0.020543166405842462,
+      "saturation": 0.010372652582159624,
+      "luminance_std": 0.22081512212753296
+    },
+    {
+      "image": "06_reading",
+      "method": "B",
+      "seed": 3900047,
+      "restore_seconds": 5.143453299999237,
+      "detect_seconds": 0.009951800006092526,
+      "detection_count": 2,
+      "mean_luminance": 0.4178673326969147,
+      "dark_pixels": 0.010741066770996349,
+      "saturation": 0.007508476786645801,
+      "luminance_std": 0.17976069450378418,
+      "origin": "reused"
+    },
+    {
+      "image": "06_reading",
+      "method": "C",
+      "seed": 3900047,
+      "restore_seconds": 5.366974200005643,
+      "detect_seconds": 0.00821850000647828,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.49656903743743896,
+      "dark_pixels": 0.005788667188315075,
+      "saturation": 0.009375,
+      "luminance_std": 0.19367599487304688
+    },
+    {
+      "image": "06_reading",
+      "method": "D",
+      "seed": 3900047,
+      "restore_seconds": 5.385013100021752,
+      "detect_seconds": 0.010856800014153123,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.4075659513473511,
+      "dark_pixels": 0.03216125456442358,
+      "saturation": 0.019569966092853417,
+      "luminance_std": 0.21855296194553375
+    },
+    {
+      "image": "06_reading",
+      "method": "B+ColorCorrection",
+      "seed": 3900047,
+      "restore_seconds": 5.192785399995046,
+      "detect_seconds": 0.008857499982696027,
+      "detection_count": 2,
+      "origin": "new",
+      "mean_luminance": 0.42653366923332214,
+      "dark_pixels": 0.008377347417840375,
+      "saturation": 0.002319705268648931,
+      "luminance_std": 0.17620545625686646
+    },
+    {
+      "image": "06_reading",
+      "method": "B+OriginalChroma",
+      "seed": 3900047,
+      "restore_seconds": 5.178749500002596,
+      "detect_seconds": 0.013146600002073683,
+      "detection_count": 1,
+      "mean_luminance": 0.4277556240558624,
+      "dark_pixels": 0.007782342201356286,
+      "saturation": 0.0059777647365675535,
+      "luminance_std": 0.17535699903964996,
+      "origin": "reused"
+    },
+    {
+      "image": "06_reading",
+      "method": "B+RGBGain",
+      "seed": 3900047,
+      "restore_seconds": 5.210436800000025,
+      "detect_seconds": 0.008840199996484444,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.32820743322372437,
+      "dark_pixels": 0.025715636411058947,
+      "saturation": 0.0018600026082420448,
+      "luminance_std": 0.24081802368164062
+    },
+    {
+      "image": "06_reading",
+      "method": "B+LABFusion",
+      "seed": 3900047,
+      "restore_seconds": 5.198960699985037,
+      "detect_seconds": 0.008854899992002174,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.35808947682380676,
+      "dark_pixels": 0.0037297861241523214,
+      "saturation": 0.001535602503912363,
+      "luminance_std": 0.2210729420185089
+    },
+    {
+      "image": "06_reading",
+      "method": "B+LABFusionDenoise",
+      "seed": 3900047,
+      "restore_seconds": 5.207988799986197,
+      "detect_seconds": 0.009337399998912588,
+      "detection_count": 1,
+      "mean_luminance": 0.3581503629684448,
+      "dark_pixels": 0.0036058946270213876,
+      "saturation": 0.0016823161189358372,
+      "luminance_std": 0.22102196514606476,
+      "origin": "reused"
+    }
+  ],
+  "predictions": [
+    {
+      "image": "06_reading",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7493136525154114,
+      "xyxy": [
+        0.0,
+        9.11590576171875,
+        830.13134765625,
+        633.3822021484375
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7314125299453735,
+      "xyxy": [
+        1.768524169921875,
+        7.3750762939453125,
+        804.8634033203125,
+        630.8363037109375
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7213029861450195,
+      "xyxy": [
+        1.3185882568359375,
+        12.332794189453125,
+        738.8604736328125,
+        633.041015625
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7424242496490479,
+      "xyxy": [
+        3.1394805908203125,
+        3.561309814453125,
+        715.1828002929688,
+        631.5531616210938
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7532288432121277,
+      "xyxy": [
+        0.0,
+        8.496185302734375,
+        854.8331909179688,
+        633.9205322265625
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8108916282653809,
+      "xyxy": [
+        0.0,
+        6.9734344482421875,
+        847.0994873046875,
+        631.5830688476562
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7495380640029907,
+      "xyxy": [
+        0.0,
+        6.50299072265625,
+        858.8853759765625,
+        630.6240234375
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7688413262367249,
+      "xyxy": [
+        0.5489501953125,
+        1.793426513671875,
+        838.5390625,
+        631.4701538085938
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7716206908226013,
+      "xyxy": [
+        0.0,
+        5.75006103515625,
+        839.173583984375,
+        634.1419067382812
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7590928077697754,
+      "xyxy": [
+        2.072113037109375,
+        8.81744384765625,
+        726.2258911132812,
+        630.9768676757812
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7200716733932495,
+      "xyxy": [
+        0.0,
+        8.345169067382812,
+        859.4417724609375,
+        634.4554443359375
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7332965731620789,
+      "xyxy": [
+        0.47113037109375,
+        9.996322631835938,
+        709.5047607421875,
+        631.59912109375
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7105273008346558,
+      "xyxy": [
+        0.637298583984375,
+        13.085586547851562,
+        718.9583740234375,
+        631.899658203125
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.708980917930603,
+      "xyxy": [
+        1.0638427734375,
+        6.766754150390625,
+        795.1327514648438,
+        631.9484252929688
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6962904334068298,
+      "xyxy": [
+        2.333221435546875,
+        2.53875732421875,
+        889.988525390625,
+        632.1348876953125
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5725882649421692,
+      "xyxy": [
+        11.629302978515625,
+        12.531143188476562,
+        796.9506225585938,
+        628.937744140625
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3517857491970062,
+      "xyxy": [
+        3.697998046875,
+        14.134872436523438,
+        484.43646240234375,
+        625.2047729492188
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "D",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6294851303100586,
+      "xyxy": [
+        61.85888671875,
+        9.13494873046875,
+        873.6998291015625,
+        632.1709594726562
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "D",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.42626774311065674,
+      "xyxy": [
+        283.8804016113281,
+        24.100433349609375,
+        866.9554443359375,
+        629.1112060546875
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6520023345947266,
+      "xyxy": [
+        6.278411865234375,
+        8.793869018554688,
+        683.0634765625,
+        630.0489501953125
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3643689453601837,
+      "xyxy": [
+        1.5228424072265625,
+        19.878158569335938,
+        484.12738037109375,
+        627.493408203125
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7196844220161438,
+      "xyxy": [
+        1.5043487548828125,
+        11.429718017578125,
+        673.8838500976562,
+        629.3656005859375
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7738412022590637,
+      "xyxy": [
+        0.0,
+        7.11676025390625,
+        867.970458984375,
+        631.3111572265625
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7992435693740845,
+      "xyxy": [
+        0.0,
+        5.57720947265625,
+        864.1506958007812,
+        631.4183349609375
+      ]
+    },
+    {
+      "image": "06_reading",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8001342415809631,
+      "xyxy": [
+        0.0,
+        5.679656982421875,
+        865.84423828125,
+        631.3702392578125
+      ]
+    }
+  ]
+}

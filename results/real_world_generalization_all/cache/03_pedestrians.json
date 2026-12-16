@@ -1,0 +1,2777 @@
+{
+  "signature": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "source_sha256": "6f64d045ec68c083d09f090bead2b27fea906e27defde130db285b6b0354cf2c",
+  "rows": [
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "seed": 3900044,
+      "restore_seconds": 0.0,
+      "detect_seconds": 0.028412500003469177,
+      "detection_count": 8,
+      "mean_luminance": 0.43290773034095764,
+      "dark_pixels": 0.0008236882716049382,
+      "saturation": 0.014407793209876544,
+      "luminance_std": 0.19813714921474457,
+      "origin": "reused"
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "seed": 3900044,
+      "restore_seconds": 0.008178299991413951,
+      "detect_seconds": 0.024970700003905222,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.6396093964576721,
+      "dark_pixels": 0.00019868827160493828,
+      "saturation": 0.020733024691358026,
+      "luminance_std": 0.1510010063648224
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "seed": 3900044,
+      "restore_seconds": 0.005188700015423819,
+      "detect_seconds": 0.008426299988059327,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.44888338446617126,
+      "dark_pixels": 0.005607638888888889,
+      "saturation": 0.027199074074074073,
+      "luminance_std": 0.23377229273319244
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "seed": 3900044,
+      "restore_seconds": 0.0041812999988906085,
+      "detect_seconds": 0.007840300007956102,
+      "detection_count": 9,
+      "origin": "new",
+      "mean_luminance": 0.4824407398700714,
+      "dark_pixels": 0.035862268518518516,
+      "saturation": 0.0719116512345679,
+      "luminance_std": 0.28168535232543945
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "seed": 3900044,
+      "restore_seconds": 0.0037554000155068934,
+      "detect_seconds": 0.008062000008067116,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.43286240100860596,
+      "dark_pixels": 0.0007118055555555556,
+      "saturation": 0.012438271604938272,
+      "luminance_std": 0.19648179411888123
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "seed": 3900044,
+      "restore_seconds": 0.8039135000144597,
+      "detect_seconds": 0.007864100014558062,
+      "detection_count": 10,
+      "origin": "new",
+      "mean_luminance": 0.43074652552604675,
+      "dark_pixels": 0.0008429783950617284,
+      "saturation": 0.01121141975308642,
+      "luminance_std": 0.19453635811805725
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "seed": 3900044,
+      "restore_seconds": 0.012937699997564778,
+      "detect_seconds": 0.009576199998264201,
+      "detection_count": 8,
+      "mean_luminance": 0.537423849105835,
+      "dark_pixels": 0.0004533179012345679,
+      "saturation": 0.018929398148148147,
+      "luminance_std": 0.20907606184482574,
+      "origin": "reused"
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "seed": 3900044,
+      "restore_seconds": 0.8307856999745127,
+      "detect_seconds": 0.007933500019134954,
+      "detection_count": 9,
+      "origin": "new",
+      "mean_luminance": 0.6381587982177734,
+      "dark_pixels": 0.0002025462962962963,
+      "saturation": 0.013327546296296296,
+      "luminance_std": 0.1447294056415558
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "seed": 3900044,
+      "restore_seconds": 0.8166386000229977,
+      "detect_seconds": 0.011320399993564934,
+      "detection_count": 10,
+      "origin": "new",
+      "mean_luminance": 0.44734326004981995,
+      "dark_pixels": 0.0057233796296296295,
+      "saturation": 0.023998842592592592,
+      "luminance_std": 0.23225624859333038
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "seed": 3900044,
+      "restore_seconds": 0.011062499979743734,
+      "detect_seconds": 0.011671700020087883,
+      "detection_count": 10,
+      "origin": "new",
+      "mean_luminance": 0.6397393345832825,
+      "dark_pixels": 0.00013503086419753085,
+      "saturation": 0.018310185185185186,
+      "luminance_std": 0.1491021066904068
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "seed": 3900044,
+      "restore_seconds": 0.008752900001127273,
+      "detect_seconds": 0.010821300005773082,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.44887906312942505,
+      "dark_pixels": 0.003638117283950617,
+      "saturation": 0.02425733024691358,
+      "luminance_std": 0.2322600930929184
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "seed": 3900044,
+      "restore_seconds": 0.13165019999723881,
+      "detect_seconds": 0.009010599984321743,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.5630855560302734,
+      "dark_pixels": 0.012092978395061729,
+      "saturation": 0.023993055555555556,
+      "luminance_std": 0.19370047748088837
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "seed": 3900044,
+      "restore_seconds": 0.35608259998844005,
+      "detect_seconds": 0.010688899987144396,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.5746698379516602,
+      "dark_pixels": 0.011379243827160494,
+      "saturation": 0.024691358024691357,
+      "luminance_std": 0.19245567917823792
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "seed": 3900044,
+      "restore_seconds": 0.4352225000038743,
+      "detect_seconds": 0.008358799997949973,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.5518859624862671,
+      "dark_pixels": 0.015518904320987655,
+      "saturation": 0.025561342592592594,
+      "luminance_std": 0.1980169117450714
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "seed": 3900044,
+      "restore_seconds": 0.28866809999453835,
+      "detect_seconds": 0.013406299985945225,
+      "detection_count": 9,
+      "origin": "new",
+      "mean_luminance": 0.7692012786865234,
+      "dark_pixels": 0.0003414351851851852,
+      "saturation": 0.13251736111111112,
+      "luminance_std": 0.12483799457550049
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "A",
+      "seed": 3900044,
+      "restore_seconds": 4.5328204999968875,
+      "detect_seconds": 0.00981249997857958,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.45924070477485657,
+      "dark_pixels": 0.013342978395061728,
+      "saturation": 0.011603009259259259,
+      "luminance_std": 0.21121881902217865
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B",
+      "seed": 3900044,
+      "restore_seconds": 4.626009100000374,
+      "detect_seconds": 0.010705199994845316,
+      "detection_count": 5,
+      "mean_luminance": 0.44125306606292725,
+      "dark_pixels": 0.01773533950617284,
+      "saturation": 0.012019675925925927,
+      "luminance_std": 0.1908618062734604,
+      "origin": "reused"
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "C",
+      "seed": 3900044,
+      "restore_seconds": 4.532866699999431,
+      "detect_seconds": 0.011106799996923655,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.49732571840286255,
+      "dark_pixels": 0.005302854938271605,
+      "saturation": 0.02419753086419753,
+      "luminance_std": 0.19527693092823029
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "D",
+      "seed": 3900044,
+      "restore_seconds": 4.585483500006376,
+      "detect_seconds": 0.009599899989552796,
+      "detection_count": 4,
+      "origin": "new",
+      "mean_luminance": 0.4387722313404083,
+      "dark_pixels": 0.01609375,
+      "saturation": 0.016903935185185185,
+      "luminance_std": 0.19910138845443726
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+ColorCorrection",
+      "seed": 3900044,
+      "restore_seconds": 4.668390800012276,
+      "detect_seconds": 0.009458100015763193,
+      "detection_count": 7,
+      "origin": "new",
+      "mean_luminance": 0.4488815367221832,
+      "dark_pixels": 0.014176311728395062,
+      "saturation": 0.0018981481481481482,
+      "luminance_std": 0.18730983138084412
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+OriginalChroma",
+      "seed": 3900044,
+      "restore_seconds": 4.661057299992535,
+      "detect_seconds": 0.010182500001974404,
+      "detection_count": 6,
+      "mean_luminance": 0.4488353431224823,
+      "dark_pixels": 0.013871527777777778,
+      "saturation": 0.006676311728395062,
+      "luminance_std": 0.18669037520885468,
+      "origin": "reused"
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "seed": 3900044,
+      "restore_seconds": 4.679303099983372,
+      "detect_seconds": 0.008834399981424212,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.5036516189575195,
+      "dark_pixels": 0.0004957561728395061,
+      "saturation": 0.0014525462962962964,
+      "luminance_std": 0.19466157257556915
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "seed": 3900044,
+      "restore_seconds": 4.672465200012084,
+      "detect_seconds": 0.008821700001135468,
+      "detection_count": 8,
+      "origin": "new",
+      "mean_luminance": 0.5058404207229614,
+      "dark_pixels": 0.0013464506172839506,
+      "saturation": 0.002503858024691358,
+      "luminance_std": 0.20119430124759674
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "seed": 3900044,
+      "restore_seconds": 4.684084599997732,
+      "detect_seconds": 0.007904199999757111,
+      "detection_count": 8,
+      "mean_luminance": 0.5058691501617432,
+      "dark_pixels": 0.001263503086419753,
+      "saturation": 0.0032118055555555554,
+      "luminance_std": 0.20115098357200623,
+      "origin": "reused"
+    }
+  ],
+  "predictions": [
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8631925582885742,
+      "xyxy": [
+        68.38426208496094,
+        247.41407775878906,
+        127.42334747314453,
+        388.97735595703125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8291353583335876,
+      "xyxy": [
+        215.6341552734375,
+        244.8658905029297,
+        262.962158203125,
+        372.47857666015625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8061913251876831,
+      "xyxy": [
+        262.038818359375,
+        242.7792205810547,
+        305.78790283203125,
+        366.76544189453125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7733483910560608,
+      "xyxy": [
+        489.3767395019531,
+        244.44561767578125,
+        588.1334838867188,
+        493.86016845703125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.761284351348877,
+      "xyxy": [
+        348.64654541015625,
+        252.6910858154297,
+        436.3763122558594,
+        473.4666748046875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7473447918891907,
+      "xyxy": [
+        448.4423828125,
+        239.34805297851562,
+        509.45611572265625,
+        477.94683837890625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.49797701835632324,
+      "xyxy": [
+        299.3242492675781,
+        250.67715454101562,
+        337.2287292480469,
+        367.96246337890625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Low",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3069535493850708,
+      "xyxy": [
+        414.9850158691406,
+        253.52540588378906,
+        444.0705871582031,
+        314.446533203125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8584765791893005,
+      "xyxy": [
+        68.4006576538086,
+        247.5545654296875,
+        127.11529541015625,
+        388.8719787597656
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8210110068321228,
+      "xyxy": [
+        215.60696411132812,
+        243.8730010986328,
+        262.9465026855469,
+        372.619384765625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8054211735725403,
+      "xyxy": [
+        262.1875305175781,
+        243.2772674560547,
+        305.65869140625,
+        366.0769958496094
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7824833393096924,
+      "xyxy": [
+        488.5038757324219,
+        244.9993896484375,
+        588.13525390625,
+        492.9328308105469
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7578271627426147,
+      "xyxy": [
+        351.6426086425781,
+        253.20716857910156,
+        436.50531005859375,
+        473.83984375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7407421469688416,
+      "xyxy": [
+        448.6881408691406,
+        239.4608917236328,
+        510.6583557128906,
+        479.4703369140625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4934573471546173,
+      "xyxy": [
+        298.7723693847656,
+        250.40277099609375,
+        337.6441955566406,
+        369.1526184082031
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.28151601552963257,
+      "xyxy": [
+        414.99188232421875,
+        253.87559509277344,
+        443.89013671875,
+        314.67144775390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8621034622192383,
+      "xyxy": [
+        68.14351654052734,
+        247.61151123046875,
+        128.2334747314453,
+        389.48236083984375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8110687136650085,
+      "xyxy": [
+        215.25425720214844,
+        244.960693359375,
+        263.0499572753906,
+        372.706787109375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8017407059669495,
+      "xyxy": [
+        261.946533203125,
+        243.20892333984375,
+        305.40753173828125,
+        366.9363098144531
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7928506731987,
+      "xyxy": [
+        490.8663024902344,
+        244.78799438476562,
+        590.850830078125,
+        492.819580078125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7790816426277161,
+      "xyxy": [
+        348.95452880859375,
+        253.8789825439453,
+        436.5444030761719,
+        472.2589111328125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7535902261734009,
+      "xyxy": [
+        448.2270812988281,
+        237.1853485107422,
+        510.57147216796875,
+        479.8992004394531
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5630707144737244,
+      "xyxy": [
+        298.78369140625,
+        250.681640625,
+        337.0875244140625,
+        369.2522277832031
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.36862775683403015,
+      "xyxy": [
+        415.67755126953125,
+        252.280517578125,
+        443.3475341796875,
+        312.0354309082031
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8622089624404907,
+      "xyxy": [
+        67.9979248046875,
+        247.2230987548828,
+        127.40095520019531,
+        389.0904541015625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7968073487281799,
+      "xyxy": [
+        214.96151733398438,
+        244.1693572998047,
+        263.1070861816406,
+        372.8095703125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7819496393203735,
+      "xyxy": [
+        261.8396301269531,
+        243.2603759765625,
+        305.26226806640625,
+        366.39715576171875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7612704634666443,
+      "xyxy": [
+        491.02667236328125,
+        244.71734619140625,
+        587.9557495117188,
+        492.6448974609375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7330196499824524,
+      "xyxy": [
+        448.63330078125,
+        237.99925231933594,
+        510.692138671875,
+        480.971435546875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.71426922082901,
+      "xyxy": [
+        349.23931884765625,
+        253.37484741210938,
+        435.20098876953125,
+        472.38812255859375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5729050040245056,
+      "xyxy": [
+        299.6311340332031,
+        251.17318725585938,
+        337.35845947265625,
+        369.42767333984375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.274661123752594,
+      "xyxy": [
+        415.77740478515625,
+        251.8487091064453,
+        443.34613037109375,
+        312.426513671875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "HE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2585008144378662,
+      "xyxy": [
+        395.7120666503906,
+        262.8555908203125,
+        438.9869384765625,
+        367.45428466796875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.858400821685791,
+      "xyxy": [
+        68.30433654785156,
+        247.4307861328125,
+        127.83247375488281,
+        388.85943603515625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8060746788978577,
+      "xyxy": [
+        215.65261840820312,
+        245.16380310058594,
+        262.65521240234375,
+        372.30291748046875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8014350533485413,
+      "xyxy": [
+        261.9227600097656,
+        242.93426513671875,
+        305.6319580078125,
+        365.8614807128906
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7397843599319458,
+      "xyxy": [
+        347.110595703125,
+        251.78082275390625,
+        436.43621826171875,
+        472.92919921875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7343255281448364,
+      "xyxy": [
+        489.66778564453125,
+        244.84854125976562,
+        584.2102661132812,
+        492.29901123046875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7315876483917236,
+      "xyxy": [
+        448.8135681152344,
+        239.75454711914062,
+        509.1453552246094,
+        477.2772216796875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5416132807731628,
+      "xyxy": [
+        299.4520263671875,
+        250.95849609375,
+        337.37744140625,
+        367.2140808105469
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2955286204814911,
+      "xyxy": [
+        415.0238342285156,
+        253.742431640625,
+        444.1222229003906,
+        314.82696533203125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8520415425300598,
+      "xyxy": [
+        67.98368072509766,
+        246.2218780517578,
+        128.61383056640625,
+        389.42083740234375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7779213786125183,
+      "xyxy": [
+        261.67242431640625,
+        243.53237915039062,
+        305.0840148925781,
+        366.3565979003906
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7628188729286194,
+      "xyxy": [
+        214.36610412597656,
+        243.53736877441406,
+        262.7554931640625,
+        372.4679260253906
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7589377760887146,
+      "xyxy": [
+        489.96514892578125,
+        244.26809692382812,
+        576.9435424804688,
+        491.35784912109375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6968433260917664,
+      "xyxy": [
+        346.5539245605469,
+        250.0975799560547,
+        433.12847900390625,
+        470.43408203125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6936936974525452,
+      "xyxy": [
+        449.1887512207031,
+        238.01092529296875,
+        512.0927734375,
+        474.12408447265625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.556648850440979,
+      "xyxy": [
+        298.640869140625,
+        251.03778076171875,
+        337.168701171875,
+        368.5159912109375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.33208686113357544,
+      "xyxy": [
+        395.71966552734375,
+        258.83038330078125,
+        439.18231201171875,
+        367.09521484375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2588158845901489,
+      "xyxy": [
+        415.08612060546875,
+        251.88926696777344,
+        445.1361083984375,
+        366.522705078125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.25413215160369873,
+      "xyxy": [
+        415.8138427734375,
+        251.4323272705078,
+        443.5404052734375,
+        313.2801513671875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8644493818283081,
+      "xyxy": [
+        68.204833984375,
+        247.6040496826172,
+        127.76301574707031,
+        389.5059814453125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8035727143287659,
+      "xyxy": [
+        261.9732666015625,
+        243.5658416748047,
+        305.2947998046875,
+        365.91180419921875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7958633899688721,
+      "xyxy": [
+        215.25723266601562,
+        244.64657592773438,
+        263.0622253417969,
+        372.49871826171875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.781431257724762,
+      "xyxy": [
+        491.5880126953125,
+        244.8599853515625,
+        588.5945434570312,
+        493.2003479003906
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7606354355812073,
+      "xyxy": [
+        448.16552734375,
+        237.75466918945312,
+        511.68353271484375,
+        480.3182373046875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7413244843482971,
+      "xyxy": [
+        352.10528564453125,
+        254.90423583984375,
+        436.4874572753906,
+        472.3094787597656
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5556938648223877,
+      "xyxy": [
+        299.26806640625,
+        250.528564453125,
+        336.9936218261719,
+        369.421142578125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+CLAHE",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3384506106376648,
+      "xyxy": [
+        415.777587890625,
+        252.42913818359375,
+        443.36041259765625,
+        312.2388000488281
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8592032194137573,
+      "xyxy": [
+        68.05254364013672,
+        246.2218780517578,
+        128.48826599121094,
+        388.3160400390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7685385942459106,
+      "xyxy": [
+        260.18780517578125,
+        243.7602996826172,
+        305.41693115234375,
+        367.56494140625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7612433433532715,
+      "xyxy": [
+        490.4326171875,
+        244.093505859375,
+        577.2740478515625,
+        492.29901123046875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7321821451187134,
+      "xyxy": [
+        214.0155487060547,
+        243.19432067871094,
+        262.1624755859375,
+        372.5540771484375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7300371527671814,
+      "xyxy": [
+        345.35595703125,
+        245.80938720703125,
+        435.2681579589844,
+        469.453369140625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6810265779495239,
+      "xyxy": [
+        449.18389892578125,
+        238.06736755371094,
+        513.39306640625,
+        477.8876953125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5312111377716064,
+      "xyxy": [
+        297.615966796875,
+        251.17955017089844,
+        337.14971923828125,
+        366.90386962890625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.27627816796302795,
+      "xyxy": [
+        394.947998046875,
+        258.72900390625,
+        439.06890869140625,
+        364.254150390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2582454979419708,
+      "xyxy": [
+        414.7114562988281,
+        251.76040649414062,
+        444.7777404785156,
+        369.7052001953125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8588176369667053,
+      "xyxy": [
+        68.08029174804688,
+        246.62594604492188,
+        128.81422424316406,
+        389.0704650878906
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7897864580154419,
+      "xyxy": [
+        491.8651428222656,
+        244.52000427246094,
+        577.5430908203125,
+        492.00518798828125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7696388363838196,
+      "xyxy": [
+        260.99072265625,
+        243.1824188232422,
+        305.5615234375,
+        366.041015625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7335416674613953,
+      "xyxy": [
+        347.0578918457031,
+        252.72633361816406,
+        435.39715576171875,
+        469.702880859375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7169114351272583,
+      "xyxy": [
+        449.61309814453125,
+        237.41871643066406,
+        511.223876953125,
+        477.20166015625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6109724640846252,
+      "xyxy": [
+        298.10894775390625,
+        250.45138549804688,
+        337.1731262207031,
+        369.0531921386719
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5885927677154541,
+      "xyxy": [
+        212.50836181640625,
+        244.98170471191406,
+        262.5224304199219,
+        371.76519775390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3218050003051758,
+      "xyxy": [
+        415.9345703125,
+        251.69485473632812,
+        443.51104736328125,
+        312.2401123046875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2798851728439331,
+      "xyxy": [
+        414.97662353515625,
+        251.77789306640625,
+        444.89715576171875,
+        366.7167663574219
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+NLM",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.26851797103881836,
+      "xyxy": [
+        394.8825988769531,
+        259.1943359375,
+        439.0595397949219,
+        364.904052734375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8549407720565796,
+      "xyxy": [
+        68.41395568847656,
+        247.44740295410156,
+        127.4860610961914,
+        388.7650146484375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8003700375556946,
+      "xyxy": [
+        262.00946044921875,
+        243.3589324951172,
+        305.67828369140625,
+        366.3240966796875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7951840162277222,
+      "xyxy": [
+        215.5909881591797,
+        244.58743286132812,
+        262.72607421875,
+        372.43157958984375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7497382164001465,
+      "xyxy": [
+        488.3363037109375,
+        245.03482055664062,
+        585.2463989257812,
+        492.49603271484375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7474749684333801,
+      "xyxy": [
+        348.2798767089844,
+        252.11622619628906,
+        436.5172119140625,
+        473.251953125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7183313965797424,
+      "xyxy": [
+        449.1722717285156,
+        239.48629760742188,
+        510.1396179199219,
+        478.8750915527344
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5038167834281921,
+      "xyxy": [
+        299.17974853515625,
+        250.66873168945312,
+        337.77874755859375,
+        368.66387939453125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.27329397201538086,
+      "xyxy": [
+        415.04791259765625,
+        254.21163940429688,
+        444.0194091796875,
+        315.17364501953125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.26851797103881836,
+      "xyxy": [
+        414.9734802246094,
+        253.7322235107422,
+        444.3168640136719,
+        341.77069091796875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "Gamma+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2518554627895355,
+      "xyxy": [
+        397.029052734375,
+        258.76031494140625,
+        439.62249755859375,
+        365.3011779785156
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8600548505783081,
+      "xyxy": [
+        68.14797973632812,
+        247.760009765625,
+        128.56753540039062,
+        389.4036865234375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7975376844406128,
+      "xyxy": [
+        215.34542846679688,
+        245.28282165527344,
+        263.0126647949219,
+        372.5672607421875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7944281101226807,
+      "xyxy": [
+        261.88922119140625,
+        243.16012573242188,
+        305.436279296875,
+        366.942626953125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.785323977470398,
+      "xyxy": [
+        490.9010009765625,
+        244.68023681640625,
+        588.9971923828125,
+        492.2141418457031
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.755994439125061,
+      "xyxy": [
+        347.31903076171875,
+        253.41627502441406,
+        436.51116943359375,
+        471.7215270996094
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7452949285507202,
+      "xyxy": [
+        448.309326171875,
+        237.25497436523438,
+        510.3795166015625,
+        479.90423583984375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.586881160736084,
+      "xyxy": [
+        298.7194519042969,
+        250.8915252685547,
+        337.1712341308594,
+        369.27801513671875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "CLAHE+Bilateral",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3613135814666748,
+      "xyxy": [
+        415.66168212890625,
+        252.4119415283203,
+        443.2557678222656,
+        312.30181884765625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8633119463920593,
+      "xyxy": [
+        68.10223388671875,
+        247.88356018066406,
+        127.40448760986328,
+        389.19183349609375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7634792923927307,
+      "xyxy": [
+        490.54248046875,
+        244.4705810546875,
+        586.2645263671875,
+        493.4010314941406
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7572362422943115,
+      "xyxy": [
+        261.8977966308594,
+        243.84164428710938,
+        305.4036865234375,
+        367.86553955078125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7563945651054382,
+      "xyxy": [
+        215.09605407714844,
+        242.42495727539062,
+        263.11077880859375,
+        371.7757873535156
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7441324591636658,
+      "xyxy": [
+        448.44964599609375,
+        237.7178192138672,
+        511.850830078125,
+        481.938232421875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7208038568496704,
+      "xyxy": [
+        352.2798156738281,
+        255.7489471435547,
+        436.1633605957031,
+        474.14404296875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5651369094848633,
+      "xyxy": [
+        299.10772705078125,
+        251.51779174804688,
+        337.1280517578125,
+        369.4383544921875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "SSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.29115819931030273,
+      "xyxy": [
+        416.0072937011719,
+        253.14756774902344,
+        443.81488037109375,
+        314.6280517578125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8636808395385742,
+      "xyxy": [
+        67.96235656738281,
+        247.6831512451172,
+        127.48286437988281,
+        389.46917724609375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7611966729164124,
+      "xyxy": [
+        489.9854736328125,
+        244.45700073242188,
+        585.5775146484375,
+        493.49468994140625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7565800547599792,
+      "xyxy": [
+        262.0467529296875,
+        243.50299072265625,
+        305.35845947265625,
+        367.9153747558594
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7310580611228943,
+      "xyxy": [
+        448.52740478515625,
+        237.46961975097656,
+        511.960205078125,
+        481.52587890625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7223290205001831,
+      "xyxy": [
+        214.82498168945312,
+        242.37286376953125,
+        263.1023864746094,
+        371.724609375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7015337944030762,
+      "xyxy": [
+        353.32794189453125,
+        255.97329711914062,
+        436.0934143066406,
+        473.569580078125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5139567255973816,
+      "xyxy": [
+        299.63702392578125,
+        251.46405029296875,
+        336.8853759765625,
+        369.5254211425781
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.26744142174720764,
+      "xyxy": [
+        415.978271484375,
+        252.98318481445312,
+        443.82275390625,
+        314.96832275390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8613277673721313,
+      "xyxy": [
+        67.89987182617188,
+        247.6483154296875,
+        127.3948745727539,
+        389.5322570800781
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7643226981163025,
+      "xyxy": [
+        490.0345458984375,
+        244.68814086914062,
+        585.6212768554688,
+        492.91387939453125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7481639981269836,
+      "xyxy": [
+        261.95404052734375,
+        243.44375610351562,
+        305.478271484375,
+        368.06671142578125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7356013655662537,
+      "xyxy": [
+        214.84780883789062,
+        243.287841796875,
+        263.1250305175781,
+        371.80657958984375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7333869934082031,
+      "xyxy": [
+        448.4007568359375,
+        237.0684814453125,
+        511.9266357421875,
+        481.6907958984375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7314572930335999,
+      "xyxy": [
+        350.46044921875,
+        254.32077026367188,
+        435.8407287597656,
+        473.391357421875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5271488428115845,
+      "xyxy": [
+        299.82501220703125,
+        251.58860778808594,
+        337.1187438964844,
+        369.3055419921875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "MSRCR",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2541404664516449,
+      "xyxy": [
+        416.0804443359375,
+        253.18812561035156,
+        443.75079345703125,
+        314.8468017578125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8622381687164307,
+      "xyxy": [
+        68.52523040771484,
+        248.31866455078125,
+        127.27306365966797,
+        389.2132873535156
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8037300705909729,
+      "xyxy": [
+        262.5159912109375,
+        243.79920959472656,
+        305.9257507324219,
+        367.5689697265625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.756094753742218,
+      "xyxy": [
+        352.77716064453125,
+        253.8705596923828,
+        436.1236572265625,
+        475.97760009765625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7514961957931519,
+      "xyxy": [
+        489.7867126464844,
+        245.6678009033203,
+        582.0001831054688,
+        492.82757568359375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7362805008888245,
+      "xyxy": [
+        447.99664306640625,
+        238.84432983398438,
+        511.05523681640625,
+        480.0874328613281
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.725650429725647,
+      "xyxy": [
+        214.70401000976562,
+        242.75843811035156,
+        262.6014099121094,
+        372.6546630859375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.4103749096393585,
+      "xyxy": [
+        296.7924499511719,
+        250.41224670410156,
+        338.49041748046875,
+        368.67926025390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3142239451408386,
+      "xyxy": [
+        415.8717041015625,
+        253.09117126464844,
+        443.3367919921875,
+        313.3160705566406
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "LIME simpl.",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.27843406796455383,
+      "xyxy": [
+        415.5251770019531,
+        253.7128143310547,
+        444.0189514160156,
+        340.2918701171875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6795845627784729,
+      "xyxy": [
+        260.49542236328125,
+        244.51707458496094,
+        305.35406494140625,
+        360.77447509765625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6454976797103882,
+      "xyxy": [
+        487.8424072265625,
+        312.2425231933594,
+        567.4814453125,
+        485.04766845703125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5021548271179199,
+      "xyxy": [
+        450.1861267089844,
+        242.9501953125,
+        508.54669189453125,
+        473.9530334472656
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.45202773809432983,
+      "xyxy": [
+        68.39046478271484,
+        248.16590881347656,
+        129.29736328125,
+        388.79150390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.37056857347488403,
+      "xyxy": [
+        212.13487243652344,
+        245.13597106933594,
+        262.82086181640625,
+        369.9967041015625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.26084843277931213,
+      "xyxy": [
+        294.2340087890625,
+        259.8370666503906,
+        334.4680480957031,
+        354.2001647949219
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "A",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.25879913568496704,
+      "xyxy": [
+        803.2036743164062,
+        258.687744140625,
+        866.7936401367188,
+        380.3818359375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8307507634162903,
+      "xyxy": [
+        68.50359344482422,
+        247.30270385742188,
+        128.80307006835938,
+        390.1396179199219
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6900255680084229,
+      "xyxy": [
+        492.3335266113281,
+        247.32070922851562,
+        570.4224853515625,
+        493.72210693359375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6713465452194214,
+      "xyxy": [
+        451.40118408203125,
+        241.94503784179688,
+        509.04559326171875,
+        479.64520263671875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6101242303848267,
+      "xyxy": [
+        258.8152770996094,
+        243.31201171875,
+        305.1749267578125,
+        362.14508056640625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.37444180250167847,
+      "xyxy": [
+        287.843994140625,
+        252.9228057861328,
+        338.28021240234375,
+        365.16094970703125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8468210101127625,
+      "xyxy": [
+        68.68194580078125,
+        246.763916015625,
+        130.3184051513672,
+        390.5390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6893711090087891,
+      "xyxy": [
+        490.4316101074219,
+        246.16708374023438,
+        569.4774169921875,
+        479.80316162109375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6434158682823181,
+      "xyxy": [
+        257.5054016113281,
+        246.35174560546875,
+        305.5008239746094,
+        360.38104248046875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6111695170402527,
+      "xyxy": [
+        453.16387939453125,
+        251.014892578125,
+        508.4718017578125,
+        473.635498046875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2956870198249817,
+      "xyxy": [
+        257.804931640625,
+        248.156982421875,
+        290.59210205078125,
+        358.85882568359375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.28430405259132385,
+      "xyxy": [
+        349.0007019042969,
+        268.2723693847656,
+        435.68499755859375,
+        465.9898681640625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "C",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.2670721113681793,
+      "xyxy": [
+        417.662109375,
+        252.4507598876953,
+        443.60430908203125,
+        313.146484375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "D",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8675227761268616,
+      "xyxy": [
+        68.52485656738281,
+        247.3092041015625,
+        128.76504516601562,
+        391.2615966796875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "D",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.685458779335022,
+      "xyxy": [
+        453.8215026855469,
+        242.49014282226562,
+        511.40606689453125,
+        479.9403991699219
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "D",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6522400379180908,
+      "xyxy": [
+        493.93927001953125,
+        247.49566650390625,
+        571.4848022460938,
+        489.9097595214844
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "D",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5778008699417114,
+      "xyxy": [
+        258.75555419921875,
+        244.32913208007812,
+        305.07562255859375,
+        361.92816162109375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8383479118347168,
+      "xyxy": [
+        68.56109619140625,
+        247.40318298339844,
+        128.67494201660156,
+        390.6759033203125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7287537455558777,
+      "xyxy": [
+        491.1719055175781,
+        244.4261474609375,
+        577.5181884765625,
+        493.1686706542969
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6954842209815979,
+      "xyxy": [
+        450.63671875,
+        240.0435333251953,
+        508.91650390625,
+        479.305419921875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6801817417144775,
+      "xyxy": [
+        260.41107177734375,
+        242.9781494140625,
+        305.5203857421875,
+        364.14044189453125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6575778126716614,
+      "xyxy": [
+        351.0088806152344,
+        255.6573486328125,
+        436.6789855957031,
+        468.965576171875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5883813500404358,
+      "xyxy": [
+        216.46595764160156,
+        244.20799255371094,
+        261.5919189453125,
+        371.48681640625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+ColorCorrection",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.29574310779571533,
+      "xyxy": [
+        291.490234375,
+        252.2867431640625,
+        335.19537353515625,
+        365.8697509765625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8509710431098938,
+      "xyxy": [
+        68.50079345703125,
+        247.67431640625,
+        128.163330078125,
+        390.652587890625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7355434894561768,
+      "xyxy": [
+        489.88641357421875,
+        244.05511474609375,
+        581.9630126953125,
+        493.1853332519531
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.728329598903656,
+      "xyxy": [
+        260.5870056152344,
+        244.40863037109375,
+        305.2889099121094,
+        365.485107421875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6765488386154175,
+      "xyxy": [
+        449.753173828125,
+        239.82847595214844,
+        509.0950927734375,
+        477.9203796386719
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.6748917698860168,
+      "xyxy": [
+        352.6095886230469,
+        255.97210693359375,
+        436.6940002441406,
+        469.7082824707031
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+OriginalChroma",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.664614737033844,
+      "xyxy": [
+        215.72122192382812,
+        244.04177856445312,
+        262.42840576171875,
+        371.9872741699219
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8658791780471802,
+      "xyxy": [
+        68.33789825439453,
+        247.78701782226562,
+        127.90017700195312,
+        389.45599365234375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8005350232124329,
+      "xyxy": [
+        215.26556396484375,
+        244.588623046875,
+        263.08978271484375,
+        372.4796447753906
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8002550005912781,
+      "xyxy": [
+        261.9820556640625,
+        243.26449584960938,
+        305.4837646484375,
+        366.79833984375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7836504578590393,
+      "xyxy": [
+        491.587890625,
+        244.83192443847656,
+        588.288818359375,
+        493.2962646484375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7622334957122803,
+      "xyxy": [
+        448.1814880371094,
+        237.70111083984375,
+        511.7080993652344,
+        480.35504150390625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7405610680580139,
+      "xyxy": [
+        350.97406005859375,
+        254.48162841796875,
+        436.47723388671875,
+        472.4989013671875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.556541383266449,
+      "xyxy": [
+        299.08697509765625,
+        250.65426635742188,
+        336.6998291015625,
+        369.4410095214844
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+RGBGain",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.32356467843055725,
+      "xyxy": [
+        415.80474853515625,
+        252.48184204101562,
+        443.4190673828125,
+        312.24896240234375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8652032017707825,
+      "xyxy": [
+        68.22616577148438,
+        247.8182373046875,
+        127.97367858886719,
+        389.51348876953125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8008639216423035,
+      "xyxy": [
+        262.02679443359375,
+        243.536865234375,
+        305.30889892578125,
+        365.93353271484375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7985583543777466,
+      "xyxy": [
+        215.14349365234375,
+        244.4970245361328,
+        263.08624267578125,
+        372.6549072265625
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7829384803771973,
+      "xyxy": [
+        491.4710998535156,
+        244.86154174804688,
+        588.2517700195312,
+        493.18927001953125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7579895853996277,
+      "xyxy": [
+        448.19097900390625,
+        237.79421997070312,
+        511.73101806640625,
+        480.30908203125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7473931312561035,
+      "xyxy": [
+        351.66796875,
+        254.8191375732422,
+        436.4980773925781,
+        472.3774108886719
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5525479912757874,
+      "xyxy": [
+        299.2151184082031,
+        250.7032470703125,
+        336.57269287109375,
+        369.3621826171875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusion",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.33228257298469543,
+      "xyxy": [
+        415.7783203125,
+        252.24948120117188,
+        443.31170654296875,
+        312.1575622558594
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8644590973854065,
+      "xyxy": [
+        68.24984741210938,
+        247.76710510253906,
+        127.89205932617188,
+        389.4344787597656
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8005699515342712,
+      "xyxy": [
+        215.1522674560547,
+        244.6578826904297,
+        263.087890625,
+        372.62200927734375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.8002213835716248,
+      "xyxy": [
+        262.0191650390625,
+        243.57989501953125,
+        305.32720947265625,
+        365.9568786621094
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7804283499717712,
+      "xyxy": [
+        491.3360595703125,
+        244.7530975341797,
+        588.2587280273438,
+        493.02874755859375
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7535775303840637,
+      "xyxy": [
+        448.141845703125,
+        237.81431579589844,
+        511.6255187988281,
+        480.28143310546875
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.7457553148269653,
+      "xyxy": [
+        351.3868408203125,
+        254.61932373046875,
+        436.44879150390625,
+        472.36309814453125
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.5639516711235046,
+      "xyxy": [
+        299.0402526855469,
+        250.67047119140625,
+        336.6219177246094,
+        369.2773132324219
+      ]
+    },
+    {
+      "image": "03_pedestrians",
+      "method": "B+LABFusionDenoise",
+      "class_id": 0,
+      "label": "person",
+      "confidence": 0.3405904471874237,
+      "xyxy": [
+        415.89984130859375,
+        252.2901611328125,
+        443.27264404296875,
+        312.1005859375
+      ]
+    }
+  ]
+}

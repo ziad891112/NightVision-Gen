@@ -1,0 +1,710 @@
+{
+  "signature": "8756c29d864424e24d06ce87d6d415bd7f4583a580d00b2345d1395c21bd227a",
+  "source_sha256": "95836316dba6e1d1e96710d6d71a502c26ba0da1ba91d50ac0cc2cda02fee629",
+  "rows": [
+    {
+      "image": "02_parking",
+      "method": "Low",
+      "seed": 3900043,
+      "restore_seconds": 0.0,
+      "detect_seconds": 0.026543100000708364,
+      "detection_count": 1,
+      "mean_luminance": 0.1911296248435974,
+      "dark_pixels": 0.06383680555555556,
+      "saturation": 0.0064988425925925925,
+      "luminance_std": 0.1490248739719391,
+      "origin": "reused"
+    },
+    {
+      "image": "02_parking",
+      "method": "Gamma",
+      "seed": 3900043,
+      "restore_seconds": 0.0106140999996569,
+      "detect_seconds": 0.023623599990969524,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.4103653132915497,
+      "dark_pixels": 0.0004094328703703704,
+      "saturation": 0.007255497685185185,
+      "luminance_std": 0.14939773082733154
+    },
+    {
+      "image": "02_parking",
+      "method": "CLAHE",
+      "seed": 3900043,
+      "restore_seconds": 0.006835000007413328,
+      "detect_seconds": 0.008100799983367324,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.24825996160507202,
+      "dark_pixels": 0.013004918981481482,
+      "saturation": 0.009244791666666667,
+      "luminance_std": 0.1726197749376297
+    },
+    {
+      "image": "02_parking",
+      "method": "HE",
+      "seed": 3900043,
+      "restore_seconds": 0.005440300010377541,
+      "detect_seconds": 0.007922499993583187,
+      "detection_count": 3,
+      "origin": "new",
+      "mean_luminance": 0.48763537406921387,
+      "dark_pixels": 0.029058159722222223,
+      "saturation": 0.06757523148148148,
+      "luminance_std": 0.28040769696235657
+    },
+    {
+      "image": "02_parking",
+      "method": "Bilateral",
+      "seed": 3900043,
+      "restore_seconds": 0.005535600008442998,
+      "detect_seconds": 0.00800209998851642,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.1910443753004074,
+      "dark_pixels": 0.05037471064814815,
+      "saturation": 0.006880787037037037,
+      "luminance_std": 0.14847373962402344
+    },
+    {
+      "image": "02_parking",
+      "method": "NLM",
+      "seed": 3900043,
+      "restore_seconds": 1.0524253000039607,
+      "detect_seconds": 0.008233700005803257,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.18895186483860016,
+      "dark_pixels": 0.0577271412037037,
+      "saturation": 0.0064670138888888885,
+      "luminance_std": 0.1479819416999817
+    },
+    {
+      "image": "02_parking",
+      "method": "Gamma+CLAHE",
+      "seed": 3900043,
+      "restore_seconds": 0.017764500007615425,
+      "detect_seconds": 0.00887779999175109,
+      "detection_count": 1,
+      "mean_luminance": 0.41607168316841125,
+      "dark_pixels": 0.0009924768518518518,
+      "saturation": 0.009194155092592592,
+      "luminance_std": 0.1606939435005188,
+      "origin": "reused"
+    },
+    {
+      "image": "02_parking",
+      "method": "Gamma+NLM",
+      "seed": 3900043,
+      "restore_seconds": 1.06280169999809,
+      "detect_seconds": 0.017721100011840463,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.4085659086704254,
+      "dark_pixels": 0.00041087962962962964,
+      "saturation": 0.003890335648148148,
+      "luminance_std": 0.1470722258090973
+    },
+    {
+      "image": "02_parking",
+      "method": "CLAHE+NLM",
+      "seed": 3900043,
+      "restore_seconds": 1.0939796999737155,
+      "detect_seconds": 0.02280060001066886,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.24610690772533417,
+      "dark_pixels": 0.011184895833333333,
+      "saturation": 0.007582465277777777,
+      "luminance_std": 0.17108912765979767
+    },
+    {
+      "image": "02_parking",
+      "method": "Gamma+Bilateral",
+      "seed": 3900043,
+      "restore_seconds": 0.017218399996636435,
+      "detect_seconds": 0.023258799978066236,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.4104129672050476,
+      "dark_pixels": 0.00021412037037037038,
+      "saturation": 0.007426215277777778,
+      "luminance_std": 0.14848850667476654
+    },
+    {
+      "image": "02_parking",
+      "method": "CLAHE+Bilateral",
+      "seed": 3900043,
+      "restore_seconds": 0.012365000002318993,
+      "detect_seconds": 0.02302849999978207,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.2481592297554016,
+      "dark_pixels": 0.007900752314814815,
+      "saturation": 0.009204282407407408,
+      "luminance_std": 0.17173528671264648
+    },
+    {
+      "image": "02_parking",
+      "method": "SSR",
+      "seed": 3900043,
+      "restore_seconds": 0.18115540000144392,
+      "detect_seconds": 0.026284499996108934,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.6028760075569153,
+      "dark_pixels": 0.013628472222222222,
+      "saturation": 0.01638744212962963,
+      "luminance_std": 0.15563581883907318
+    },
+    {
+      "image": "02_parking",
+      "method": "MSR",
+      "seed": 3900043,
+      "restore_seconds": 0.5446025000128429,
+      "detect_seconds": 0.022843799990369007,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.5907301902770996,
+      "dark_pixels": 0.012978877314814815,
+      "saturation": 0.015574363425925926,
+      "luminance_std": 0.15271906554698944
+    },
+    {
+      "image": "02_parking",
+      "method": "MSRCR",
+      "seed": 3900043,
+      "restore_seconds": 0.5512853000254836,
+      "detect_seconds": 0.025701100006699562,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.5829095840454102,
+      "dark_pixels": 0.014246238425925926,
+      "saturation": 0.015868055555555555,
+      "luminance_std": 0.15410277247428894
+    },
+    {
+      "image": "02_parking",
+      "method": "LIME simpl.",
+      "seed": 3900043,
+      "restore_seconds": 0.3511095000139903,
+      "detect_seconds": 0.025211500003933907,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.6100199818611145,
+      "dark_pixels": 0.00043836805555555556,
+      "saturation": 0.02191116898148148,
+      "luminance_std": 0.1385621279478073
+    },
+    {
+      "image": "02_parking",
+      "method": "A",
+      "seed": 3900043,
+      "restore_seconds": 6.5540975999902,
+      "detect_seconds": 0.009149399993475527,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.4327245056629181,
+      "dark_pixels": 0.007962962962962963,
+      "saturation": 0.009280960648148148,
+      "luminance_std": 0.2079857587814331
+    },
+    {
+      "image": "02_parking",
+      "method": "B",
+      "seed": 3900043,
+      "restore_seconds": 6.649095599990687,
+      "detect_seconds": 0.010474200011231005,
+      "detection_count": 5,
+      "mean_luminance": 0.39210984110832214,
+      "dark_pixels": 0.0010315393518518518,
+      "saturation": 0.005410879629629629,
+      "luminance_std": 0.15255030989646912,
+      "origin": "reused"
+    },
+    {
+      "image": "02_parking",
+      "method": "C",
+      "seed": 3900043,
+      "restore_seconds": 6.386437200009823,
+      "detect_seconds": 0.008851399994455278,
+      "detection_count": 0,
+      "origin": "new",
+      "mean_luminance": 0.4444934129714966,
+      "dark_pixels": 0.0011574074074074073,
+      "saturation": 0.010221354166666667,
+      "luminance_std": 0.18465647101402283
+    },
+    {
+      "image": "02_parking",
+      "method": "D",
+      "seed": 3900043,
+      "restore_seconds": 6.567634800012456,
+      "detect_seconds": 0.009740700013935566,
+      "detection_count": 5,
+      "origin": "new",
+      "mean_luminance": 0.3632557988166809,
+      "dark_pixels": 0.003331886574074074,
+      "saturation": 0.009874131944444444,
+      "luminance_std": 0.16963142156600952
+    },
+    {
+      "image": "02_parking",
+      "method": "B+ColorCorrection",
+      "seed": 3900043,
+      "restore_seconds": 6.703768500010483,
+      "detect_seconds": 0.009597600001143292,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.4034735858440399,
+      "dark_pixels": 0.0007335069444444444,
+      "saturation": 0.0014887152777777778,
+      "luminance_std": 0.14817751944065094
+    },
+    {
+      "image": "02_parking",
+      "method": "B+OriginalChroma",
+      "seed": 3900043,
+      "restore_seconds": 6.68941900000209,
+      "detect_seconds": 0.009772899997187778,
+      "detection_count": 2,
+      "mean_luminance": 0.4046793282032013,
+      "dark_pixels": 0.0005787037037037037,
+      "saturation": 0.004480613425925926,
+      "luminance_std": 0.14748623967170715,
+      "origin": "reused"
+    },
+    {
+      "image": "02_parking",
+      "method": "B+RGBGain",
+      "seed": 3900043,
+      "restore_seconds": 6.726849200000288,
+      "detect_seconds": 0.009042899997439235,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.40437155961990356,
+      "dark_pixels": 0.0010083912037037036,
+      "saturation": 0.001345486111111111,
+      "luminance_std": 0.14703333377838135
+    },
+    {
+      "image": "02_parking",
+      "method": "B+LABFusion",
+      "seed": 3900043,
+      "restore_seconds": 6.70947149998392,
+      "detect_seconds": 0.008489100000588223,
+      "detection_count": 1,
+      "origin": "new",
+      "mean_luminance": 0.41069209575653076,
+      "dark_pixels": 0.0009432870370370371,
+      "saturation": 0.0018373842592592593,
+      "luminance_std": 0.14618998765945435
+    },
+    {
+      "image": "02_parking",
+      "method": "B+LABFusionDenoise",
+      "seed": 3900043,
+      "restore_seconds": 6.720316999999341,
+      "detect_seconds": 0.009444299997994676,
+      "detection_count": 1,
+      "mean_luminance": 0.4107185900211334,
+      "dark_pixels": 0.0008608217592592593,
+      "saturation": 0.0023625578703703703,
+      "luminance_std": 0.14613674581050873,
+      "origin": "reused"
+    }
+  ],
+  "predictions": [
+    {
+      "image": "02_parking",
+      "method": "Low",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7742771506309509,
+      "xyxy": [
+        469.7709045410156,
+        360.77972412109375,
+        641.8629150390625,
+        427.235107421875
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7647072076797485,
+      "xyxy": [
+        469.1905517578125,
+        360.7807312011719,
+        642.6240234375,
+        426.7489013671875
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7828434705734253,
+      "xyxy": [
+        470.3947448730469,
+        361.2420654296875,
+        641.1409912109375,
+        427.205078125
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.30451247096061707,
+      "xyxy": [
+        401.12664794921875,
+        363.2474060058594,
+        484.8466796875,
+        432.34954833984375
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "HE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2663542926311493,
+      "xyxy": [
+        182.2830810546875,
+        370.945068359375,
+        452.63427734375,
+        461.44329833984375
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7469834685325623,
+      "xyxy": [
+        469.4014892578125,
+        360.6426696777344,
+        643.2928466796875,
+        426.992431640625
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8095219731330872,
+      "xyxy": [
+        469.7483825683594,
+        360.6003112792969,
+        641.7489013671875,
+        427.10833740234375
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "Gamma+CLAHE",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3877433240413666,
+      "xyxy": [
+        471.8238830566406,
+        360.91448974609375,
+        645.0548095703125,
+        426.85028076171875
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "Gamma+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.6321801543235779,
+      "xyxy": [
+        469.2420959472656,
+        360.70611572265625,
+        642.9046630859375,
+        427.2230224609375
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "CLAHE+NLM",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.8097019195556641,
+      "xyxy": [
+        468.8453063964844,
+        360.7779541015625,
+        642.521728515625,
+        426.89312744140625
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "Gamma+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3656061887741089,
+      "xyxy": [
+        467.99658203125,
+        360.7061462402344,
+        646.3170166015625,
+        426.69708251953125
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "CLAHE+Bilateral",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.7696219086647034,
+      "xyxy": [
+        469.51556396484375,
+        360.7200622558594,
+        643.6470947265625,
+        426.5781555175781
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "SSR",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.35701873898506165,
+      "xyxy": [
+        473.3537292480469,
+        361.18817138671875,
+        640.5013427734375,
+        429.61669921875
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "LIME simpl.",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3718462884426117,
+      "xyxy": [
+        0.33078575134277344,
+        395.5916748046875,
+        52.252933502197266,
+        423.4648132324219
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.43032971024513245,
+      "xyxy": [
+        472.3807067871094,
+        360.009521484375,
+        654.8800048828125,
+        428.061767578125
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.39103004336357117,
+      "xyxy": [
+        292.1201477050781,
+        384.13970947265625,
+        445.44305419921875,
+        462.148681640625
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3526986837387085,
+      "xyxy": [
+        470.0605773925781,
+        360.8251647949219,
+        587.2326049804688,
+        426.31292724609375
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3268674910068512,
+      "xyxy": [
+        392.095458984375,
+        359.60028076171875,
+        484.62872314453125,
+        450.3807678222656
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2729133665561676,
+      "xyxy": [
+        272.8104248046875,
+        354.2287902832031,
+        445.8236083984375,
+        460.7601013183594
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5776121616363525,
+      "xyxy": [
+        475.6900634765625,
+        359.56744384765625,
+        642.4971313476562,
+        427.8333740234375
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.32179105281829834,
+      "xyxy": [
+        396.75006103515625,
+        361.3122253417969,
+        481.81561279296875,
+        401.386962890625
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.2985679805278778,
+      "xyxy": [
+        266.76629638671875,
+        356.4045715332031,
+        450.24609375,
+        464.94085693359375
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.26222220063209534,
+      "xyxy": [
+        476.3314208984375,
+        360.5971374511719,
+        576.3031005859375,
+        425.5458984375
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "D",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.25049805641174316,
+      "xyxy": [
+        2.363811492919922,
+        362.57196044921875,
+        93.56097412109375,
+        425.2012023925781
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B+ColorCorrection",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.42518213391304016,
+      "xyxy": [
+        292.6560974121094,
+        391.965576171875,
+        443.3771667480469,
+        462.773681640625
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.5194337368011475,
+      "xyxy": [
+        292.54437255859375,
+        389.7893371582031,
+        443.8792419433594,
+        462.4829406738281
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B+OriginalChroma",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3472292125225067,
+      "xyxy": [
+        466.0871887207031,
+        359.90966796875,
+        650.4102783203125,
+        427.5083312988281
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B+RGBGain",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3116852045059204,
+      "xyxy": [
+        471.41729736328125,
+        360.8074035644531,
+        644.6571044921875,
+        426.8331298828125
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B+LABFusion",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.3177329897880554,
+      "xyxy": [
+        471.50811767578125,
+        360.7248229980469,
+        644.9053955078125,
+        426.8542785644531
+      ]
+    },
+    {
+      "image": "02_parking",
+      "method": "B+LABFusionDenoise",
+      "class_id": 2,
+      "label": "car",
+      "confidence": 0.34212857484817505,
+      "xyxy": [
+        471.4955749511719,
+        360.72784423828125,
+        644.7615966796875,
+        426.9396057128906
+      ]
+    }
+  ]
+}
