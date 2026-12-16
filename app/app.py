@@ -3,182 +3,196 @@ import hashlib, io, json, time
 import numpy as np
 from PIL import Image, ImageOps
 import streamlit as st
-from inference import ROOT, MODELS, CLASSICAL, checkpoint_path, illumination, gamma_clahe, load_model, restore_full
-from detection import detect_pair
+import torch
+from inference import ROOT, MODELS, CLASSICAL, checkpoint_path, load_model, restore_full
+from detection import detect_pair, weights_path
+from classical import CLASSIC_FUNCS
 from color import B_MODEL, ORIGINAL, NATURAL, CORRECT, RGB, LAB, POST_METHODS, postprocess
 
-st.set_page_config(page_title='NightVision Gen',page_icon='🌙',layout='wide')
+st.set_page_config(page_title="NightVision Gen",page_icon="🌙",layout="wide",initial_sidebar_state="collapsed")
 st.markdown('<style>'+Path(__file__).with_name('styles.css').read_text(encoding='utf-8')+'</style>',unsafe_allow_html=True)
-st.markdown('''<div class="nvg-hero"><div class="eyebrow">VISION ARTIFICIELLE · IA GÉNÉRATIVE</div><h1>NightVision <span>Gen</span></h1><p>Révélez les détails cachés dans l’obscurité.</p><div class="nvg-tags">Restauration d’images &nbsp; / &nbsp; Diffusion + Retinex &nbsp; / &nbsp; Détection d’objets</div></div>''',unsafe_allow_html=True)
-
+st.markdown('<div class="nvg-hero"><h1>NightVision <span>Gen</span></h1><p>Redonnez vie à vos images nocturnes.</p></div>',unsafe_allow_html=True)
+CLASSIC_METHODS={CLASSICAL:CLASSIC_FUNCS['Gamma+CLAHE'],**{k:v for k,v in CLASSIC_FUNCS.items() if k!='Gamma+CLAHE'}}
+MAIN={CLASSICAL:'Rapide',ORIGINAL:'Équilibré',NATURAL:'Naturel'}
+DESCRIPTIONS={CLASSICAL:'Éclairage et contraste',ORIGINAL:'Couleurs plus fidèles',NATURAL:'Éclairage et préservation des détails'}
 available=[k for k in MODELS if checkpoint_path(k).is_file()]
+opts=[CLASSICAL]+([ORIGINAL,NATURAL] if B_MODEL in available else [])
+all_opts=list(CLASSIC_METHODS)+available+([ORIGINAL,NATURAL,CORRECT,RGB,LAB] if B_MODEL in available else [])
 archives={}
 for label,(run,arch,ch,folder) in MODELS.items():
     d=ROOT/'results'/folder/run
     try:
         report=json.loads((d/'evaluation_protocol.json').read_text(encoding='utf-8'))
-        if report.get('split')=='val' and report.get('run_id')==run:
-            archives[label]=(d,report)
+        if report.get('split')=='val' and report.get('run_id')==run: archives[label]=(d,report)
     except (OSError,ValueError): pass
 
 def status(label):
-    if label==CLASSICAL: return 'Traitement classique, sans IA'
-    if label in POST_METHODS: return 'Post-traitement du modèle B · résultats exploratoires sur la validation uniquement' 
-    if label in archives:
-        d,r=archives[label]
-        return f"Entraînement : {r.get('steps_completed','?'):,} steps · checkpoint sélectionné : {r.get('best_step','?'):,}" if isinstance(r.get('steps_completed'),int) and isinstance(r.get('best_step'),int) else 'Évaluation de validation disponible'
-    return 'Checkpoint présent, entraînement complet non confirmé'
+    if label in archives: return f"Checkpoint sélectionné : {archives[label][1].get('best_step','?')}"
+    return 'Résultat expérimental enregistré'
 
-with st.sidebar:
-    st.subheader('Options avancées')
-    safe=st.checkbox('Calcul scientifique en cours — mode protégé',value=True,help='Laisse activé pendant ExDark ou un entraînement. Seul Gamma + CLAHE est autorisé pour une nouvelle restauration.')
-    if safe: st.caption('Mode protégé : galerie et Gamma + CLAHE disponibles. Aucun DDPM ni YOLO lancé par cette interface.')
-    advanced=st.checkbox('Afficher toutes les méthodes',value=False,help='Modèles A à D et variantes exploratoires.')
-    device=st.radio('Calcul DDPM',['CPU','CUDA (GPU)'],index=0,disabled=safe)
-    max_side=st.select_slider('Dimension maximale',options=[256,384,512,768,1024],value=512)
-    seed=st.number_input('Graine',min_value=0,max_value=2147483647,value=42,step=1)
-    conf=st.slider('Confiance YOLO',0.05,0.95,0.25,0.05)
-    st.caption('DDIM : 50 pas selon la configuration du checkpoint. YOLO : CPU, poids COCO gelés.')
-    st.divider(); st.caption('EMSI Marrakech · IA générative visuelle')
-    st.caption('Ziad Ouizid · Nada El Ayadi · Oussama Lafouyri · Zakaria Ouahdani')
-
-restore_tab,detect_tab,science_tab=st.tabs(['01  Restaurer','02  Détecter les objets','03  Résultats scientifiques'])
-
-def compare(before,after,key):
+def show_result(r,prefix):
+    if r is None: return
+    before,after=r['original'],r['restored']
     left,right=st.columns(2)
-    left.image(before,caption='AVANT · Image sombre',use_container_width=True)
-    right.image(after,caption='APRÈS · Image restaurée',use_container_width=True)
+    left.image(before,caption='Avant',use_container_width=True)
+    right.image(after,caption='Après',use_container_width=True)
     with st.expander('Comparer avec un curseur'):
-        p=st.slider('Part de l’image originale (%)',0,100,50,key=key)
-        w=before.shape[1]; x=round(w*p/100)
-        mixed=after.copy(); mixed[:,:x]=before[:,:x]
-        if 0<x<w: mixed[:,max(0,x-1):min(w,x+1)]=[255,255,255]
-        st.image(mixed,caption='Original à gauche · Restauration à droite',use_container_width=True)
+        percent=st.slider('Part de l’original (%)',0,100,50,key=prefix+'_slider')
+        x=round(before.shape[1]*percent/100); mixed=after.copy(); mixed[:,:x]=before[:,:x]
+        if 0<x<before.shape[1]: mixed[:,max(0,x-1):min(before.shape[1],x+1)]=255
+        st.image(mixed,use_container_width=True)
+    st.caption(f"{MAIN.get(r['method'],r['method'])} · {r['elapsed']:.2f} s")
+    b=io.BytesIO(); Image.fromarray(after).save(b,format='PNG')
+    st.download_button('Télécharger l’image',b.getvalue(),file_name='nightvision_restored.png',mime='image/png',key=prefix+'_download',use_container_width=True)
 
+def run_restore(im,method,digest):
+    prog=st.progress(0.,text='Amélioration en cours…'); t=time.perf_counter()
+    try:
+        if method in CLASSIC_METHODS: restored=CLASSIC_METHODS[method](im); prog.progress(1.)
+        else:
+            target=torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+            base=B_MODEL if method in POST_METHODS else method
+            model,cfg,info=load_model(base,target)
+            try: restored=restore_full(model,im,cfg,seed=42,progress=lambda v:prog.progress(v,text='Amélioration en cours…'))
+            finally:
+                del model
+                if target.type=='cuda': torch.cuda.empty_cache()
+            if method in POST_METHODS: restored=postprocess(method,im,restored)
+        r=dict(digest=digest,original=im,restored=restored,method=method,elapsed=time.perf_counter()-t,detection=None)
+        st.session_state['result']=r
+        return r
+    except Exception as exc:
+        st.error(f'La restauration a échoué : {exc}'); return None
+    finally: prog.empty()
+
+restore_tab,detect_tab,science_tab,about_tab=st.tabs(['Restauration','Détection','Comparaison','À propos'])
 with restore_tab:
-    st.subheader('Améliorer une image')
-    if safe: st.info('Mode protégé : test classique sur CPU. Désactive le mode protégé après la fin du calcul scientifique pour essayer les DDPM.')
-    uploaded=st.file_uploader('1. Choisir une image sombre',type=['png','jpg','jpeg','webp'])
-    opts=[CLASSICAL]
-    if not safe:
-        if B_MODEL in available: opts += [ORIGINAL,NATURAL]
-        if advanced:
-            opts += available
-            if B_MODEL in available: opts += [CORRECT,RGB,LAB]
-    method=st.selectbox('2. Choisir la méthode',opts,index=0,key='method_safe' if safe else ('method_advanced' if advanced else 'method_live'),format_func=lambda x: 'Rapide — Gamma + CLAHE' if x==CLASSICAL else x)
-    base_method=B_MODEL if method in POST_METHODS else method
-    st.caption(status(method))
-    im=None; key=None
+    st.subheader('Améliorer une photo')
+    uploaded=st.file_uploader('Importer votre image',type=['png','jpg','jpeg','webp'])
+    im=None; digest=None
     if uploaded:
         try:
-            raw=uploaded.getvalue()
+            raw=uploaded.getvalue(); digest=hashlib.sha256(raw).hexdigest()
+            if len(raw)>15*1024*1024: raise ValueError('Image limitée à 15 Mio.')
             with Image.open(io.BytesIO(raw)) as src:
-                if src.width*src.height>24_000_000: raise ValueError('Limite : 24 mégapixels.')
-                src=ImageOps.exif_transpose(src).convert('RGB'); original_size=src.size
-                src.thumbnail((max_side,max_side),Image.Resampling.LANCZOS); im=np.array(src)
-            stamp=checkpoint_path(base_method).stat().st_mtime_ns if method!=CLASSICAL else None
-            key=(hashlib.sha256(raw).hexdigest(),method,device,int(seed),max_side,stamp)
-            st.caption(f'Résolution de traitement : {im.shape[1]} × {im.shape[0]} px (original : {original_size[0]} × {original_size[1]} px)')
-        except Exception as exc: st.error(f'Image ou checkpoint inaccessible : {exc}'); im=None
-    if st.button('3. Améliorer mon image',type='primary',use_container_width=True,disabled=im is None):
-        st.session_state.pop('result',None)
-        try:
-            info=None; t=time.perf_counter(); prog=st.progress(0.,text='Restauration en cours…')
-            if method==CLASSICAL: restored=gamma_clahe(im); prog.progress(1.)
-            else:
-                import torch
-                target=torch.device('cuda' if device.startswith('CUDA') else 'cpu')
-                if target.type=='cuda' and not torch.cuda.is_available(): raise RuntimeError('CUDA indisponible.')
-                model,cfg,info=load_model(base_method,target)
-                try: restored=restore_full(model,im,cfg,seed=int(seed),progress=lambda p:prog.progress(p,text='Restauration DDIM…'))
-                finally:
-                    del model
-                    if target.type=='cuda': torch.cuda.empty_cache()
-            if method in POST_METHODS: restored=postprocess(method,im,restored)
-            prog.empty(); st.session_state.result=dict(key=key,original=im,restored=restored,elapsed=time.perf_counter()-t,info=info,method=method,detection=None)
-        except Exception as exc: st.error(f'Restauration impossible : {exc}')
+                if src.width*src.height>24_000_000: raise ValueError('Image limitée à 24 mégapixels.')
+                src=ImageOps.exif_transpose(src).convert('RGB'); src.thumbnail((512,512),Image.Resampling.LANCZOS); im=np.array(src)
+        except Exception as exc: st.error(str(exc)); digest=None
     r=st.session_state.get('result')
-    active=r if r and key is not None and r['key']==key else None
-    if active:
-        st.divider(); compare(active['original'],active['restored'],'compare_live')
-        c1,c2=st.columns(2); c1.metric('Temps de restauration',f"{active['elapsed']:.2f} s"); c2.metric('Méthode',active['method'])
-        buf=io.BytesIO(); Image.fromarray(active['restored']).save(buf,format='PNG')
-        st.download_button('Télécharger mon image',buf.getvalue(),file_name='nightvision_restored.png',mime='image/png',use_container_width=True)
-        if active['info']: st.caption(f"Checkpoint : {active['info']['run']} · step {active['info']['step']:,}")
-        with st.expander('Comprendre la restauration : carte Retinex'):
-            st.image(illumination(active['original']),caption='Estimation de l’illumination (max RGB lissé)',clamp=True,use_container_width=True)
-            st.caption('Cette carte conditionne B, C et D ; elle ne conditionne pas A ni Gamma + CLAHE.')
-        st.caption('Pour analyser les objets visibles, ouvre l’onglet 02.')
-    elif im is not None:
-        st.image(im,caption='Image importée',width=360)
-    else:
-        st.markdown('#### Découvrez le résultat sans lancer de calcul')
-        fusion=ROOT/'results'/'color_fusion_validation'/'comparison_1.png'
-        if fusion.is_file(): st.image(str(fusion),caption='Comparaison des huit méthodes · validation LOL-v2 · sans nouveau calcul',use_container_width=True)
-        demo=next(((l,d) for l,(d,rep) in archives.items() if l.startswith('B —') and (d/'comparison_visual_1.png').is_file()),None)
-        if demo and not fusion.is_file():
-            st.image(str(demo[1]/'comparison_visual_1.png'),caption='Exemple expérimental B · validation LOL-v2 · archive enregistrée',use_container_width=True)
-        elif not fusion.is_file(): st.caption('Les exemples apparaîtront automatiquement lorsque les archives de validation seront présentes.')
-
+    if r is not None and r['digest']!=digest: st.session_state.pop('result',None); r=None
+    method=st.radio('Mode de restauration',opts,format_func=lambda x: MAIN[x]+' — '+DESCRIPTIONS[x],horizontal=True)
+    if st.button('Améliorer mon image',type='primary',disabled=im is None,use_container_width=True):
+        r=run_restore(im,method,digest)
+    if r is not None: show_result(r,'main')
+    elif im is not None: st.image(im,caption='Votre photo',width=360)
+    else: st.caption('Importez une photo pour commencer. Le traitement reste local sur votre ordinateur.')
 with detect_tab:
-    st.subheader('Voir ce que le détecteur reconnaît')
-    st.caption('Même YOLO COCO, mêmes paramètres, sur l’original et sur sa restauration.')
-    if not active: st.info('Restaure d’abord une image dans l’onglet 01.')
+    st.subheader('Objets visibles avant et après')
+    r=st.session_state.get('result')
+    if r is None: st.info('Améliorez d’abord une photo dans Restauration.')
     else:
-        if safe: st.info('Désactive le mode protégé après la fin du calcul pour lancer YOLO.')
-        if st.button('Détecter les objets avant / après',type='primary',use_container_width=True,disabled=safe):
+        if st.button('Détecter les objets',type='primary',use_container_width=True):
             try:
-                with st.spinner('Détection YOLO sur CPU…'):
-                    active['detection']=(float(conf),detect_pair(active['original'],active['restored'],conf))
-            except Exception as exc: st.error(f'Détection indisponible : {exc}')
-        if active.get('detection') and active['detection'][0]==float(conf):
-            cols=st.columns(2)
-            for col,(annotated,rows),label in zip(cols,active['detection'][1],['Avant','Après']):
-                col.metric('Objets détectés — '+label,len(rows)); col.image(annotated,use_container_width=True)
+                with st.spinner('Recherche des objets…'): r['detection']=detect_pair(r['original'],r['restored'],0.25)
+            except Exception as exc: st.error(f'Détection impossible : {exc}')
+        if r.get('detection') is not None:
+            for col,(annotated,rows),label in zip(st.columns(2),r['detection'],['Avant','Après']):
+                col.metric('Prédictions — '+label,len(rows)); col.image(annotated,use_container_width=True)
                 if rows:
-                    with col.expander('Détail des détections'): st.dataframe(rows,use_container_width=True,hide_index=True)
-        st.caption('Les nombres d’objets ne prouvent pas une amélioration de précision. Le mAP et le rappel nécessitent les annotations ExDark.')
-
+                    with col.expander('Détails'): st.dataframe(rows,hide_index=True,use_container_width=True)
+        st.caption('La détection peut se tromper. Plus de prédictions ne signifie pas nécessairement plus d’objets correctement reconnus.')
 with science_tab:
-    st.subheader('Les preuves expérimentales')
-    st.caption('Archives réelles de validation LOL-v2, pas de calcul GPU ni accès au test officiel.')
-    rows=[]; classical_added=False
-    import pandas as pd
-    for label,(d,rep) in archives.items():
+    st.subheader('Explorer les 24 méthodes')
+    st.caption('Les méthodes sont disponibles selon les modèles installés. Importez une photo dans Restauration.')
+    explore=st.selectbox('Méthode à essayer',all_opts)
+    if st.button('Appliquer cette méthode',disabled=im is None,use_container_width=True):
+        r=run_restore(im,explore,digest)
+        if r is not None: st.rerun()
+    r=st.session_state.get('result')
+    if r is not None: show_result(r,'explore')
+with science_tab:
+    if st.checkbox("Consulter les résultats scientifiques et la galerie", value=False):
+        st.subheader('Résultats des expériences')
+        st.caption('Résultats enregistrés des notebooks 03 à 12 · aucun recalcul scientifique depuis cette page.')
+        rows=[]; classical_added=False
+        import pandas as pd
+        for label,(d,rep) in archives.items():
+            try:
+                df=pd.read_csv(d/'ranking.csv'); n=rep.get('n_pairs','?')
+                for _,row in df.iterrows():
+                    name=str(row['method']); is_ddpm='DDPM' in name.upper()
+                    if not is_ddpm and (classical_added or name not in ['Low','Gamma+CLAHE','Gamma','CLAHE','HE']): continue
+                    rows.append({'Méthode': label if is_ddpm else name,'PSNR (dB)':round(float(row['PSNR']),3),'SSIM':round(float(row['SSIM']),4),'Paires':n,'Steps':rep.get('steps_completed') if is_ddpm else None})
+                classical_added=True
+            except (OSError,ValueError,KeyError): pass
+        if rows:
+            st.dataframe(pd.DataFrame(rows),use_container_width=True,hide_index=True)
+            st.caption('PSNR et SSIM : plus haut = mieux. Les scores sont ceux des archives, pas de l’image importée.')
+        if archives:
+            label=st.selectbox('Explorer les résultats d’un modèle',list(archives))
+            d,rep=archives[label]; st.caption(status(label))
+            figs=sorted(d.glob('comparison_visual_*.png'))+[p for p in [d/'failure_example.png',d/'loss_curves.png'] if p.is_file()]
+            if figs:
+                fig=st.selectbox('Exemple ou graphique',figs,format_func=lambda p: p.stem.replace('comparison_visual_','Comparaison ').replace('failure_example','Cas d’échec').replace('loss_curves','Courbes d’apprentissage'))
+                st.image(str(fig),use_container_width=True)
+        else: st.info('Les archives de validation ne sont pas encore disponibles à leur emplacement attendu.')
+        st.markdown('#### Corrections colorimétriques — validation')
+        fusion_dir=ROOT/'results'/'color_fusion_validation'
         try:
-            df=pd.read_csv(d/'ranking.csv'); n=rep.get('n_pairs','?')
-            for _,row in df.iterrows():
-                name=str(row['method']); is_ddpm='DDPM' in name.upper()
-                if not is_ddpm and (classical_added or name not in ['Low','Gamma+CLAHE','Gamma','CLAHE','HE']): continue
-                rows.append({'Méthode': label if is_ddpm else name,'PSNR (dB)':round(float(row['PSNR']),3),'SSIM':round(float(row['SSIM']),4),'Paires':n,'Steps':rep.get('steps_completed') if is_ddpm else None})
-            classical_added=True
-        except (OSError,ValueError,KeyError): pass
-    if rows:
-        st.dataframe(pd.DataFrame(rows),use_container_width=True,hide_index=True)
-        st.caption('PSNR et SSIM : plus haut = mieux. Les scores sont ceux des archives, pas de l’image importée.')
-    if archives:
-        label=st.selectbox('Explorer les résultats d’un modèle',list(archives))
-        d,rep=archives[label]; st.caption(status(label))
-        figs=sorted(d.glob('comparison_visual_*.png'))+[p for p in [d/'failure_example.png',d/'loss_curves.png'] if p.is_file()]
-        if figs:
-            fig=st.selectbox('Exemple ou graphique',figs,format_func=lambda p: p.stem.replace('comparison_visual_','Comparaison ').replace('failure_example','Cas d’échec').replace('loss_curves','Courbes d’apprentissage'))
-            st.image(str(fig),use_container_width=True)
-    else: st.info('Les archives de validation ne sont pas encore disponibles à leur emplacement attendu.')
-    st.markdown('#### Corrections colorimétriques — validation')
-    fusion_dir=ROOT/'results'/'color_fusion_validation'
-    try:
-        f=pd.read_csv(fusion_dir/'ranking.csv')
-        st.dataframe(f,use_container_width=True,hide_index=True)
-        st.caption('104 paires de validation. Ces variantes exploratoires ne sont pas évaluées sur le test officiel ni sur ExDark.')
-        pictures=sorted(fusion_dir.glob('comparison_*.png'))
-        if (fusion_dir/'failure_example.png').is_file(): pictures.append(fusion_dir/'failure_example.png')
-        if pictures:
-            pic=st.selectbox('Comparaisons colorimétriques',pictures,format_func=lambda p:p.stem)
-            st.image(str(pic),use_container_width=True)
-    except (OSError,ValueError): st.info('Archives colorimétriques indisponibles.')
-    st.markdown('#### Test officiel LOL-v2 — modèle B non corrigé')
-    st.table(pd.DataFrame([{'Méthode':'Gamma + CLAHE','PSNR':18.73093,'SSIM':0.61306,'LPIPS':0.36282},{'Méthode':'B (Best)','PSNR':13.60495,'SSIM':0.64819,'LPIPS':0.58944}]))
-    st.caption('100 paires de test. Les scores du modèle B corrigé ne sont pas connus sur ce test.')
-    with st.expander('Notre démarche scientifique'):
-        st.write('A : DDPM conditionné par l’image sombre. B : A + carte d’illumination Retinex. C : B + perte de conservation des contours. D : variante exploratoire avec perte de couleur. Gamma + CLAHE est une référence classique indépendante.')
-        st.write('LOL-v2 : fidélité à la référence. ExDark : utilité pour la détection, avec le même détecteur gelé. Les résultats de test et de détection ne sont pas inventés dans cette interface.')
+            f=pd.read_csv(fusion_dir/'ranking.csv')
+            st.dataframe(f,use_container_width=True,hide_index=True)
+            st.caption('104 paires de validation. Le test officiel LOL-v2 reste réservé au modèle B non corrigé. Deux corrections ont ensuite été évaluées sur ExDark à titre exploratoire.')
+            pictures=sorted(fusion_dir.glob('comparison_*.png'))
+            if (fusion_dir/'failure_example.png').is_file(): pictures.append(fusion_dir/'failure_example.png')
+            if pictures:
+                pic=st.selectbox('Comparaisons colorimétriques',pictures,format_func=lambda p:p.stem)
+                st.image(str(pic),use_container_width=True)
+        except (OSError,ValueError): st.info('Archives colorimétriques indisponibles.')
+        evidence=Path(__file__).with_name('evidence')
+        def read_table(name):
+            return pd.read_csv(evidence/name)
+        st.markdown('#### Test officiel LOL-v2 — 100 paires')
+        lol=read_table('lol_metrics.csv')
+        tab=lol[lol.metric.isin(['PSNR','SSIM','LPIPS','MSE','MAE'])].pivot(index='method',columns='metric',values='mean').reindex(['Low','Gamma','CLAHE','Gamma+CLAHE','Best'])
+        tab=tab.rename(index={'Best':'B (Best)'}).reindex(columns=['PSNR','SSIM','LPIPS','MSE','MAE'])
+        st.dataframe(tab.round(5),use_container_width=True)
+        st.caption('PSNR et SSIM : plus haut = mieux ; LPIPS, MSE et MAE : plus bas = mieux. Aucun score de test LOL-v2 pour les corrections.')
+        st.markdown('#### ExDark — 1 000 images, 3 229 objets annotés')
+        ex=read_table('exdark_complement.csv').set_index('method')
+        ex=ex.rename(index={'Best':'B (Best)'})
+        cols=['mAP50','mAP50_95','precision','recall','F1','AR100']
+        st.dataframe((ex[cols]*100).round(2),use_container_width=True)
+        st.bar_chart(ex[['mAP50','recall','F1']]*100)
+        st.caption('Pourcentages. Low, Gamma+CLAHE et B : protocole officiel (08). Les deux corrections : expérience exploratoire (11), après consultation du test, sans nouveau DDIM.')
+        st.caption('LAB Fusion Denoise améliore B, mais ne dépasse pas Low en mAP. La petite différence face à Gamma+CLAHE ne démontre pas une supériorité statistique.')
+        with st.expander('Résultats par classe — ExDark'):
+            st.dataframe(read_table('exdark_classes.csv'),use_container_width=True,hide_index=True)
+        st.markdown('#### Généralisation — 10 photos externes, 24 conditions')
+        real=read_table('real_world_metrics.csv').set_index('method')
+        st.dataframe(real[['total_detections','dark_pixels','saturation','restore_seconds']].assign(dark_pixels=lambda x:x.dark_pixels*100,saturation=lambda x:x.saturation*100).rename(columns={'total_detections':'Boîtes YOLO','dark_pixels':'Pixels sombres (%)','saturation':'Saturation (%)','restore_seconds':'Restauration (s)'}).round(4),use_container_width=True)
+        st.bar_chart(real['total_detections'])
+        st.caption('Aucune annotation ni référence GT : les nombres de boîtes ne mesurent ni le mAP ni le rappel ; PSNR/SSIM/LPIPS non calculables. Aucun doublon détecté selon SHA-256/pHash. Observations visuelles qualitatives, sans notation indépendante.')
+        with st.expander('Galerie des résultats enregistrés — sans inférence'):
+            choices={}
+            for folder in ['real_world_generalization_all','exdark_color_complement','exdark_final','final_evaluation']:
+                base=ROOT/'results'/folder
+                if base.is_dir():
+                    candidates=list(base.glob('*.png'))+list((base/'figures').glob('*.png'))
+                    for f in sorted(candidates): choices[f'{folder} / {f.name}']=f
+            if choices:
+                selected=st.selectbox('Planche expérimentale',list(choices),key='gallery_final')
+                st.image(str(choices[selected]),use_container_width=True)
+            else: st.info('Les figures locales ne sont pas présentes. Les tableaux archivés restent disponibles.')
+        with st.expander('Notre démarche scientifique'):
+            st.write('A : DDPM conditionnel. B : A + Retinex. C : B + perte de contours. D : B + perte chromatique. Les méthodes classiques restent des références indépendantes. Les cinq corrections utilisent B sans réentraînement.')
+            st.write('Les mesures ci-dessus sont issues des archives expérimentales. La démonstration interactive redimensionne éventuellement les images et utilise des paramètres de démonstration fixes ; elle ne constitue pas un nouveau test officiel.')
+with about_tab:
+    st.subheader('NightVision Gen')
+    st.write('Projet académique de restauration d’images nocturnes par diffusion conditionnelle guidée par Retinex, avec détection d’objets.')
+    st.write('EMSI Marrakech · 5IIR IA-DATA G3 · IA générative visuelle · 2026–2027')
+    st.write('Ziad Ouizid · Nada El Ayadi · Oussama Lafouyri · Zakaria Ouahdani')
+    st.markdown('[Code et notebooks GitHub](https://github.com/ziad891112/NightVision-Gen)')
+    with st.expander('Informations techniques'):
+        st.write('Calcul automatique sur CUDA si disponible, sinon CPU. Démonstration : dimension maximale 512 px, graine 42, YOLOv8n CPU et confiance 0,25. Ces paramètres de démonstration ne remplacent pas les tests officiels.')
+        st.caption(f'{len(available)}/4 checkpoints disponibles · CUDA : {torch.cuda.is_available()}')
+        st.write('Les cinq corrections utilisent le modèle B sans réentraînement. Les évaluations ExDark complémentaires et les photos externes sont exploratoires.')

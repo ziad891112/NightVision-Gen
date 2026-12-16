@@ -10,3 +10,7 @@
 [data-testid="stTabs"] button{font-size:1rem;font-weight:600;}
 [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{line-height:1.5;}
 [data-testid="stMetricValue"]{font-size:1.3rem;white-space:normal;overflow-wrap:anywhere;}
+
+[data-testid="stSidebar"]{display:none;}
+.nvg-hero{padding:24px 30px;}
+.nvg-hero p{margin-bottom:0;}

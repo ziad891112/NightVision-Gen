@@ -59,3 +59,7 @@ Les images restaurees et figures peuvent contenir des elements issus de
 photographies tierces. La licence affichee par un miroir ne garantit pas
 la clearance des droits de chaque image. Verifier les autorisations avant
 partage ; ne pas appliquer une licence generale aux fichiers tiers.
+
+## Mise a jour finale - 16 decembre 2026
+ExDark: 1000 images, 3229 objets, trois conditions officielles et deux corrections exploratoires. Test externe: 10 photos, 24 conditions, sources.csv et audit de doublons. Les licences des donnees sources et des adaptations doivent etre respectees. Les images non autorisees restent locales; les protocoles et metriques permettent de reproduire les traitements.
+
