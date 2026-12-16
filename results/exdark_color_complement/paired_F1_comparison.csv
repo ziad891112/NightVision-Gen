@@ -1,0 +1,7 @@
+method,reference,improved,equal,degraded,mean_delta_F1
+B+OriginalChroma,Low,124,422,454,-0.16742223419830232
+B+OriginalChroma,Gamma+CLAHE,143,436,421,-0.13568501466283492
+B+OriginalChroma,Best,286,577,137,0.07472711064521474
+B+LABFusionDenoise,Low,202,546,252,-0.035533681480559534
+B+LABFusionDenoise,Gamma+CLAHE,89,791,120,-0.0037964619450921097
+B+LABFusionDenoise,Best,485,397,118,0.20661566336295756

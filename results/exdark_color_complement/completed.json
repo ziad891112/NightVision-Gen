@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "eda47e2234c6acc3133dda95ec67f1133015ac274e53ff1dba32f649c65adeed",
+  "n_images": 1000,
+  "ground_truth_boxes": 3229,
+  "n_new_restorations": 2000,
+  "n_conditions": 5,
+  "official_metrics_reproduced": true,
+  "exploratory": true,
+  "ddim_recomputed": false
+}

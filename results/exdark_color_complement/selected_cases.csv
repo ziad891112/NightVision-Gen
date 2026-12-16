@@ -1,0 +1,9 @@
+method,reference,case,image_id,image,F1_method,F1_reference,delta_F1
+B+OriginalChroma,Best,minimum,95,data/raw/ExDark/images/ExDark/Boat/2015_00800.jpg,0.0,1.0,-1.0
+B+OriginalChroma,Best,maximum,2,data/raw/ExDark/images/ExDark/Bicycle/2015_00026.jpg,1.0,0.0,1.0
+B+OriginalChroma,Low,minimum,72,data/raw/ExDark/images/ExDark/Bicycle/2015_00552.jpg,0.0,1.0,-1.0
+B+OriginalChroma,Low,maximum,123,data/raw/ExDark/images/ExDark/Boat/2015_01133.jpg,1.0,0.0,1.0
+B+LABFusionDenoise,Best,minimum,37,data/raw/ExDark/images/ExDark/Bicycle/2015_00095.jpg,0.0,1.0,-1.0
+B+LABFusionDenoise,Best,maximum,2,data/raw/ExDark/images/ExDark/Bicycle/2015_00026.jpg,1.0,0.0,1.0
+B+LABFusionDenoise,Low,minimum,95,data/raw/ExDark/images/ExDark/Boat/2015_00800.jpg,0.0,1.0,-1.0
+B+LABFusionDenoise,Low,maximum,137,data/raw/ExDark/images/ExDark/Boat/2015_00656.jpg,1.0,0.0,1.0
